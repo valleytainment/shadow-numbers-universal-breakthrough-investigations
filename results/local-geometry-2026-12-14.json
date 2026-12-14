@@ -1,0 +1,40 @@
+{
+  "python": "3.13.5",
+  "sympy": "1.14.0",
+  "discriminant_triples": 64,
+  "local_multiplicity_checks": 704,
+  "screening": [
+    {
+      "B": 3,
+      "total": 608294,
+      "hits": 40,
+      "rejected": 57711,
+      "survivors": 550583,
+      "false_negatives": 0
+    },
+    {
+      "B": 7,
+      "total": 608294,
+      "hits": 40,
+      "rejected": 592467,
+      "survivors": 15827,
+      "false_negatives": 0
+    },
+    {
+      "B": 13,
+      "total": 608294,
+      "hits": 40,
+      "rejected": 605185,
+      "survivors": 3109,
+      "false_negatives": 0
+    },
+    {
+      "B": 31,
+      "total": 608294,
+      "hits": 40,
+      "rejected": 608059,
+      "survivors": 235,
+      "false_negatives": 0
+    }
+  ]
+}

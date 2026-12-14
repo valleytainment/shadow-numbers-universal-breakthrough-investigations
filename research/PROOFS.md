@@ -11,3 +11,6 @@ D=(x-1)S_a S_b is monic of degree a+b-1, with D'(1)=ab. Thus its degree plus one
 
 ## P-004 — Cyclotomic obstruction
 By S_n=product of Phi_d for d|n,d>1, gcd(S_a,S_b)=S_gcd(a,b). Over Q the factors are separable, so the radical of D has degree a+b-gcd(a,b), and D is squarefree exactly when a,b are coprime. Consequently the radical degree is c-1 for every coprime triple at fixed c; it cannot distinguish integer abc quality. For c=9, pairs (1,8) and (2,7) have integer radicals 6 and 42 but identical polynomial radical degree 8. Known identities; novelty not claimed.
+
+## P-005/P-006/P-007
+See [Round 3](round-3-local-geometry.md) for complete elementary discriminant, modular multiplicity and exact screening proofs. Novelty unknown; independent proof review pending.

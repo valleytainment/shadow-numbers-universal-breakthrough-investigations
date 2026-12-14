@@ -9,3 +9,8 @@
 | H-005 | Can automated symbolic search discover useful novel invariants? | Open | Measure against known identities and independent proof/novelty review. |
 
 No claim that integers have a unique hidden source or that physical reality is projected is established.
+
+## Round 3 additions
+- H-006: local polynomial degeneracy recovers prime valuations (P-005/006 proved by elementary identities, experimentally checked; novelty unknown; utility open).
+- H-007: lossless partial-factorization screening (P-007 proved, bounded exploratory test passed; speed advantage and novelty unestablished).
+- H-008: arithmetic differential operators or tensor geometry may supply useful non-tautological bounds; open, requires theorem-level source audit.

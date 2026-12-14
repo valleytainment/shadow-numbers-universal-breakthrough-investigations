@@ -25,3 +25,10 @@
 - [x] Initial source audit and regression tests authored.
 - [ ] Execute Python tests and archive environment and output hashes.
 - [ ] Preregister predictive benchmark and matched null model.
+
+## Round 3
+- [x] Read MathOverflow, Reddit and independent MIT verification report; audit primary release history.
+- [x] Derive P-005/006/007 and execute bounded experiment with archived JSON.
+- [ ] Independently review P-005–007 and formalize in Lean.
+- [ ] Compare lossless filter against direct radical sieve and existing ABC@Home methods using preregistered runtime/RAM metrics.
+- [ ] Audit arithmetic differential geometry and tensor geometry at theorem level; no speculative physics.

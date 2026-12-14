@@ -17,3 +17,6 @@ For each source record title, authors, DOI/arXiv or stable URL, publication/vers
 - https://arxiv.org/abs/2412.04241 — Garoufalidis, Scholze, Wheeler, Zagier, The Habiro ring of a number field; abstract inspected, establishes specific connections to quantum invariants, not shadow ontology.
 - https://mathoverflow.net/questions/518553/would-a-shtuka-over-operatornamespec-bbb-z-prove-effective-results-in-number-theory — expert discussion, not proof; distinguishes candidate shtuka from ambient geometry.
 - https://dailyaibrief.com/news/anthropic-mathematician-claims-claude-aided-abc-conjecture-proof-QkVmAicY — Dec 8 secondary report of Dec 7 claims; full primary proofs not verified.
+
+## Round 3
+See [source-by-source audit and forum discussion](round-3-local-geometry.md#external-evidence-and-community), accessed 2026-12-14. Primary manuscripts not fully audited.

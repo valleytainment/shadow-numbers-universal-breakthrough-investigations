@@ -1,3 +1,3 @@
-# Status — 2026-12-14 session 2
+# Status — 2026-12-14 session 3
 
-Baseline independently executed in JavaScript: 152096 triples, totient sieve agrees. Two elementary obstruction proofs added. No original breakthrough claimed. Python tests authored, execution pending; primary absolute-shtuka proofs and independent novelty review pending. Next: predictive benchmark beyond existing invariants.
+Verified abc baseline (152096). P-001–007 elementary proofs recorded; P-005/006 independently computed using SymPy for 64 discriminants and 704 finite-field checks. P-007 exact filter tested on 608294 triples with 40 hits; 235 survivors at B=31, no false negatives. No speed benchmark, novelty established, or formal Lean verification. Current external claims distinguished from verified statements; see Round 3. Prior Python regression suite still not executed. Next: benchmark direct radical sieve and audit existing search algorithms, then precise arithmetic differential/tensor geometry questions.

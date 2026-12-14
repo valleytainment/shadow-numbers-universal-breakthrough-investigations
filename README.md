@@ -19,3 +19,6 @@ Every session must record evidence, negative results, open questions and next st
 
 ## Reproduction
 From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_scan.py --limit 1000 --top 10`, and `python3 -m unittest discover -s tests -v`. JavaScript baseline executed in session 2; Python tests pending. See [results](results/abc-1000.json) and [negative results](research/NEGATIVE_RESULTS.md).
+
+## Round 3
+[Research report](research/round-3-local-geometry.md) · [results](results/local-geometry-2026-12-14.json). Reproduce with Python 3.13.5 and SymPy 1.14.0: `python experiments/local_geometry.py` (from root). No original mathematical breakthrough claimed.
