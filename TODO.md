@@ -17,3 +17,11 @@
 - [ ] Create experiment manifests, deterministic seeds and result hashes.
 - [ ] Establish independent skeptic and novelty reviewer roles.
 - [ ] Expand computation only when a falsifiable hypothesis merits it.
+
+## Session 2
+- [x] JavaScript baseline, independent totient sieve, archived result.
+- [x] Correct prior count; preserve failed cross-check.
+- [x] P-003/P-004 obstruction proofs and negative results.
+- [x] Initial source audit and regression tests authored.
+- [ ] Execute Python tests and archive environment and output hashes.
+- [ ] Preregister predictive benchmark and matched null model.

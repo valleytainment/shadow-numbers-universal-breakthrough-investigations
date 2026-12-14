@@ -16,3 +16,6 @@ Founded 2026-12-14. No original breakthrough is claimed yet. Mathematical projec
 - [Reproducible abc experiment](experiments/abc_scan.py)
 
 Every session must record evidence, negative results, open questions and next steps. Separate proven statements, computational observations, conjectures and novelty claims. Never mistake an encoding of known arithmetic for an explanatory breakthrough.
+
+## Reproduction
+From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_scan.py --limit 1000 --top 10`, and `python3 -m unittest discover -s tests -v`. JavaScript baseline executed in session 2; Python tests pending. See [results](results/abc-1000.json) and [negative results](research/NEGATIVE_RESULTS.md).

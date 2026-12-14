@@ -1,9 +1,3 @@
-# Status — 2026-12-14
+# Status — 2026-12-14 session 2
 
-Phase 0: foundations and reproducibility.
-
-- Established: prime exponent coordinates; q-integers; addition-defect identity (elementary proof in research/PROOFS.md).
-- No novel theorem established; no formal proof checker run.
-- Earlier conversation reported an abc scan but supplied no durable execution log. Reproduce before relying on its counts or rankings.
-- Recent absolute-shtuka announcements require primary-source verification; do not treat them as settled results.
-- Next: execute baseline, audit literature, define a nontrivial falsifiable invariant.
+Baseline independently executed in JavaScript: 152096 triples, totient sieve agrees. Two elementary obstruction proofs added. No original breakthrough claimed. Python tests authored, execution pending; primary absolute-shtuka proofs and independent novelty review pending. Next: predictive benchmark beyond existing invariants.

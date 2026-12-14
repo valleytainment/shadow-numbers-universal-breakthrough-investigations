@@ -5,3 +5,9 @@ Let a,b be positive integers, S_n(x)=sum_{k=0}^{n-1} x^k in Z[x]. Since S_{a+b}=
 
 ## P-002 — prime coordinates
 By unique factorization, positive integers correspond bijectively to finitely supported vectors of nonnegative prime valuations. Multiplication corresponds to vector addition. Ordinary addition is transported through this bijection; the representation alone does not explain it. Known result.
+
+## P-003 — Information ceiling
+D=(x-1)S_a S_b is monic of degree a+b-1, with D'(1)=ab. Thus its degree plus one gives c and its derivative gives ab. The roots of t²-ct+ab reconstruct the unordered pair {a,b}. This is an elementary proof, not a novelty claim: the lift supplies no independent information, although it may offer computational utility.
+
+## P-004 — Cyclotomic obstruction
+By S_n=product of Phi_d for d|n,d>1, gcd(S_a,S_b)=S_gcd(a,b). Over Q the factors are separable, so the radical of D has degree a+b-gcd(a,b), and D is squarefree exactly when a,b are coprime. Consequently the radical degree is c-1 for every coprime triple at fixed c; it cannot distinguish integer abc quality. For c=9, pairs (1,8) and (2,7) have integer radicals 6 and 42 but identical polynomial radical degree 8. Known identities; novelty not claimed.

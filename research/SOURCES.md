@@ -12,3 +12,8 @@
 - Contemporary AI-assisted number theory claims: retrieve original manuscripts and independent verification, not social-media summaries.
 
 For each source record title, authors, DOI/arXiv or stable URL, publication/version date, access date, relevant theorem/page, exact claim and verification status. Do not treat this lead list as a bibliography.
+
+## Session 2 audit
+- https://arxiv.org/abs/2412.04241 — Garoufalidis, Scholze, Wheeler, Zagier, The Habiro ring of a number field; abstract inspected, establishes specific connections to quantum invariants, not shadow ontology.
+- https://mathoverflow.net/questions/518553/would-a-shtuka-over-operatornamespec-bbb-z-prove-effective-results-in-number-theory — expert discussion, not proof; distinguishes candidate shtuka from ambient geometry.
+- https://dailyaibrief.com/news/anthropic-mathematician-claims-claude-aided-abc-conjecture-proof-QkVmAicY — Dec 8 secondary report of Dec 7 claims; full primary proofs not verified.
