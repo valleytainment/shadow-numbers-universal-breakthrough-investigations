@@ -1,0 +1,14 @@
+# Source ledger
+
+## Established starting points
+- Fundamental theorem of arithmetic and prime valuations.
+- q-integers and cyclotomic polynomials.
+- abc conjecture and radical/quality of coprime triples.
+- Chinese remainder theorem, local-global principles, Witt vectors, arithmetic jet spaces.
+
+## Leads requiring primary-source retrieval
+- Contemporary claims about absolute shtukas attributed in founding conversation to Levent Alpöge and collaborators; exact manuscripts, dates, statements and review status not independently archived here.
+- Habiro cohomology and Habiro rings associated with Scholze, Zagier and collaborators; locate exact publications and theorem numbers.
+- Contemporary AI-assisted number theory claims: retrieve original manuscripts and independent verification, not social-media summaries.
+
+For each source record title, authors, DOI/arXiv or stable URL, publication/version date, access date, relevant theorem/page, exact claim and verification status. Do not treat this lead list as a bibliography.
