@@ -51,3 +51,9 @@
 - Preregistered at fd45236; residue-injective transverse boxes remove zero-W collisions by construction.
 - P-024–026: explicit bound, conditional restricted-domain weak-abc equivalence, unconditional bounded-prime-exponent power saving.
 - 1842 checks, 1825 new witnesses, 17 memory caps with prior witnesses revalidated; 114/121 benchmark improvements, four regressions retained in hybrid. No universal or novelty claim.
+
+## 2026-12-15 ET — Round 11
+- Preregistered at 39747ec8. Separated pivot/nonpivot ranges produce candidate conditional half-exponent theorem; prior published limiting exponent is 3/4.
+- BigInt and separate Python pivot checks: 11216; 121 archived minimum witnesses and 206 full Pareto witnesses independently re-evaluated. Closed bound does not beat optimized hybrid.
+- P-029/P-030 isolate effective radical growth, including the radical of the other term in one-unit singleton-prime-power triples. Exact W/gcd prior art credited.
+- External abc formal statements and Sutherland report checked; no independent Lean run or universal abc proof. Originality and external review outstanding.
