@@ -131,3 +131,11 @@
 - [x] Archive finite nonminimal witnesses and closed-bound comparison; preserve optimized prior solver.
 - [ ] Independently review and formalize P-024/P-027/P-043–047; audit full Laniewski–Müller manuscript for exact overlap.
 - [ ] For unrestricted large-prime families, sharpen the additive error or build stronger lower families; optimal exponent and unconditional global bound remain open.
+
+## Round 16
+- [x] Preregister and prove binary-capacity small-coefficient progression representation; verify 459119 oracle decisions and huge-capacity controls.
+- [x] Prove residue invariance along fixed-W block line; implement exact CRT intersections and polynomial-bit-complexity fixed-W minimization.
+- [x] Verify 12864 small fixed-W decisions, all 206 Pareto minima, 35 least-W minima, and 35 exact enormous fixed-W minima.
+- [ ] Independently replay and formally verify P-048–050; complete literature comparison before claiming novelty.
+- [ ] Study variable-W congruence constraints without enumerating exponentially many multiples; no inference that fixed-W tractability solves global optimization.
+- [ ] Stronger lower/upper exponent or unconditional radical-growth proof remains open.
