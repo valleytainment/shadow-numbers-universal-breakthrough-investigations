@@ -49,3 +49,11 @@
 - [ ] Independent Node replay, Round 3/4 replay, resource profiles and Lean verification.
 - [ ] Obtain newer Wronskian paper full text; compare exact norms and identify nontrivial theorem gap.
 - [ ] Derive uniform transverse bounds or rigorously delimit a restricted family.
+
+## Round 6
+- [x] Preregister fixed bounds and compare exact W image and relaxed congruences against oracle and prior solver.
+- [x] Credit gcd-minor formula as prior art; derive bounded CRT relaxation and prime-power closed form.
+- [x] Archive 112 exact minima and 9 unresolved cases; record relaxation counterexamples.
+- [ ] Independent Node replay and resource profiling; Round 3/4 replay and Lean remain pending.
+- [ ] Preregister residue-aware reachable-set experiments targeting (1,9375,9376) and other relaxation gaps; compare numerical semigroup and lattice covering methods.
+- [ ] Full competing-paper review; establish genuine novelty and theorem-level utility before publication.
