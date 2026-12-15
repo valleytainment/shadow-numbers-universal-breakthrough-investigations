@@ -58,3 +58,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 15
 [Block-height preregistration](research/round-15-preregistration.md) · [proximity preregistration](research/round-15-proximity-preregistration.md) · [smooth growth and fixed-W proximity proofs](research/round-15-smooth-growth-proximity.md) · [block-height results](results/block-height-round15.json) · [fixed-W results](results/fixed-w-proximity-round15.json). Reproduce with `node experiments/block_height_round15.mjs` and `node experiments/fixed_w_proximity_round15.mjs`. Smooth-family exponent characterization is unconditional; global exponent remains open.
+
+## Round 16
+[Small-coefficient preregistration](research/round-16-preregistration.md) · [Fixed-W preregistration](research/round-16-fixed-w-preregistration.md) · [proofs P-048–050](research/round-16-polynomial-fixed-w.md). Exact deterministic polynomial-bit-complexity fixed-W norm on factored input. Reproduce `node experiments/exact_small_coefficients_round16.mjs` and `node experiments/exact_fixed_w_round16.mjs`. Global W minimization and universal exponent unresolved.
