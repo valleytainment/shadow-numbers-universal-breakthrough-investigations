@@ -53,3 +53,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 14
 [Source audit](round-14-normalized-blocks.md): Pasten 2106.16165; Laniewski–Müller 2610.26490 block gcd and exact W image; Borosh–Flahive–Treybig DOI 10.1016/0012-365X(86)90138-X small integer solutions; Baier–Pujahari fixed-prime range; Maynard/Stadlmann and arXiv:2611.29075 average distribution hypotheses not directly applicable. Banks–Shparlinski 2610.19597 products of primes, not single-prime estimate. Novelty review incomplete.
+
+## Round 15
+[Proof and source audit](round-15-smooth-growth-proximity.md): Pasten DOI 10.4153/S0008439521000990, Laniewski–Müller arXiv:2610.26490 and indexed MathAudit summary, exact W image/block gcd credited. Current literature search does not establish novelty of proximity/smooth characterization; full review remains outstanding. External abc status not freshly audited.
