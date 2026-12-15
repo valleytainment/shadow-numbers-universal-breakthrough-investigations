@@ -46,3 +46,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 11
 [Preregistration](research/round-11-preregistration.md) · [conditional half-exponent and effective radical criterion](research/round-11-half-exponent.md) · [BigInt results](results/separated-round11.json) · [independent Python audit](results/round11-independent-audit.json). Candidate improvement to Pasten's conditional theorem, not an independent abc proof. Reproduce: `node experiments/separated_range.mjs`, `python experiments/pareto_frontier.py > pareto-full.json`, `python experiments/round11_independent_audit.py pareto-full.json`.
+
+## Round 12
+[Preregistration](research/round-12-preregistration.md) · [optimal-exponent proof and audit](research/round-12-optimal-exponent.md) · [exact finite certificates](results/prime-progression-round12.json). Run `node experiments/prime_progression_lower.mjs`. Unconditional lower threshold 5/24 from Chang's smooth-modulus prime theorem; conditional upper threshold 1/2 under abc; originality unverified.
