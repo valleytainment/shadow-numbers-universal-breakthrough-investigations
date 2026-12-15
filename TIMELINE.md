@@ -77,3 +77,8 @@
 - P-043–044: block-height construction and smooth-family growth exponent characterization; 1877 valid witnesses (1867 distinct triples), all 35 progression minima reconstructed.
 - Separately preregistered P-045–047: fixed-W scalar affine lattice and explicit additive real/integer proximity; 1128 valid target checks, 180/206 exact Pareto norm matches, second effective-radical upper bound.
 - Closed formula not superior to finite optimized hybrid; no change to global exponent interval. Independent novelty and formal review remain open.
+
+## 2026-12-15 ET — Round 16
+- Preregistered P-048–049 binary-capacity small-coefficient solver: 459119 exact oracle decisions agree; all 35 progression targets reconstructed.
+- Separately preregistered P-050: invariant prime residues along fixed-W affine block line; exact polynomial-size progression intersection and polynomial-time fixed-W norm given factors.
+- 12864 exhaustive fixed-W comparisons, 206 Pareto and 35 least-W minima reverified, 35 new exact enormous fixed-W minima. No universal exponent improvement or independent proof/novelty claim.
