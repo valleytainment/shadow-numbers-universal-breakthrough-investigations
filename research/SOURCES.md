@@ -62,3 +62,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 17
 [Source/proof audit](round-17-global-lattice.md): Pasten and Laniewski–Müller; Blömer–Naewe DOI 10.1016/j.tcs.2008.12.045 and Arvind–Joglekar 0804.4744 subspace avoidance; Naewe dissertation explicitly notes LLL approximation; Reis–Rothvoss FOCS 2023 arXiv:2303.14605, corroborating DOI 10.1007/s10107-024-02084-1; Naszódi–Venzin DOI 10.1007/s00454-022-00392-x. Fresh primary Hexagon preprint abstracts/provenance https://hexagonmath.org/2612.01564v1 (Dec13) and https://hexagonmath.org/2612.01866v1 (Dec14), primarily AI-generated/partial human understanding, unreviewed here. Distinct from unrelated same-number arXiv papers. No verified novelty or fresh external abc audit.
+
+## Round 18
+[Source and proof audit](round-18-fixed-dimension-projection.md): Pasten 2106.16165; Laniewski–Müller 2610.26490; Lenstra DOI 10.1287/moor.8.4.538 (established fixed-dimensional IP). Least-prime liminf question https://mathoverflow.net/questions/419970/ ; Banks–Shparlinski arXiv:2610.19597 products of primes not single-prime estimate. No sharper applicable exponent verified, no comprehensive novelty review or external abc audit.
