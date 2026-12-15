@@ -76,3 +76,10 @@
 - [x] Audit Laniewski–Müller PDF pp.3–4 and general parametric IP prior art.
 - [ ] Independent third-party/Lean verification of P-018–020 and earlier proofs.
 - [ ] Derive a uniform upper bound on B* across admissible triples or identify genuine obstructions; distinguish Pasten exceptions. Matched controls and full literature review outstanding.
+
+## Round 9
+- [x] Audit exact Pasten exceptions and theorem implications.
+- [x] Prove and test sparse transverse pigeonhole upper bound; archive witnesses and summary.
+- [x] Establish unconditional large-prime restricted-family bound and generic linear-algebra obstruction.
+- [ ] Seek uniform control in smooth triples and single-prime-block one-unit cases using higher-dimensional quotient geometry or additional arithmetic structure.
+- [ ] Independent source-level review of December abc theorem and Pasten bridge; formalize P-021 and replay tests.
