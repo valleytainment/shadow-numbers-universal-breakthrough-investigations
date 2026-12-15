@@ -29,3 +29,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 6
 [Source audit](round-6-wronskian-bounds.md): Laniewski et al. arXiv:2610.26490, mirrored page excerpts 3–4 plus secondary summaries; exact W image formula is prior art. Full independent manuscript review pending.
+
+## Round 7
+[Research audit](round-7-exact-minima.md): Pasten, Laniewski et al., Nathanson/Granville–Walker higher sumsets (search excerpts), exact integer programming DOI 10.1007/s10107-024-02084-1. Literature overlap acknowledged; independent full-text review pending.
