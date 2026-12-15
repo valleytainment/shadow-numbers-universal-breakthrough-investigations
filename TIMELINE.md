@@ -82,3 +82,8 @@
 - Preregistered P-048–049 binary-capacity small-coefficient solver: 459119 exact oracle decisions agree; all 35 progression targets reconstructed.
 - Separately preregistered P-050: invariant prime residues along fixed-W affine block line; exact polynomial-size progression intersection and polynomial-time fixed-W norm given factors.
 - 12864 exhaustive fixed-W comparisons, 206 Pareto and 35 least-W minima reverified, 35 new exact enormous fixed-W minima. No universal exponent improvement or independent proof/novelty claim.
+
+## 2026-12-15 ET — Round 17
+- P-051–055: full additive lattice and exponent-preserving deterministic LLL approximation; exact randomized subexponential global IP reduction; dyadic CVP; practical exact hybrid.
+- First hybrid skipped same-W minimization on 1+675=676, fixed at 27f84ce. All 294 entries and 556 boxes verified; 147/156 known LLL minima. Separate 294 basis, 884 Gram, 588 witness audit passed.
+- New Hexagon Dec13/14 single-exponential IP claims identified and separated from established 2023 algorithm; no proof replay. Universal beta unchanged.
