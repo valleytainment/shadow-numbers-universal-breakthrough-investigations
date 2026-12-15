@@ -148,3 +148,10 @@
 - [ ] Independent runtime replay and formal/expert proof review, full novelty audit. Review Dec13/14 IP preprint proofs before using stronger deterministic bound as established.
 - [ ] Investigate specialized exact polynomial-time global algorithm or barriers; no implication from subexponential IP to polynomial time.
 - [ ] Resolve arithmetic exponent gap/unconditional radical growth; algorithms do not prove the growth law.
+
+## Round 18
+- [x] Prove selective-support block identities and radical bound; evaluate 29537 support candidates.
+- [x] Preregister and prove small-prime projection and additive reconstruction; derive fixed-dimensional equivalence of exponent above delta.
+- [x] Execute 3196 small comparisons and all 156 archived all-small relaxations; separate strict relaxation counterexamples from valid witnesses; supplemental archive audit.
+- [ ] Analyze the bounded-dimensional arithmetic IP (delta=1/8), seek sharper uniform exponent/lower family rather than repeat old finite datasets.
+- [ ] Independently replay and formally review proofs P-056–059, full novelty review; implement Lenstra or other exact fixed-dimensional IP only if needed.
