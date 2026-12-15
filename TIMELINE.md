@@ -27,3 +27,8 @@
 - Preregistration 7e7ac0f; exact block join, 556 oracle comparisons, 61 certified minima among 121 triples, 60 above cap.
 - Pasten theorem scope corrected; no novelty claim.
 - Four Python regression tests passed; baseline reproduced and hashes archived.
+
+## 2026-12-14 ET — Round 6
+- Preregistered at 49f487a; Wronskian bound confirmed as prior art from newer paper excerpts.
+- CRT relaxation and exact search: 112/121 minima <=32, 51 newly resolved; 9 above cap. 1645 oracle/prior feasibility comparisons with no false rejection.
+- 55 minima certified by relaxation plus witness, versus 22 by scalar bound; gap cases and proof P-011–013 archived.
