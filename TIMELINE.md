@@ -62,3 +62,8 @@
 - Preregistered at 84a99d8. P-031–034: prime-square progression hard family; unconditional exponent barrier 5/24 (Chang); conditional GRH/near-linear transfers and adaptive upper exponent.
 - 31 BigInt cases passed exact prime/factorization, lower-bound and constructive upper-witness checks. Three overlap with old data, no caps, no large exact minima claim.
 - Round 11 conditional half proof self-audited; external novelty and formal verification open. Optimal exponent gap now 5/24 to 1/2 (upper conditional on abc).
+
+## 2026-12-15 ET — Round 13
+- P-035 raises unconditional lower threshold from 5/24 to 0.2368 using Banks–Shparlinski and fixed odd prime moduli. P-036 composite-root route does not improve it by current estimate.
+- P-037 block CRT constructs lower-bound-attaining witnesses: 44/48 primary entries; 48/48 after supplemental verification, 35 distinct triples. Largest exact minimum 25769803776. No large-box enumeration needed for these certificates.
+- Source-version distinction, duplicates, exploratory supplement and unresolved universal gap recorded.
