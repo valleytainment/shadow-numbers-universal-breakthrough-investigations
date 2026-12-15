@@ -41,3 +41,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 10
 [Proof and source audit](round-10-residue-injective.md): Pasten DOI 10.4153/S0008439521000990, Theorem 3.3, Lemma 4.4, Theorem 4.5 and Corollary 4.6; Laniewski et al. arXiv:2610.26490. Basic prime congruence is prior art; restricted-box proof and scope refinement need external novelty review. External abc verification status not freshly audited this round.
+
+## Round 11
+[Detailed proof and source audit](round-11-half-exponent.md): Pasten DOI 10.4153/S0008439521000990, Conj. 3.9/Lemma 4.1/Thm. 4.5; R. Laniewski and K. Muller arXiv:2610.26490, sec. 4 exponent gap and Prop. 5.2 exact gcd lower. Recent related forced-divisor/lattice preprints surfaced but full audit pending. Pasten arXiv:2612.02284 subexponential bound not sufficient for universal polynomial radical bound. Sutherland's primary verification page https://math.mit.edu/~drew/abc/index.html (Dec 12) exact ClassicalABC/EffectiveABC statements and reported checks inspected. External proof not independently replayed. No verified novelty.
