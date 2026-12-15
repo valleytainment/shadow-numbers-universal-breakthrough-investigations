@@ -53,3 +53,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-048–P-050
 [Round 16](round-16-polynomial-fixed-w.md): polynomial-size bounded-small-coefficient sum representation, exact polynomial-bit-complexity fixed-block target and fixed-W norm given factorizations. Standard bounded subset-sum/CRT prior art credited; original novelty unverified. No global variable-W tractability claim.
+
+## P-051–P-055
+[Round 17](round-17-global-lattice.md): exact saturated kernel, LLL subpower global approximation and Gram certificate, established-IP randomized exact subexponential reduction, logarithmic dyadic CVP reduction and exact practical hybrid. General lattice/IP algorithms prior art; novelty unverified. Stronger deterministic IP preprint implication explicitly conditional.
