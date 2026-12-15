@@ -139,3 +139,12 @@
 - [ ] Independently replay and formally verify P-048–050; complete literature comparison before claiming novelty.
 - [ ] Study variable-W congruence constraints without enumerating exponentially many multiples; no inference that fixed-W tractability solves global optimization.
 - [ ] Stronger lower/upper exponent or unconditional radical-growth proof remains open.
+
+## Round 17
+- [x] Prove exact saturated kernel construction and subpower LLL global approximation; implement rational LLL with lower/upper certificates.
+- [x] Implement exact hybrid, detect/fix premature fixed-W advancement, rerun all 294 nondegenerate entries and 556 oracle boxes.
+- [x] Independent archive audit using maximal minors/Gram determinants; verify 588 witnesses.
+- [x] Derive exact randomized subexponential global complexity via FOCS 2023 IP and logarithmic dyadic-coset CVP reduction; distinguish new Hexagon preprints from arXiv IDs.
+- [ ] Independent runtime replay and formal/expert proof review, full novelty audit. Review Dec13/14 IP preprint proofs before using stronger deterministic bound as established.
+- [ ] Investigate specialized exact polynomial-time global algorithm or barriers; no implication from subexponential IP to polynomial time.
+- [ ] Resolve arithmetic exponent gap/unconditional radical growth; algorithms do not prove the growth law.
