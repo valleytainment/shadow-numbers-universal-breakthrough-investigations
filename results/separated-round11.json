@@ -1,0 +1,9839 @@
+{
+  "small": {
+    "count": 1521,
+    "pivotChecks": 9595,
+    "betterSamePivot": 4567,
+    "worseSamePivot": 3284,
+    "betterOldClosed": 102,
+    "equalOldClosed": 1397,
+    "worseOldClosed": 22,
+    "betterHybrid": 0,
+    "equalHybrid": 0,
+    "worseHybrid": 0
+  },
+  "benchmark": {
+    "count": 121,
+    "pivotChecks": 621,
+    "betterSamePivot": 324,
+    "worseSamePivot": 295,
+    "betterOldClosed": 69,
+    "equalOldClosed": 11,
+    "worseOldClosed": 41,
+    "betterHybrid": 0,
+    "equalHybrid": 2,
+    "worseHybrid": 119
+  },
+  "consecutive": {
+    "count": 200,
+    "pivotChecks": 1000,
+    "betterSamePivot": 637,
+    "worseSamePivot": 341,
+    "betterOldClosed": 123,
+    "equalOldClosed": 71,
+    "worseOldClosed": 6,
+    "betterHybrid": 0,
+    "equalHybrid": 39,
+    "worseHybrid": 161
+  },
+  "witnessChecks": 121,
+  "oneUnitChecks": 17,
+  "benchmarkRows": [
+    {
+      "t": [
+        1,
+        8,
+        9
+      ],
+      "pair": "2",
+      "oldClosed": "4",
+      "newClosed": "6",
+      "bound": "2",
+      "oldPairClosed": "2",
+      "B": "6",
+      "U": "3",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "49",
+      "T": "18",
+      "pivotChecks": 1,
+      "betterSamePivot": 0,
+      "worseSamePivot": 1,
+      "minimum": 2,
+      "hybrid": "2",
+      "audit": {
+        "t": [
+          1,
+          8,
+          9
+        ],
+        "effective": "6",
+        "W": "-12",
+        "oneUnit": [
+          {
+            "singleton": "8",
+            "other": "9",
+            "effectiveOther": "3",
+            "lower": "1"
+          },
+          {
+            "singleton": "9",
+            "other": "8",
+            "effectiveOther": "2",
+            "lower": "2"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        5,
+        27,
+        32
+      ],
+      "pair": "27",
+      "oldClosed": "22",
+      "newClosed": "28",
+      "bound": "27",
+      "oldPairClosed": "22",
+      "B": "28",
+      "U": "28",
+      "V": "80",
+      "H": "2",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "1682",
+      "T": "864",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 3,
+      "hybrid": "15",
+      "audit": {
+        "t": [
+          5,
+          27,
+          32
+        ],
+        "effective": "10",
+        "W": "432",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        48,
+        49
+      ],
+      "pair": "8",
+      "oldClosed": "22",
+      "newClosed": "30",
+      "bound": "8",
+      "oldPairClosed": "8",
+      "B": "30",
+      "U": "15",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "961",
+      "T": "450",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "minimum": 8,
+      "hybrid": "8",
+      "audit": {
+        "t": [
+          1,
+          48,
+          49
+        ],
+        "effective": "21",
+        "W": "-112",
+        "oneUnit": [
+          {
+            "singleton": "49",
+            "other": "48",
+            "effectiveOther": "3",
+            "lower": "8"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        1,
+        63,
+        64
+      ],
+      "pair": "32",
+      "oldClosed": "12",
+      "newClosed": "23",
+      "bound": "23",
+      "oldPairClosed": "12",
+      "B": "23",
+      "U": "78",
+      "V": "18",
+      "H": "7",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "4032",
+      "T": "1812",
+      "pivotChecks": 2,
+      "betterSamePivot": 0,
+      "worseSamePivot": 2,
+      "minimum": 5,
+      "hybrid": "10",
+      "audit": {
+        "t": [
+          1,
+          63,
+          64
+        ],
+        "effective": "21",
+        "W": "-192",
+        "oneUnit": [
+          {
+            "singleton": "64",
+            "other": "63",
+            "effectiveOther": "21",
+            "lower": "1"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        1,
+        80,
+        81
+      ],
+      "pair": "27",
+      "oldClosed": "15",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "15",
+      "B": "27",
+      "U": "67",
+      "V": "16",
+      "H": "5",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "3920",
+      "T": "1825",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "minimum": 4,
+      "hybrid": "12",
+      "audit": {
+        "t": [
+          1,
+          80,
+          81
+        ],
+        "effective": "15",
+        "W": "-432",
+        "oneUnit": [
+          {
+            "singleton": "81",
+            "other": "80",
+            "effectiveOther": "5",
+            "lower": "4"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        32,
+        49,
+        81
+      ],
+      "pair": "27",
+      "oldClosed": "15",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "15",
+      "B": "27",
+      "U": "94",
+      "V": "42",
+      "H": "7",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "5488",
+      "T": "2580",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 2,
+      "hybrid": "12",
+      "audit": {
+        "t": [
+          32,
+          49,
+          81
+        ],
+        "effective": "42",
+        "W": "3024",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        4,
+        121,
+        125
+      ],
+      "pair": "11",
+      "oldClosed": "11",
+      "newClosed": "11",
+      "bound": "11",
+      "oldPairClosed": "11",
+      "B": "11",
+      "U": "26",
+      "V": "300",
+      "H": "5",
+      "pivots": [
+        "2",
+        "11"
+      ],
+      "Q": "720",
+      "T": "586",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 7,
+      "hybrid": "9",
+      "audit": {
+        "t": [
+          4,
+          121,
+          125
+        ],
+        "effective": "55",
+        "W": "1100",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        3,
+        125,
+        128
+      ],
+      "pair": "75",
+      "oldClosed": "105",
+      "newClosed": "76",
+      "bound": "75",
+      "oldPairClosed": "75",
+      "B": "76",
+      "U": "76",
+      "V": "448",
+      "H": "2",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "11858",
+      "T": "6224",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 6,
+      "hybrid": "33",
+      "audit": {
+        "t": [
+          3,
+          125,
+          128
+        ],
+        "effective": "30",
+        "W": "1600",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        224,
+        225
+      ],
+      "pair": "45",
+      "oldClosed": "21",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "21",
+      "B": "19",
+      "U": "91",
+      "V": "460",
+      "H": "10",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "4000",
+      "T": "2189",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 5,
+      "hybrid": "9",
+      "audit": {
+        "t": [
+          1,
+          224,
+          225
+        ],
+        "effective": "210",
+        "W": "-960",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        242,
+        243
+      ],
+      "pair": "405",
+      "oldClosed": "52",
+      "newClosed": "96",
+      "bound": "96",
+      "oldPairClosed": "52",
+      "B": "96",
+      "U": "526",
+      "V": "440",
+      "H": "11",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "103499",
+      "T": "50936",
+      "pivotChecks": 2,
+      "betterSamePivot": 0,
+      "worseSamePivot": 2,
+      "minimum": 27,
+      "hybrid": "47",
+      "audit": {
+        "t": [
+          1,
+          242,
+          243
+        ],
+        "effective": "66",
+        "W": "-4455",
+        "oneUnit": [
+          {
+            "singleton": "243",
+            "other": "242",
+            "effectiveOther": "22",
+            "lower": "11"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        2,
+        243,
+        245
+      ],
+      "pair": "49",
+      "oldClosed": "23",
+      "newClosed": "13",
+      "bound": "13",
+      "oldPairClosed": "23",
+      "B": "13",
+      "U": "71",
+      "V": "1006",
+      "H": "15",
+      "pivots": [
+        "2",
+        "7"
+      ],
+      "Q": "2940",
+      "T": "1929",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 4,
+      "hybrid": "8",
+      "audit": {
+        "t": [
+          2,
+          243,
+          245
+        ],
+        "effective": "210",
+        "W": "-567",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        7,
+        243,
+        250
+      ],
+      "pair": "27",
+      "oldClosed": "27",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "27",
+      "B": "17",
+      "U": "126",
+      "V": "1410",
+      "H": "15",
+      "pivots": [
+        "7",
+        "2"
+      ],
+      "Q": "4860",
+      "T": "3552",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 5,
+      "hybrid": "14",
+      "audit": {
+        "t": [
+          7,
+          243,
+          250
+        ],
+        "effective": "210",
+        "W": "4050",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        13,
+        243,
+        256
+      ],
+      "pair": "405",
+      "oldClosed": "111",
+      "newClosed": "220",
+      "bound": "220",
+      "oldPairClosed": "111",
+      "B": "220",
+      "U": "1429",
+      "V": "12",
+      "H": "13",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "634933",
+      "T": "314392",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 23,
+      "hybrid": "54",
+      "audit": {
+        "t": [
+          13,
+          243,
+          256
+        ],
+        "effective": "39",
+        "W": "-20736",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        81,
+        175,
+        256
+      ],
+      "pair": "54",
+      "oldClosed": "36",
+      "newClosed": "51",
+      "bound": "51",
+      "oldPairClosed": "36",
+      "B": "51",
+      "U": "178",
+      "V": "150",
+      "H": "7",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "18928",
+      "T": "9228",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 7,
+      "hybrid": "25",
+      "audit": {
+        "t": [
+          81,
+          175,
+          256
+        ],
+        "effective": "105",
+        "W": "138240",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        288,
+        289
+      ],
+      "pair": "96",
+      "oldClosed": "158",
+      "newClosed": "113",
+      "bound": "96",
+      "oldPairClosed": "96",
+      "B": "113",
+      "U": "113",
+      "V": "360",
+      "H": "2",
+      "pivots": [
+        "3",
+        "17"
+      ],
+      "Q": "25992",
+      "T": "13129",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "minimum": 24,
+      "hybrid": "58",
+      "audit": {
+        "t": [
+          1,
+          288,
+          289
+        ],
+        "effective": "102",
+        "W": "-816",
+        "oneUnit": [
+          {
+            "singleton": "289",
+            "other": "288",
+            "effectiveOther": "6",
+            "lower": "24"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        100,
+        243,
+        343
+      ],
+      "pair": "81",
+      "oldClosed": "27",
+      "newClosed": "32",
+      "bound": "32",
+      "oldPairClosed": "27",
+      "B": "32",
+      "U": "505",
+      "V": "1042",
+      "H": "35",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "38115",
+      "T": "17202",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 5,
+      "hybrid": "15",
+      "audit": {
+        "t": [
+          100,
+          243,
+          343
+        ],
+        "effective": "105",
+        "W": "-238140",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        32,
+        343,
+        375
+      ],
+      "pair": "25",
+      "oldClosed": "25",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "25",
+      "B": "21",
+      "U": "205",
+      "V": "1782",
+      "H": "35",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "16940",
+      "T": "6087",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 5,
+      "hybrid": "10",
+      "audit": {
+        "t": [
+          32,
+          343,
+          375
+        ],
+        "effective": "210",
+        "W": "137200",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        5,
+        507,
+        512
+      ],
+      "pair": "78",
+      "oldClosed": "51",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "51",
+      "B": "19",
+      "U": "170",
+      "V": "3240",
+      "H": "26",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "10400",
+      "T": "6470",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 10,
+      "hybrid": "14",
+      "audit": {
+        "t": [
+          5,
+          507,
+          512
+        ],
+        "effective": "390",
+        "W": "16640",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        169,
+        343,
+        512
+      ],
+      "pair": "147",
+      "oldClosed": "191",
+      "newClosed": "173",
+      "bound": "147",
+      "oldPairClosed": "147",
+      "B": "173",
+      "U": "173",
+      "V": "2304",
+      "H": "2",
+      "pivots": [
+        "13",
+        "7"
+      ],
+      "Q": "60552",
+      "T": "32233",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 34,
+      "hybrid": "71",
+      "audit": {
+        "t": [
+          169,
+          343,
+          512
+        ],
+        "effective": "182",
+        "W": "978432",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        512,
+        513
+      ],
+      "pair": "256",
+      "oldClosed": "18",
+      "newClosed": "33",
+      "bound": "33",
+      "oldPairClosed": "18",
+      "B": "33",
+      "U": "313",
+      "V": "54",
+      "H": "19",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "21964",
+      "T": "10383",
+      "pivotChecks": 2,
+      "betterSamePivot": 0,
+      "worseSamePivot": 2,
+      "minimum": 13,
+      "hybrid": "17",
+      "audit": {
+        "t": [
+          1,
+          512,
+          513
+        ],
+        "effective": "38",
+        "W": "-6912",
+        "oneUnit": [
+          {
+            "singleton": "512",
+            "other": "513",
+            "effectiveOther": "19",
+            "lower": "3"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        27,
+        512,
+        539
+      ],
+      "pair": "49",
+      "oldClosed": "51",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "49",
+      "B": "20",
+      "U": "181",
+      "V": "2794",
+      "H": "22",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "9702",
+      "T": "6414",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 7,
+      "hybrid": "15",
+      "audit": {
+        "t": [
+          27,
+          512,
+          539
+        ],
+        "effective": "154",
+        "W": "96768",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        624,
+        625
+      ],
+      "pair": "125",
+      "oldClosed": "23",
+      "newClosed": "28",
+      "bound": "28",
+      "oldPairClosed": "23",
+      "B": "28",
+      "U": "177",
+      "V": "144",
+      "H": "13",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "10933",
+      "T": "5100",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "minimum": 6,
+      "hybrid": "11",
+      "audit": {
+        "t": [
+          1,
+          624,
+          625
+        ],
+        "effective": "195",
+        "W": "-2000",
+        "oneUnit": [
+          {
+            "singleton": "625",
+            "other": "624",
+            "effectiveOther": "39",
+            "lower": "4"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        49,
+        576,
+        625
+      ],
+      "pair": "125",
+      "oldClosed": "63",
+      "newClosed": "80",
+      "bound": "80",
+      "oldPairClosed": "63",
+      "B": "80",
+      "U": "199",
+      "V": "1000",
+      "H": "5",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "32805",
+      "T": "16920",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 8,
+      "hybrid": "43",
+      "audit": {
+        "t": [
+          49,
+          576,
+          625
+        ],
+        "effective": "105",
+        "W": "168000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        81,
+        544,
+        625
+      ],
+      "pair": "27",
+      "oldClosed": "23",
+      "newClosed": "13",
+      "bound": "13",
+      "oldPairClosed": "23",
+      "B": "13",
+      "U": "35",
+      "V": "840",
+      "H": "10",
+      "pivots": [
+        "3",
+        "17"
+      ],
+      "Q": "1960",
+      "T": "1295",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 3,
+      "hybrid": "8",
+      "audit": {
+        "t": [
+          81,
+          544,
+          625
+        ],
+        "effective": "510",
+        "W": "-54000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        675,
+        676
+      ],
+      "pair": "135",
+      "oldClosed": "42",
+      "newClosed": "52",
+      "bound": "52",
+      "oldPairClosed": "42",
+      "B": "52",
+      "U": "1351",
+      "V": "2328",
+      "H": "65",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "182585",
+      "T": "72580",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 9,
+      "hybrid": "21",
+      "audit": {
+        "t": [
+          1,
+          675,
+          676
+        ],
+        "effective": "65",
+        "W": "-7020",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        728,
+        729
+      ],
+      "pair": "243",
+      "oldClosed": "37",
+      "newClosed": "51",
+      "bound": "51",
+      "oldPairClosed": "37",
+      "B": "51",
+      "U": "1275",
+      "V": "648",
+      "H": "91",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "246064",
+      "T": "65673",
+      "pivotChecks": 3,
+      "betterSamePivot": 0,
+      "worseSamePivot": 3,
+      "minimum": 4,
+      "hybrid": "13",
+      "audit": {
+        "t": [
+          1,
+          728,
+          729
+        ],
+        "effective": "182",
+        "W": "-2916",
+        "oneUnit": [
+          {
+            "singleton": "729",
+            "other": "728",
+            "effectiveOther": "182",
+            "lower": "2"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        25,
+        704,
+        729
+      ],
+      "pair": "32",
+      "oldClosed": "43",
+      "newClosed": "65",
+      "bound": "32",
+      "oldPairClosed": "32",
+      "B": "65",
+      "U": "1785",
+      "V": "340",
+      "H": "55",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "239580",
+      "T": "116365",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 6,
+      "hybrid": "31",
+      "audit": {
+        "t": [
+          25,
+          704,
+          729
+        ],
+        "effective": "55",
+        "W": "233280",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        104,
+        625,
+        729
+      ],
+      "pair": "125",
+      "oldClosed": "33",
+      "newClosed": "41",
+      "bound": "41",
+      "oldPairClosed": "33",
+      "B": "41",
+      "U": "807",
+      "V": "1048",
+      "H": "65",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "114660",
+      "T": "34135",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 4,
+      "hybrid": "12",
+      "audit": {
+        "t": [
+          104,
+          625,
+          729
+        ],
+        "effective": "130",
+        "W": "-364500",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        200,
+        529,
+        729
+      ],
+      "pair": "40",
+      "oldClosed": "31",
+      "newClosed": "40",
+      "bound": "40",
+      "oldPairClosed": "31",
+      "B": "40",
+      "U": "769",
+      "V": "656",
+      "H": "46",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "77326",
+      "T": "31416",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 6,
+      "hybrid": "13",
+      "audit": {
+        "t": [
+          200,
+          529,
+          729
+        ],
+        "effective": "230",
+        "W": "670680",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        960,
+        961
+      ],
+      "pair": "96",
+      "oldClosed": "116",
+      "newClosed": "77",
+      "bound": "77",
+      "oldPairClosed": "96",
+      "B": "77",
+      "U": "191",
+      "V": "384",
+      "H": "5",
+      "pivots": [
+        "3",
+        "31"
+      ],
+      "Q": "30420",
+      "T": "15091",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "minimum": 32,
+      "hybrid": "39",
+      "audit": {
+        "t": [
+          1,
+          960,
+          961
+        ],
+        "effective": "465",
+        "W": "-1984",
+        "oneUnit": [
+          {
+            "singleton": "961",
+            "other": "960",
+            "effectiveOther": "15",
+            "lower": "32"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        343,
+        625,
+        968
+      ],
+      "pair": "125",
+      "oldClosed": "48",
+      "newClosed": "59",
+      "bound": "59",
+      "oldPairClosed": "48",
+      "B": "59",
+      "U": "647",
+      "V": "3212",
+      "H": "22",
+      "pivots": [
+        "7",
+        "5"
+      ],
+      "Q": "79200",
+      "T": "41385",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 8,
+      "hybrid": "25",
+      "audit": {
+        "t": [
+          343,
+          625,
+          968
+        ],
+        "effective": "770",
+        "W": "1078000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        1024,
+        1025
+      ],
+      "pair": "512",
+      "oldClosed": "34",
+      "newClosed": "54",
+      "bound": "54",
+      "oldPairClosed": "34",
+      "B": "54",
+      "U": "1106",
+      "V": "200",
+      "H": "41",
+      "pivots": [
+        "2",
+        "5"
+      ],
+      "Q": "124025",
+      "T": "59924",
+      "pivotChecks": 2,
+      "betterSamePivot": 0,
+      "worseSamePivot": 2,
+      "minimum": 12,
+      "hybrid": "32",
+      "audit": {
+        "t": [
+          1,
+          1024,
+          1025
+        ],
+        "effective": "205",
+        "W": "-5120",
+        "oneUnit": [
+          {
+            "singleton": "1024",
+            "other": "1025",
+            "effectiveOther": "205",
+            "lower": "1"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        5,
+        1024,
+        1029
+      ],
+      "pair": "343",
+      "oldClosed": "169",
+      "newClosed": "99",
+      "bound": "99",
+      "oldPairClosed": "169",
+      "B": "99",
+      "U": "344",
+      "V": "2646",
+      "H": "7",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "70000",
+      "T": "36702",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 17,
+      "hybrid": "55",
+      "audit": {
+        "t": [
+          5,
+          1024,
+          1029
+        ],
+        "effective": "105",
+        "W": "-50176",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        1215,
+        1216
+      ],
+      "pair": "243",
+      "oldClosed": "78",
+      "newClosed": "120",
+      "bound": "120",
+      "oldPairClosed": "78",
+      "B": "120",
+      "U": "5673",
+      "V": "2124",
+      "H": "95",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "1390895",
+      "T": "682884",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 9,
+      "hybrid": "59",
+      "audit": {
+        "t": [
+          1,
+          1215,
+          1216
+        ],
+        "effective": "285",
+        "W": "-10368",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        8,
+        1323,
+        1331
+      ],
+      "pair": "63",
+      "oldClosed": "27",
+      "newClosed": "24",
+      "bound": "24",
+      "oldPairClosed": "27",
+      "B": "24",
+      "U": "130",
+      "V": "1210",
+      "H": "11",
+      "pivots": [
+        "2",
+        "7"
+      ],
+      "Q": "6875",
+      "T": "4330",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 5,
+      "hybrid": "9",
+      "audit": {
+        "t": [
+          8,
+          1323,
+          1331
+        ],
+        "effective": "154",
+        "W": "91476",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        81,
+        1250,
+        1331
+      ],
+      "pair": "121",
+      "oldClosed": "46",
+      "newClosed": "39",
+      "bound": "39",
+      "oldPairClosed": "46",
+      "B": "39",
+      "U": "733",
+      "V": "7630",
+      "H": "55",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "88000",
+      "T": "36217",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 9,
+      "hybrid": "19",
+      "audit": {
+        "t": [
+          81,
+          1250,
+          1331
+        ],
+        "effective": "330",
+        "W": "408375",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        243,
+        1088,
+        1331
+      ],
+      "pair": "135",
+      "oldClosed": "65",
+      "newClosed": "86",
+      "bound": "86",
+      "oldPairClosed": "65",
+      "B": "86",
+      "U": "3669",
+      "V": "4654",
+      "H": "187",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "1415403",
+      "T": "320188",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 4,
+      "hybrid": "19",
+      "audit": {
+        "t": [
+          243,
+          1088,
+          1331
+        ],
+        "effective": "561",
+        "W": "2509056",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        640,
+        729,
+        1369
+      ],
+      "pair": "64",
+      "oldClosed": "45",
+      "newClosed": "40",
+      "bound": "40",
+      "oldPairClosed": "45",
+      "B": "40",
+      "U": "793",
+      "V": "2452",
+      "H": "74",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "124394",
+      "T": "34172",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 8,
+      "hybrid": "18",
+      "audit": {
+        "t": [
+          640,
+          729,
+          1369
+        ],
+        "effective": "370",
+        "W": "-15536448",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        256,
+        1331,
+        1587
+      ],
+      "pair": "121",
+      "oldClosed": "46",
+      "newClosed": "53",
+      "bound": "53",
+      "oldPairClosed": "46",
+      "B": "53",
+      "U": "1387",
+      "V": "4094",
+      "H": "69",
+      "pivots": [
+        "2",
+        "11"
+      ],
+      "Q": "201204",
+      "T": "77605",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 6,
+      "hybrid": "12",
+      "audit": {
+        "t": [
+          256,
+          1331,
+          1587
+        ],
+        "effective": "759",
+        "W": "4274688",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        81,
+        1600,
+        1681
+      ],
+      "pair": "54",
+      "oldClosed": "54",
+      "newClosed": "28",
+      "bound": "28",
+      "oldPairClosed": "54",
+      "B": "28",
+      "U": "374",
+      "V": "1640",
+      "H": "41",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "24389",
+      "T": "11620",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 7,
+      "hybrid": "19",
+      "audit": {
+        "t": [
+          81,
+          1600,
+          1681
+        ],
+        "effective": "615",
+        "W": "1062720",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        23,
+        2025,
+        2048
+      ],
+      "pair": "810",
+      "oldClosed": "129",
+      "newClosed": "243",
+      "bound": "243",
+      "oldPairClosed": "129",
+      "B": "243",
+      "U": "13964",
+      "V": "3262",
+      "H": "115",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "6846640",
+      "T": "3396514",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 24,
+      "hybrid": "120",
+      "audit": {
+        "t": [
+          23,
+          2025,
+          2048
+        ],
+        "effective": "690",
+        "W": "-1797120",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        25,
+        2023,
+        2048
+      ],
+      "pair": "119",
+      "oldClosed": "109",
+      "newClosed": "32",
+      "bound": "32",
+      "oldPairClosed": "109",
+      "B": "32",
+      "U": "299",
+      "V": "15072",
+      "H": "34",
+      "pivots": [
+        "5",
+        "7"
+      ],
+      "Q": "37026",
+      "T": "24640",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 17,
+      "hybrid": "25",
+      "audit": {
+        "t": [
+          25,
+          2023,
+          2048
+        ],
+        "effective": "1190",
+        "W": "348160",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        243,
+        1805,
+        2048
+      ],
+      "pair": "81",
+      "oldClosed": "129",
+      "newClosed": "41",
+      "bound": "41",
+      "oldPairClosed": "81",
+      "B": "41",
+      "U": "766",
+      "V": "14684",
+      "H": "38",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "67032",
+      "T": "46090",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 19,
+      "hybrid": "31",
+      "audit": {
+        "t": [
+          243,
+          1805,
+          2048
+        ],
+        "effective": "570",
+        "W": "15759360",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        9,
+        2048,
+        2057
+      ],
+      "pair": "121",
+      "oldClosed": "109",
+      "newClosed": "30",
+      "bound": "30",
+      "oldPairClosed": "109",
+      "B": "30",
+      "U": "380",
+      "V": "13200",
+      "H": "34",
+      "pivots": [
+        "3",
+        "11"
+      ],
+      "Q": "32674",
+      "T": "24600",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 16,
+      "hybrid": "25",
+      "audit": {
+        "t": [
+          9,
+          2048,
+          2057
+        ],
+        "effective": "1122",
+        "W": "135168",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        11,
+        2176,
+        2187
+      ],
+      "pair": "128",
+      "oldClosed": "114",
+      "newClosed": "78",
+      "bound": "78",
+      "oldPairClosed": "114",
+      "B": "78",
+      "U": "129",
+      "V": "17822",
+      "H": "6",
+      "pivots": [
+        "11",
+        "17"
+      ],
+      "Q": "37446",
+      "T": "27884",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 15,
+      "hybrid": "66",
+      "audit": {
+        "t": [
+          11,
+          2176,
+          2187
+        ],
+        "effective": "1122",
+        "W": "-839808",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        139,
+        2048,
+        2187
+      ],
+      "pair": "5103",
+      "oldClosed": "128",
+      "newClosed": "236",
+      "bound": "236",
+      "oldPairClosed": "128",
+      "B": "236",
+      "U": "16367",
+      "V": "138",
+      "H": "139",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "7807491",
+      "T": "3862750",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 64,
+      "hybrid": "127",
+      "audit": {
+        "t": [
+          139,
+          2048,
+          2187
+        ],
+        "effective": "834",
+        "W": "45536256",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        512,
+        1675,
+        2187
+      ],
+      "pair": "567",
+      "oldClosed": "91",
+      "newClosed": "78",
+      "bound": "78",
+      "oldPairClosed": "91",
+      "B": "78",
+      "U": "2974",
+      "V": "11856",
+      "H": "201",
+      "pivots": [
+        "2",
+        "5"
+      ],
+      "Q": "1254441",
+      "T": "243828",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 7,
+      "hybrid": "32",
+      "audit": {
+        "t": [
+          512,
+          1675,
+          2187
+        ],
+        "effective": "2010",
+        "W": "7464960",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        10,
+        2187,
+        2197
+      ],
+      "pair": "507",
+      "oldClosed": "87",
+      "newClosed": "69",
+      "bound": "69",
+      "oldPairClosed": "87",
+      "B": "69",
+      "U": "512",
+      "V": "10214",
+      "H": "15",
+      "pivots": [
+        "2",
+        "13"
+      ],
+      "Q": "73500",
+      "T": "45542",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 10,
+      "hybrid": "47",
+      "audit": {
+        "t": [
+          10,
+          2187,
+          2197
+        ],
+        "effective": "390",
+        "W": "-123201",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        81,
+        2116,
+        2197
+      ],
+      "pair": "46",
+      "oldClosed": "54",
+      "newClosed": "45",
+      "bound": "45",
+      "oldPairClosed": "46",
+      "B": "45",
+      "U": "292",
+      "V": "6084",
+      "H": "13",
+      "pivots": [
+        "3",
+        "23"
+      ],
+      "Q": "27508",
+      "T": "19224",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 6,
+      "hybrid": "14",
+      "audit": {
+        "t": [
+          81,
+          2116,
+          2197
+        ],
+        "effective": "897",
+        "W": "1259388",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        2303,
+        2304
+      ],
+      "pair": "768",
+      "oldClosed": "108",
+      "newClosed": "94",
+      "bound": "94",
+      "oldPairClosed": "108",
+      "B": "94",
+      "U": "2194",
+      "V": "2254",
+      "H": "47",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "424175",
+      "T": "208490",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 18,
+      "hybrid": "46",
+      "audit": {
+        "t": [
+          1,
+          2303,
+          2304
+        ],
+        "effective": "987",
+        "W": "-10752",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        125,
+        2187,
+        2312
+      ],
+      "pair": "272",
+      "oldClosed": "105",
+      "newClosed": "116",
+      "bound": "116",
+      "oldPairClosed": "105",
+      "B": "116",
+      "U": "347",
+      "V": "13674",
+      "H": "6",
+      "pivots": [
+        "5",
+        "17"
+      ],
+      "Q": "82134",
+      "T": "53926",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 10,
+      "hybrid": "72",
+      "audit": {
+        "t": [
+          125,
+          2187,
+          2312
+        ],
+        "effective": "510",
+        "W": "4957200",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        2400,
+        2401
+      ],
+      "pair": "343",
+      "oldClosed": "153",
+      "newClosed": "109",
+      "bound": "109",
+      "oldPairClosed": "153",
+      "B": "109",
+      "U": "543",
+      "V": "2460",
+      "H": "10",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "121000",
+      "T": "61647",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "minimum": 20,
+      "hybrid": "57",
+      "audit": {
+        "t": [
+          1,
+          2400,
+          2401
+        ],
+        "effective": "210",
+        "W": "-27440",
+        "oneUnit": [
+          {
+            "singleton": "2401",
+            "other": "2400",
+            "effectiveOther": "30",
+            "lower": "20"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        25,
+        2376,
+        2401
+      ],
+      "pair": "108",
+      "oldClosed": "62",
+      "newClosed": "30",
+      "bound": "30",
+      "oldPairClosed": "62",
+      "B": "30",
+      "U": "113",
+      "V": "5898",
+      "H": "14",
+      "pivots": [
+        "5",
+        "11"
+      ],
+      "Q": "13454",
+      "T": "9288",
+      "pivotChecks": 7,
+      "betterSamePivot": 5,
+      "worseSamePivot": 1,
+      "minimum": 4,
+      "hybrid": "11",
+      "audit": {
+        "t": [
+          25,
+          2376,
+          2401
+        ],
+        "effective": "770",
+        "W": "185220",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        192,
+        2209,
+        2401
+      ],
+      "pair": "47",
+      "oldClosed": "33",
+      "newClosed": "32",
+      "bound": "32",
+      "oldPairClosed": "33",
+      "B": "32",
+      "U": "335",
+      "V": "4180",
+      "H": "21",
+      "pivots": [
+        "2",
+        "47"
+      ],
+      "Q": "22869",
+      "T": "14900",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 4,
+      "hybrid": "17",
+      "audit": {
+        "t": [
+          192,
+          2209,
+          2401
+        ],
+        "effective": "987",
+        "W": "5158720",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1024,
+        1377,
+        2401
+      ],
+      "pair": "459",
+      "oldClosed": "92",
+      "newClosed": "118",
+      "bound": "118",
+      "oldPairClosed": "92",
+      "B": "118",
+      "U": "6956",
+      "V": "9528",
+      "H": "119",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "1685159",
+      "T": "830336",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 8,
+      "hybrid": "58",
+      "audit": {
+        "t": [
+          1024,
+          1377,
+          2401
+        ],
+        "effective": "357",
+        "W": "37933056",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        99,
+        2401,
+        2500
+      ],
+      "pair": "500",
+      "oldClosed": "78",
+      "newClosed": "54",
+      "bound": "54",
+      "oldPairClosed": "78",
+      "B": "54",
+      "U": "1438",
+      "V": "8090",
+      "H": "55",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "166375",
+      "T": "85742",
+      "pivotChecks": 8,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "minimum": 6,
+      "hybrid": "10",
+      "audit": {
+        "t": [
+          99,
+          2401,
+          2500
+        ],
+        "effective": "1155",
+        "W": "-1543500",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        625,
+        2048,
+        2673
+      ],
+      "pair": "500",
+      "oldClosed": "300",
+      "newClosed": "248",
+      "bound": "248",
+      "oldPairClosed": "300",
+      "B": "248",
+      "U": "743",
+      "V": "20174",
+      "H": "6",
+      "pivots": [
+        "5",
+        "11"
+      ],
+      "Q": "372006",
+      "T": "204438",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 13,
+      "hybrid": "146",
+      "audit": {
+        "t": [
+          625,
+          2048,
+          2673
+        ],
+        "effective": "330",
+        "W": "41472000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        3024,
+        3025
+      ],
+      "pair": "275",
+      "oldClosed": "76",
+      "newClosed": "66",
+      "bound": "66",
+      "oldPairClosed": "76",
+      "B": "66",
+      "U": "2117",
+      "V": "4046",
+      "H": "77",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "345653",
+      "T": "143768",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "minimum": 16,
+      "hybrid": "28",
+      "audit": {
+        "t": [
+          1,
+          3024,
+          3025
+        ],
+        "effective": "385",
+        "W": "-23760",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        875,
+        2197,
+        3072
+      ],
+      "pair": "175",
+      "oldClosed": "133",
+      "newClosed": "48",
+      "bound": "48",
+      "oldPairClosed": "133",
+      "B": "48",
+      "U": "1149",
+      "V": "8184",
+      "H": "65",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "156065",
+      "T": "63336",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 7,
+      "hybrid": "19",
+      "audit": {
+        "t": [
+          875,
+          2197,
+          3072
+        ],
+        "effective": "1365",
+        "W": "-8652800",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        53,
+        3072,
+        3125
+      ],
+      "pair": "1024",
+      "oldClosed": "140",
+      "newClosed": "157",
+      "bound": "157",
+      "oldPairClosed": "140",
+      "B": "157",
+      "U": "4149",
+      "V": "52",
+      "H": "53",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "1323092",
+      "T": "651445",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 19,
+      "hybrid": "77",
+      "audit": {
+        "t": [
+          53,
+          3072,
+          3125
+        ],
+        "effective": "159",
+        "W": "3200000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        128,
+        2997,
+        3125
+      ],
+      "pair": "448",
+      "oldClosed": "88",
+      "newClosed": "85",
+      "bound": "85",
+      "oldPairClosed": "88",
+      "B": "85",
+      "U": "3573",
+      "V": "10908",
+      "H": "111",
+      "pivots": [
+        "2",
+        "5"
+      ],
+      "Q": "820956",
+      "T": "314613",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 11,
+      "hybrid": "35",
+      "audit": {
+        "t": [
+          128,
+          2997,
+          3125
+        ],
+        "effective": "222",
+        "W": "16200000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        11,
+        3125,
+        3136
+      ],
+      "pair": "896",
+      "oldClosed": "175",
+      "newClosed": "326",
+      "bound": "326",
+      "oldPairClosed": "175",
+      "B": "326",
+      "U": "12533",
+      "V": "5386",
+      "H": "77",
+      "pivots": [
+        "5",
+        "2"
+      ],
+      "Q": "8233533",
+      "T": "4091144",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 38,
+      "hybrid": "162",
+      "audit": {
+        "t": [
+          11,
+          3125,
+          3136
+        ],
+        "effective": "77",
+        "W": "-1400000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1024,
+        2187,
+        3211
+      ],
+      "pair": "2560",
+      "oldClosed": "105",
+      "newClosed": "143",
+      "bound": "143",
+      "oldPairClosed": "105",
+      "B": "143",
+      "U": "10223",
+      "V": "8970",
+      "H": "247",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "5121792",
+      "T": "1470859",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 13,
+      "hybrid": "41",
+      "audit": {
+        "t": [
+          1024,
+          2187,
+          3211
+        ],
+        "effective": "741",
+        "W": "213497856",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        25,
+        3456,
+        3481
+      ],
+      "pair": "59",
+      "oldClosed": "89",
+      "newClosed": "59",
+      "bound": "59",
+      "oldPairClosed": "59",
+      "B": "59",
+      "U": "1733",
+      "V": "9470",
+      "H": "118",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "424800",
+      "T": "111717",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 16,
+      "hybrid": "31",
+      "audit": {
+        "t": [
+          25,
+          3456,
+          3481
+        ],
+        "effective": "590",
+        "W": "509760",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        459,
+        3125,
+        3584
+      ],
+      "pair": "512",
+      "oldClosed": "143",
+      "newClosed": "58",
+      "bound": "58",
+      "oldPairClosed": "143",
+      "B": "58",
+      "U": "971",
+      "V": "16560",
+      "H": "34",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "118354",
+      "T": "72878",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 8,
+      "hybrid": "18",
+      "audit": {
+        "t": [
+          459,
+          3125,
+          3584
+        ],
+        "effective": "238",
+        "W": "-21600000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        128,
+        3645,
+        3773
+      ],
+      "pair": "64",
+      "oldClosed": "103",
+      "newClosed": "46",
+      "bound": "46",
+      "oldPairClosed": "64",
+      "B": "46",
+      "U": "791",
+      "V": "12618",
+      "H": "35",
+      "pivots": [
+        "2",
+        "11"
+      ],
+      "Q": "77315",
+      "T": "49004",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 7,
+      "hybrid": "21",
+      "audit": {
+        "t": [
+          128,
+          3645,
+          3773
+        ],
+        "effective": "770",
+        "W": "11430720",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        648,
+        3125,
+        3773
+      ],
+      "pair": "539",
+      "oldClosed": "84",
+      "newClosed": "90",
+      "bound": "90",
+      "oldPairClosed": "84",
+      "B": "90",
+      "U": "3989",
+      "V": "14104",
+      "H": "154",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "1275274",
+      "T": "373114",
+      "pivotChecks": 8,
+      "betterSamePivot": 4,
+      "worseSamePivot": 4,
+      "minimum": 5,
+      "hybrid": "20",
+      "audit": {
+        "t": [
+          648,
+          3125,
+          3773
+        ],
+        "effective": "462",
+        "W": "-16537500",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        3887,
+        3888
+      ],
+      "pair": "3240",
+      "oldClosed": "218",
+      "newClosed": "243",
+      "bound": "243",
+      "oldPairClosed": "218",
+      "B": "243",
+      "U": "8374",
+      "V": "16678",
+      "H": "69",
+      "pivots": [
+        "13",
+        "2"
+      ],
+      "Q": "4107984",
+      "T": "2051560",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 31,
+      "hybrid": "122",
+      "audit": {
+        "t": [
+          1,
+          3887,
+          3888
+        ],
+        "effective": "897",
+        "W": "-16848",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        3968,
+        3969
+      ],
+      "pair": "496",
+      "oldClosed": "102",
+      "newClosed": "139",
+      "bound": "139",
+      "oldPairClosed": "102",
+      "B": "139",
+      "U": "9590",
+      "V": "5322",
+      "H": "217",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "4253200",
+      "T": "1338332",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 14,
+      "hybrid": "43",
+      "audit": {
+        "t": [
+          1,
+          3968,
+          3969
+        ],
+        "effective": "1302",
+        "W": "-12096",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        512,
+        3481,
+        3993
+      ],
+      "pair": "256",
+      "oldClosed": "70",
+      "newClosed": "83",
+      "bound": "83",
+      "oldPairClosed": "70",
+      "B": "83",
+      "U": "3393",
+      "V": "9506",
+      "H": "177",
+      "pivots": [
+        "2",
+        "11"
+      ],
+      "Q": "1248912",
+      "T": "291125",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 5,
+      "hybrid": "19",
+      "audit": {
+        "t": [
+          512,
+          3481,
+          3993
+        ],
+        "effective": "3894",
+        "W": "23758592",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        7,
+        3993,
+        4000
+      ],
+      "pair": "800",
+      "oldClosed": "122",
+      "newClosed": "52",
+      "bound": "52",
+      "oldPairClosed": "122",
+      "B": "52",
+      "U": "1332",
+      "V": "30490",
+      "H": "110",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "308990",
+      "T": "99754",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 6,
+      "hybrid": "23",
+      "audit": {
+        "t": [
+          7,
+          3993,
+          4000
+        ],
+        "effective": "2310",
+        "W": "48400",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        4095,
+        4096
+      ],
+      "pair": "4096",
+      "oldClosed": "99",
+      "newClosed": "130",
+      "bound": "130",
+      "oldPairClosed": "99",
+      "B": "130",
+      "U": "8387",
+      "V": "4172",
+      "H": "195",
+      "pivots": [
+        "7",
+        "2"
+      ],
+      "Q": "3346395",
+      "T": "1094482",
+      "pivotChecks": 4,
+      "betterSamePivot": 0,
+      "worseSamePivot": 4,
+      "minimum": 8,
+      "hybrid": "19",
+      "audit": {
+        "t": [
+          1,
+          4095,
+          4096
+        ],
+        "effective": "1365",
+        "W": "-24576",
+        "oneUnit": [
+          {
+            "singleton": "4096",
+            "other": "4095",
+            "effectiveOther": "1365",
+            "lower": "1"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        125,
+        3971,
+        4096
+      ],
+      "pair": "361",
+      "oldClosed": "160",
+      "newClosed": "46",
+      "bound": "46",
+      "oldPairClosed": "160",
+      "B": "46",
+      "U": "436",
+      "V": "7524",
+      "H": "19",
+      "pivots": [
+        "5",
+        "11"
+      ],
+      "Q": "41971",
+      "T": "27580",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 19,
+      "hybrid": "33",
+      "audit": {
+        "t": [
+          125,
+          3971,
+          4096
+        ],
+        "effective": "1045",
+        "W": "5836800",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        375,
+        3721,
+        4096
+      ],
+      "pair": "125",
+      "oldClosed": "159",
+      "newClosed": "99",
+      "bound": "99",
+      "oldPairClosed": "125",
+      "B": "99",
+      "U": "247",
+      "V": "900",
+      "H": "5",
+      "pivots": [
+        "3",
+        "61"
+      ],
+      "Q": "50000",
+      "T": "25353",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 25,
+      "hybrid": "51",
+      "audit": {
+        "t": [
+          375,
+          3721,
+          4096
+        ],
+        "effective": "915",
+        "W": "-12492800",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        11,
+        4096,
+        4107
+      ],
+      "pair": "222",
+      "oldClosed": "162",
+      "newClosed": "75",
+      "bound": "75",
+      "oldPairClosed": "162",
+      "B": "75",
+      "U": "1370",
+      "V": "7992",
+      "H": "37",
+      "pivots": [
+        "11",
+        "3"
+      ],
+      "Q": "213712",
+      "T": "110742",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 16,
+      "hybrid": "41",
+      "audit": {
+        "t": [
+          11,
+          4096,
+          4107
+        ],
+        "effective": "1221",
+        "W": "303104",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        35,
+        4096,
+        4131
+      ],
+      "pair": "243",
+      "oldClosed": "179",
+      "newClosed": "37",
+      "bound": "37",
+      "oldPairClosed": "179",
+      "B": "37",
+      "U": "250",
+      "V": "13800",
+      "H": "21",
+      "pivots": [
+        "5",
+        "17"
+      ],
+      "Q": "30324",
+      "T": "23050",
+      "pivotChecks": 8,
+      "betterSamePivot": 4,
+      "worseSamePivot": 4,
+      "minimum": 7,
+      "hybrid": "32",
+      "audit": {
+        "t": [
+          35,
+          4096,
+          4131
+        ],
+        "effective": "1785",
+        "W": "-1658880",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        256,
+        3969,
+        4225
+      ],
+      "pair": "512",
+      "oldClosed": "70",
+      "newClosed": "41",
+      "bound": "41",
+      "oldPairClosed": "70",
+      "B": "41",
+      "U": "837",
+      "V": "12074",
+      "H": "105",
+      "pivots": [
+        "2",
+        "13"
+      ],
+      "Q": "185220",
+      "T": "46391",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 4,
+      "hybrid": "10",
+      "audit": {
+        "t": [
+          256,
+          3969,
+          4225
+        ],
+        "effective": "1365",
+        "W": "6289920",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        2048,
+        2187,
+        4235
+      ],
+      "pair": "512",
+      "oldClosed": "137",
+      "newClosed": "107",
+      "bound": "107",
+      "oldPairClosed": "137",
+      "B": "107",
+      "U": "5708",
+      "V": "22352",
+      "H": "110",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "1283040",
+      "T": "633108",
+      "pivotChecks": 7,
+      "betterSamePivot": 3,
+      "worseSamePivot": 4,
+      "minimum": 7,
+      "hybrid": "41",
+      "audit": {
+        "t": [
+          2048,
+          2187,
+          4235
+        ],
+        "effective": "2310",
+        "W": "24634368",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        4374,
+        4375
+      ],
+      "pair": "729",
+      "oldClosed": "787",
+      "newClosed": "375",
+      "bound": "375",
+      "oldPairClosed": "729",
+      "B": "375",
+      "U": "2812",
+      "V": "34412",
+      "H": "15",
+      "pivots": [
+        "2",
+        "7"
+      ],
+      "Q": "2120640",
+      "T": "1088912",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 23,
+      "hybrid": "198",
+      "audit": {
+        "t": [
+          1,
+          4374,
+          4375
+        ],
+        "effective": "210",
+        "W": "-91125",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        49,
+        4864,
+        4913
+      ],
+      "pair": "128",
+      "oldClosed": "144",
+      "newClosed": "41",
+      "bound": "41",
+      "oldPairClosed": "128",
+      "B": "41",
+      "U": "270",
+      "V": "13872",
+      "H": "17",
+      "pivots": [
+        "7",
+        "19"
+      ],
+      "Q": "29988",
+      "T": "24942",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 13,
+      "hybrid": "37",
+      "audit": {
+        "t": [
+          49,
+          4864,
+          4913
+        ],
+        "effective": "2261",
+        "W": "517888",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        128,
+        4913,
+        5041
+      ],
+      "pair": "224",
+      "oldClosed": "39",
+      "newClosed": "52",
+      "bound": "52",
+      "oldPairClosed": "39",
+      "B": "52",
+      "U": "1315",
+      "V": "9940",
+      "H": "71",
+      "pivots": [
+        "2",
+        "17"
+      ],
+      "Q": "148877",
+      "T": "75764",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 17,
+      "hybrid": "37",
+      "audit": {
+        "t": [
+          128,
+          4913,
+          5041
+        ],
+        "effective": "2414",
+        "W": "38083264",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        17,
+        5103,
+        5120
+      ],
+      "pair": "729",
+      "oldClosed": "194",
+      "newClosed": "189",
+      "bound": "189",
+      "oldPairClosed": "194",
+      "B": "189",
+      "U": "11230",
+      "V": "4390",
+      "H": "119",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "4295900",
+      "T": "2126860",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 8,
+      "hybrid": "59",
+      "audit": {
+        "t": [
+          17,
+          5103,
+          5120
+        ],
+        "effective": "595",
+        "W": "746496",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        2187,
+        3125,
+        5312
+      ],
+      "pair": "3125",
+      "oldClosed": "156",
+      "newClosed": "196",
+      "bound": "196",
+      "oldPairClosed": "156",
+      "B": "196",
+      "U": "19061",
+      "V": "15454",
+      "H": "249",
+      "pivots": [
+        "5",
+        "2"
+      ],
+      "Q": "9663441",
+      "T": "3751410",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 18,
+      "hybrid": "79",
+      "audit": {
+        "t": [
+          2187,
+          3125,
+          5312
+        ],
+        "effective": "249",
+        "W": "145800000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1331,
+        4096,
+        5427
+      ],
+      "pair": "121",
+      "oldClosed": "104",
+      "newClosed": "76",
+      "bound": "76",
+      "oldPairClosed": "104",
+      "B": "76",
+      "U": "2533",
+      "V": "1782",
+      "H": "67",
+      "pivots": [
+        "11",
+        "3"
+      ],
+      "Q": "397243",
+      "T": "194290",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 10,
+      "hybrid": "30",
+      "audit": {
+        "t": [
+          1331,
+          4096,
+          5427
+        ],
+        "effective": "2211",
+        "W": "107053056",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        7,
+        5625,
+        5632
+      ],
+      "pair": "512",
+      "oldClosed": "185",
+      "newClosed": "59",
+      "bound": "59",
+      "oldPairClosed": "185",
+      "B": "59",
+      "U": "513",
+      "V": "50844",
+      "H": "30",
+      "pivots": [
+        "7",
+        "11"
+      ],
+      "Q": "108000",
+      "T": "81111",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 7,
+      "hybrid": "43",
+      "audit": {
+        "t": [
+          7,
+          5625,
+          5632
+        ],
+        "effective": "2310",
+        "W": "384000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        2401,
+        3375,
+        5776
+      ],
+      "pair": "343",
+      "oldClosed": "138",
+      "newClosed": "100",
+      "bound": "100",
+      "oldPairClosed": "138",
+      "B": "100",
+      "U": "4747",
+      "V": "19044",
+      "H": "95",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "969095",
+      "T": "493744",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 8,
+      "hybrid": "23",
+      "audit": {
+        "t": [
+          2401,
+          3375,
+          5776
+        ],
+        "effective": "665",
+        "W": "140767200",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        5831,
+        5832
+      ],
+      "pair": "2916",
+      "oldClosed": "684",
+      "newClosed": "834",
+      "bound": "834",
+      "oldPairClosed": "684",
+      "B": "834",
+      "U": "14163",
+      "V": "14236",
+      "H": "34",
+      "pivots": [
+        "7",
+        "3"
+      ],
+      "Q": "23705650",
+      "T": "11826178",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 51,
+      "hybrid": "416",
+      "audit": {
+        "t": [
+          1,
+          5831,
+          5832
+        ],
+        "effective": "238",
+        "W": "-142884",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        19,
+        6125,
+        6144
+      ],
+      "pair": "1024",
+      "oldClosed": "204",
+      "newClosed": "65",
+      "bound": "65",
+      "oldPairClosed": "204",
+      "B": "65",
+      "U": "2049",
+      "V": "58992",
+      "H": "70",
+      "pivots": [
+        "19",
+        "3"
+      ],
+      "Q": "304920",
+      "T": "192177",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 8,
+      "hybrid": "26",
+      "audit": {
+        "t": [
+          19,
+          6125,
+          6144
+        ],
+        "effective": "3990",
+        "W": "537600",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        9,
+        6241,
+        6250
+      ],
+      "pair": "79",
+      "oldClosed": "98",
+      "newClosed": "80",
+      "bound": "79",
+      "oldPairClosed": "79",
+      "B": "80",
+      "U": "3131",
+      "V": "12324",
+      "H": "79",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "518319",
+      "T": "262804",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 41,
+      "hybrid": "56",
+      "audit": {
+        "t": [
+          9,
+          6241,
+          6250
+        ],
+        "effective": "474",
+        "W": "-1481250",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        6399,
+        6400
+      ],
+      "pair": "2133",
+      "oldClosed": "192",
+      "newClosed": "262",
+      "bound": "262",
+      "oldPairClosed": "192",
+      "B": "262",
+      "U": "34132",
+      "V": "16558",
+      "H": "395",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "27321755",
+      "T": "8959142",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 32,
+      "hybrid": "85",
+      "audit": {
+        "t": [
+          1,
+          6399,
+          6400
+        ],
+        "effective": "1185",
+        "W": "-207360",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        6560,
+        6561
+      ],
+      "pair": "2187",
+      "oldClosed": "67",
+      "newClosed": "69",
+      "bound": "69",
+      "oldPairClosed": "67",
+      "B": "69",
+      "U": "2351",
+      "V": "2850",
+      "H": "82",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "401800",
+      "T": "165069",
+      "pivotChecks": 3,
+      "betterSamePivot": 1,
+      "worseSamePivot": 2,
+      "minimum": 7,
+      "hybrid": "28",
+      "audit": {
+        "t": [
+          1,
+          6560,
+          6561
+        ],
+        "effective": "1230",
+        "W": "-104976",
+        "oneUnit": [
+          {
+            "singleton": "6561",
+            "other": "6560",
+            "effectiveOther": "410",
+            "lower": "2"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        161,
+        6400,
+        6561
+      ],
+      "pair": "2187",
+      "oldClosed": "214",
+      "newClosed": "75",
+      "bound": "75",
+      "oldPairClosed": "214",
+      "B": "75",
+      "U": "2583",
+      "V": "35146",
+      "H": "69",
+      "pivots": [
+        "7",
+        "5"
+      ],
+      "Q": "398544",
+      "T": "228871",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 6,
+      "hybrid": "47",
+      "audit": {
+        "t": [
+          161,
+          6400,
+          6561
+        ],
+        "effective": "2415",
+        "W": "-16796160",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        289,
+        6272,
+        6561
+      ],
+      "pair": "896",
+      "oldClosed": "174",
+      "newClosed": "305",
+      "bound": "305",
+      "oldPairClosed": "174",
+      "B": "305",
+      "U": "913",
+      "V": "28472",
+      "H": "6",
+      "pivots": [
+        "17",
+        "7"
+      ],
+      "Q": "561816",
+      "T": "306937",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 16,
+      "hybrid": "165",
+      "audit": {
+        "t": [
+          289,
+          6272,
+          6561
+        ],
+        "effective": "714",
+        "W": "-16656192",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        320,
+        6241,
+        6561
+      ],
+      "pair": "79",
+      "oldClosed": "97",
+      "newClosed": "75",
+      "bound": "75",
+      "oldPairClosed": "79",
+      "B": "75",
+      "U": "559",
+      "V": "17624",
+      "H": "15",
+      "pivots": [
+        "2",
+        "79"
+      ],
+      "Q": "86640",
+      "T": "59549",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 19,
+      "hybrid": "42",
+      "audit": {
+        "t": [
+          320,
+          6241,
+          6561
+        ],
+        "effective": "1185",
+        "W": "-121632192",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        961,
+        5600,
+        6561
+      ],
+      "pair": "400",
+      "oldClosed": "132",
+      "newClosed": "44",
+      "bound": "44",
+      "oldPairClosed": "132",
+      "B": "44",
+      "U": "431",
+      "V": "28976",
+      "H": "30",
+      "pivots": [
+        "31",
+        "7"
+      ],
+      "Q": "60750",
+      "T": "47940",
+      "pivotChecks": 7,
+      "betterSamePivot": 3,
+      "worseSamePivot": 4,
+      "minimum": 6,
+      "hybrid": "20",
+      "audit": {
+        "t": [
+          961,
+          5600,
+          6561
+        ],
+        "effective": "6510",
+        "W": "-48813840",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1024,
+        5537,
+        6561
+      ],
+      "pair": "2187",
+      "oldClosed": "156",
+      "newClosed": "116",
+      "bound": "116",
+      "oldPairClosed": "156",
+      "B": "116",
+      "U": "6702",
+      "V": "40480",
+      "H": "339",
+      "pivots": [
+        "2",
+        "7"
+      ],
+      "Q": "4640571",
+      "T": "817912",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 10,
+      "hybrid": "49",
+      "audit": {
+        "t": [
+          1024,
+          5537,
+          6561
+        ],
+        "effective": "2373",
+        "W": "282175488",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        2209,
+        4352,
+        6561
+      ],
+      "pair": "128",
+      "oldClosed": "133",
+      "newClosed": "117",
+      "bound": "117",
+      "oldPairClosed": "128",
+      "B": "117",
+      "U": "175",
+      "V": "17496",
+      "H": "3",
+      "pivots": [
+        "47",
+        "17"
+      ],
+      "Q": "41772",
+      "T": "37971",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 8,
+      "hybrid": "31",
+      "audit": {
+        "t": [
+          2209,
+          4352,
+          6561
+        ],
+        "effective": "2397",
+        "W": "236825856",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        2401,
+        4160,
+        6561
+      ],
+      "pair": "343",
+      "oldClosed": "91",
+      "newClosed": "34",
+      "bound": "34",
+      "oldPairClosed": "91",
+      "B": "34",
+      "U": "551",
+      "V": "9708",
+      "H": "39",
+      "pivots": [
+        "7",
+        "5"
+      ],
+      "Q": "47775",
+      "T": "28442",
+      "pivotChecks": 7,
+      "betterSamePivot": 3,
+      "worseSamePivot": 4,
+      "minimum": 6,
+      "hybrid": "15",
+      "audit": {
+        "t": [
+          2401,
+          4160,
+          6561
+        ],
+        "effective": "1365",
+        "W": "96018048",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        64,
+        6561,
+        6625
+      ],
+      "pair": "192",
+      "oldClosed": "148",
+      "newClosed": "83",
+      "bound": "83",
+      "oldPairClosed": "148",
+      "B": "83",
+      "U": "317",
+      "V": "50892",
+      "H": "15",
+      "pivots": [
+        "2",
+        "53"
+      ],
+      "Q": "105840",
+      "T": "77203",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 15,
+      "hybrid": "40",
+      "audit": {
+        "t": [
+          64,
+          6561,
+          6625
+        ],
+        "effective": "795",
+        "W": "20995200",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        64,
+        6591,
+        6655
+      ],
+      "pair": "507",
+      "oldClosed": "85",
+      "newClosed": "56",
+      "bound": "56",
+      "oldPairClosed": "85",
+      "B": "56",
+      "U": "1523",
+      "V": "40796",
+      "H": "429",
+      "pivots": [
+        "2",
+        "5"
+      ],
+      "Q": "1393821",
+      "T": "126084",
+      "pivotChecks": 8,
+      "betterSamePivot": 7,
+      "worseSamePivot": 1,
+      "minimum": 1,
+      "hybrid": "10",
+      "audit": {
+        "t": [
+          64,
+          6591,
+          6655
+        ],
+        "effective": "2145",
+        "W": "1308736",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        6655,
+        6656
+      ],
+      "pair": "1331",
+      "oldClosed": "236",
+      "newClosed": "168",
+      "bound": "168",
+      "oldPairClosed": "236",
+      "B": "168",
+      "U": "1843",
+      "V": "48102",
+      "H": "22",
+      "pivots": [
+        "5",
+        "13"
+      ],
+      "Q": "628342",
+      "T": "357726",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 11,
+      "hybrid": "103",
+      "audit": {
+        "t": [
+          1,
+          6655,
+          6656
+        ],
+        "effective": "1430",
+        "W": "-30976",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        784,
+        6075,
+        6859
+      ],
+      "pair": "810",
+      "oldClosed": "125",
+      "newClosed": "73",
+      "bound": "73",
+      "oldPairClosed": "125",
+      "B": "73",
+      "U": "2651",
+      "V": "31314",
+      "H": "105",
+      "pivots": [
+        "2",
+        "19"
+      ],
+      "Q": "574980",
+      "T": "224837",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 3,
+      "hybrid": "16",
+      "audit": {
+        "t": [
+          784,
+          6075,
+          6859
+        ],
+        "effective": "1995",
+        "W": "-16374960",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        6859,
+        6860
+      ],
+      "pair": "980",
+      "oldClosed": "351",
+      "newClosed": "454",
+      "bound": "454",
+      "oldPairClosed": "351",
+      "B": "454",
+      "U": "7943",
+      "V": "23128",
+      "H": "35",
+      "pivots": [
+        "19",
+        "2"
+      ],
+      "Q": "7245875",
+      "T": "3629250",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "minimum": 196,
+      "hybrid": "228",
+      "audit": {
+        "t": [
+          1,
+          6859,
+          6860
+        ],
+        "effective": "665",
+        "W": "212268",
+        "oneUnit": [
+          {
+            "singleton": "6859",
+            "other": "6860",
+            "effectiveOther": "35",
+            "lower": "196"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        16,
+        6859,
+        6875
+      ],
+      "pair": "625",
+      "oldClosed": "86",
+      "newClosed": "44",
+      "bound": "44",
+      "oldPairClosed": "86",
+      "B": "44",
+      "U": "657",
+      "V": "41494",
+      "H": "95",
+      "pivots": [
+        "2",
+        "11"
+      ],
+      "Q": "192375",
+      "T": "70402",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 9,
+      "hybrid": "24",
+      "audit": {
+        "t": [
+          16,
+          6859,
+          6875
+        ],
+        "effective": "1045",
+        "W": "722000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        53,
+        6859,
+        6912
+      ],
+      "pair": "1083",
+      "oldClosed": "673",
+      "newClosed": "302",
+      "bound": "302",
+      "oldPairClosed": "673",
+      "B": "302",
+      "U": "7995",
+      "V": "52",
+      "H": "53",
+      "pivots": [
+        "19",
+        "3"
+      ],
+      "Q": "4865877",
+      "T": "2414542",
+      "pivotChecks": 5,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "minimum": 63,
+      "hybrid": "127",
+      "audit": {
+        "t": [
+          53,
+          6859,
+          6912
+        ],
+        "effective": "1007",
+        "W": "-2495232",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1183,
+        6561,
+        7744
+      ],
+      "pair": "704",
+      "oldClosed": "207",
+      "newClosed": "81",
+      "bound": "81",
+      "oldPairClosed": "207",
+      "B": "81",
+      "U": "1577",
+      "V": "37176",
+      "H": "39",
+      "pivots": [
+        "7",
+        "11"
+      ],
+      "Q": "262236",
+      "T": "164913",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 6,
+      "hybrid": "40",
+      "audit": {
+        "t": [
+          1183,
+          6561,
+          7744
+        ],
+        "effective": "3003",
+        "W": "-20015424",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        3087,
+        4913,
+        8000
+      ],
+      "pair": "441",
+      "oldClosed": "105",
+      "newClosed": "56",
+      "bound": "56",
+      "oldPairClosed": "105",
+      "B": "56",
+      "U": "975",
+      "V": "9046",
+      "H": "35",
+      "pivots": [
+        "3",
+        "17"
+      ],
+      "Q": "113715",
+      "T": "63646",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 4,
+      "hybrid": "16",
+      "audit": {
+        "t": [
+          3087,
+          4913,
+          8000
+        ],
+        "effective": "1785",
+        "W": "-67972800",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        19,
+        8000,
+        8019
+      ],
+      "pair": "729",
+      "oldClosed": "214",
+      "newClosed": "205",
+      "bound": "205",
+      "oldPairClosed": "214",
+      "B": "205",
+      "U": "20838",
+      "V": "7308",
+      "H": "209",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "8869124",
+      "T": "4279098",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 9,
+      "hybrid": "37",
+      "audit": {
+        "t": [
+          19,
+          8000,
+          8019
+        ],
+        "effective": "1045",
+        "W": "1166400",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        9,
+        8183,
+        8192
+      ],
+      "pair": "49",
+      "oldClosed": "236",
+      "newClosed": "69",
+      "bound": "49",
+      "oldPairClosed": "49",
+      "B": "69",
+      "U": "2344",
+      "V": "61382",
+      "H": "334",
+      "pivots": [
+        "3",
+        "7"
+      ],
+      "Q": "686000",
+      "T": "218365",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 23,
+      "hybrid": "42",
+      "audit": {
+        "t": [
+          9,
+          8183,
+          8192
+        ],
+        "effective": "7014",
+        "W": "774144",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        11,
+        8181,
+        8192
+      ],
+      "pair": "81",
+      "oldClosed": "254",
+      "newClosed": "148",
+      "bound": "81",
+      "oldPairClosed": "81",
+      "B": "148",
+      "U": "10909",
+      "V": "61348",
+      "H": "202",
+      "pivots": [
+        "11",
+        "3"
+      ],
+      "Q": "4484602",
+      "T": "1675880",
+      "pivotChecks": 5,
+      "betterSamePivot": 2,
+      "worseSamePivot": 3,
+      "minimum": 16,
+      "hybrid": "75",
+      "audit": {
+        "t": [
+          11,
+          8181,
+          8192
+        ],
+        "effective": "6666",
+        "W": "-552960",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        8575,
+        8576
+      ],
+      "pair": "1715",
+      "oldClosed": "194",
+      "newClosed": "259",
+      "bound": "259",
+      "oldPairClosed": "194",
+      "B": "259",
+      "U": "33446",
+      "V": "30498",
+      "H": "469",
+      "pivots": [
+        "5",
+        "2"
+      ],
+      "Q": "31704400",
+      "T": "8693012",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 21,
+      "hybrid": "71",
+      "audit": {
+        "t": [
+          1,
+          8575,
+          8576
+        ],
+        "effective": "4690",
+        "W": "-62720",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        343,
+        8405,
+        8748
+      ],
+      "pair": "410",
+      "oldClosed": "178",
+      "newClosed": "61",
+      "bound": "61",
+      "oldPairClosed": "178",
+      "B": "61",
+      "U": "1828",
+      "V": "57224",
+      "H": "123",
+      "pivots": [
+        "7",
+        "5"
+      ],
+      "Q": "472812",
+      "T": "168732",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 3,
+      "hybrid": "24",
+      "audit": {
+        "t": [
+          343,
+          8405,
+          8748
+        ],
+        "effective": "4305",
+        "W": "5858244",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        16,
+        9245,
+        9261
+      ],
+      "pair": "215",
+      "oldClosed": "125",
+      "newClosed": "43",
+      "bound": "43",
+      "oldPairClosed": "125",
+      "B": "43",
+      "U": "462",
+      "V": "31210",
+      "H": "35",
+      "pivots": [
+        "2",
+        "43"
+      ],
+      "Q": "67760",
+      "T": "51076",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 3,
+      "hybrid": "17",
+      "audit": {
+        "t": [
+          16,
+          9245,
+          9261
+        ],
+        "effective": "1505",
+        "W": "910224",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1125,
+        8192,
+        9317
+      ],
+      "pair": "847",
+      "oldClosed": "242",
+      "newClosed": "64",
+      "bound": "64",
+      "oldPairClosed": "242",
+      "B": "64",
+      "U": "2006",
+      "V": "80158",
+      "H": "66",
+      "pivots": [
+        "5",
+        "7"
+      ],
+      "Q": "278850",
+      "T": "208542",
+      "pivotChecks": 8,
+      "betterSamePivot": 4,
+      "worseSamePivot": 4,
+      "minimum": 9,
+      "hybrid": "37",
+      "audit": {
+        "t": [
+          1125,
+          8192,
+          9317
+        ],
+        "effective": "2310",
+        "W": "74342400",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1183,
+        8192,
+        9375
+      ],
+      "pair": "2048",
+      "oldClosed": "258",
+      "newClosed": "245",
+      "bound": "245",
+      "oldPairClosed": "258",
+      "B": "245",
+      "U": "9544",
+      "V": "61682",
+      "H": "78",
+      "pivots": [
+        "7",
+        "5"
+      ],
+      "Q": "4720248",
+      "T": "2399962",
+      "pivotChecks": 8,
+      "betterSamePivot": 4,
+      "worseSamePivot": 4,
+      "minimum": 13,
+      "hybrid": "127",
+      "audit": {
+        "t": [
+          1183,
+          8192,
+          9375
+        ],
+        "effective": "546",
+        "W": "-166400000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        9375,
+        9376
+      ],
+      "pair": "3125",
+      "oldClosed": "190",
+      "newClosed": "231",
+      "bound": "231",
+      "oldPairClosed": "190",
+      "B": "231",
+      "U": "26565",
+      "V": "9344",
+      "H": "293",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "12487168",
+      "T": "6143907",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "minimum": 50,
+      "hybrid": "104",
+      "audit": {
+        "t": [
+          1,
+          9375,
+          9376
+        ],
+        "effective": "1758",
+        "W": "-350000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        1,
+        9408,
+        9409
+      ],
+      "pair": "1344",
+      "oldClosed": "816",
+      "newClosed": "476",
+      "bound": "476",
+      "oldPairClosed": "816",
+      "B": "476",
+      "U": "1665",
+      "V": "8064",
+      "H": "7",
+      "pivots": [
+        "3",
+        "97"
+      ],
+      "Q": "1592703",
+      "T": "800604",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "minimum": 224,
+      "hybrid": "241",
+      "audit": {
+        "t": [
+          1,
+          9408,
+          9409
+        ],
+        "effective": "2037",
+        "W": "43456",
+        "oneUnit": [
+          {
+            "singleton": "9409",
+            "other": "9408",
+            "effectiveOther": "21",
+            "lower": "224"
+          }
+        ]
+      }
+    },
+    {
+      "t": [
+        1,
+        9800,
+        9801
+      ],
+      "pair": "1225",
+      "oldClosed": "135",
+      "newClosed": "131",
+      "bound": "131",
+      "oldPairClosed": "135",
+      "B": "131",
+      "U": "8494",
+      "V": "24660",
+      "H": "154",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "2683296",
+      "T": "1137374",
+      "pivotChecks": 6,
+      "betterSamePivot": 5,
+      "worseSamePivot": 1,
+      "minimum": 6,
+      "hybrid": "36",
+      "audit": {
+        "t": [
+          1,
+          9800,
+          9801
+        ],
+        "effective": "2310",
+        "W": "-41580",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        25,
+        9801,
+        9826
+      ],
+      "pair": "297",
+      "oldClosed": "147",
+      "newClosed": "60",
+      "bound": "60",
+      "oldPairClosed": "147",
+      "B": "60",
+      "U": "1792",
+      "V": "58793",
+      "H": "102",
+      "pivots": [
+        "5",
+        "11"
+      ],
+      "Q": "379542",
+      "T": "166313",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 6,
+      "hybrid": "16",
+      "audit": {
+        "t": [
+          25,
+          9801,
+          9826
+        ],
+        "effective": "5610",
+        "W": "858330",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        3125,
+        6859,
+        9984
+      ],
+      "pair": "361",
+      "oldClosed": "220",
+      "newClosed": "114",
+      "bound": "114",
+      "oldPairClosed": "220",
+      "B": "114",
+      "U": "6453",
+      "V": "28710",
+      "H": "247",
+      "pivots": [
+        "5",
+        "3"
+      ],
+      "Q": "3266575",
+      "T": "764352",
+      "pivotChecks": 7,
+      "betterSamePivot": 5,
+      "worseSamePivot": 2,
+      "minimum": 13,
+      "hybrid": "29",
+      "audit": {
+        "t": [
+          3125,
+          6859,
+          9984
+        ],
+        "effective": "741",
+        "W": "288800000",
+        "oneUnit": []
+      }
+    },
+    {
+      "t": [
+        2197,
+        7803,
+        10000
+      ],
+      "pair": "306",
+      "oldClosed": "193",
+      "newClosed": "178",
+      "bound": "178",
+      "oldPairClosed": "193",
+      "B": "178",
+      "U": "15803",
+      "V": "20772",
+      "H": "221",
+      "pivots": [
+        "3",
+        "5"
+      ],
+      "Q": "7081061",
+      "T": "2833706",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 3,
+      "minimum": 11,
+      "hybrid": "26",
+      "audit": {
+        "t": [
+          2197,
+          7803,
+          10000
+        ],
+        "effective": "1105",
+        "W": "-155142000",
+        "oneUnit": []
+      }
+    }
+  ],
+  "consecutiveRows": [
+    {
+      "t": [
+        1,
+        1000,
+        1001
+      ],
+      "pair": "600",
+      "oldClosed": "50",
+      "newClosed": "37",
+      "bound": "37",
+      "oldPairClosed": "50",
+      "B": "37",
+      "U": "677",
+      "V": "3268",
+      "H": "154",
+      "pivots": [
+        "5",
+        "13"
+      ],
+      "Q": "222376",
+      "T": "28317",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1001,
+        1002
+      ],
+      "pair": "77",
+      "oldClosed": "34",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "34",
+      "B": "19",
+      "U": "149",
+      "V": "3003",
+      "H": "858",
+      "pivots": [
+        "7",
+        "167"
+      ],
+      "Q": "343200",
+      "T": "5834",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1002,
+        1003
+      ],
+      "pair": "17",
+      "oldClosed": "31",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "17",
+      "B": "17",
+      "U": "65",
+      "V": "2155",
+      "H": "354",
+      "pivots": [
+        "167",
+        "17"
+      ],
+      "Q": "34992",
+      "T": "2563",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1003,
+        1004
+      ],
+      "pair": "17",
+      "oldClosed": "33",
+      "newClosed": "13",
+      "bound": "13",
+      "oldPairClosed": "17",
+      "B": "13",
+      "U": "63",
+      "V": "986",
+      "H": "59",
+      "pivots": [
+        "17",
+        "251"
+      ],
+      "Q": "2744",
+      "T": "1040",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1004,
+        1005
+      ],
+      "pair": "15",
+      "oldClosed": "40",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "15",
+      "B": "15",
+      "U": "19",
+      "V": "1474",
+      "H": "15",
+      "pivots": [
+        "251",
+        "67"
+      ],
+      "Q": "3840",
+      "T": "1759",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1005,
+        1006
+      ],
+      "pair": "15",
+      "oldClosed": "33",
+      "newClosed": "16",
+      "bound": "15",
+      "oldPairClosed": "15",
+      "B": "16",
+      "U": "17",
+      "V": "1977",
+      "H": "30",
+      "pivots": [
+        "67",
+        "503"
+      ],
+      "Q": "8670",
+      "T": "2249",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1006,
+        1007
+      ],
+      "pair": "19",
+      "oldClosed": "25",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "19",
+      "B": "15",
+      "U": "55",
+      "V": "1491",
+      "H": "106",
+      "pivots": [
+        "503",
+        "19"
+      ],
+      "Q": "8192",
+      "T": "1613",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1007,
+        1008
+      ],
+      "pair": "144",
+      "oldClosed": "54",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "54",
+      "B": "19",
+      "U": "163",
+      "V": "2298",
+      "H": "57",
+      "pivots": [
+        "53",
+        "7"
+      ],
+      "Q": "22800",
+      "T": "5395",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1008,
+        1009
+      ],
+      "pair": "144",
+      "oldClosed": "135",
+      "newClosed": "97",
+      "bound": "97",
+      "oldPairClosed": "135",
+      "B": "97",
+      "U": "145",
+      "V": "1344",
+      "H": "3",
+      "pivots": [
+        "7",
+        "1009"
+      ],
+      "Q": "28812",
+      "T": "15409",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "55"
+    },
+    {
+      "t": [
+        1,
+        1009,
+        1010
+      ],
+      "pair": "10",
+      "oldClosed": "27",
+      "newClosed": "17",
+      "bound": "10",
+      "oldPairClosed": "10",
+      "B": "17",
+      "U": "11",
+      "V": "1313",
+      "H": "10",
+      "pivots": [
+        "1009",
+        "101"
+      ],
+      "Q": "3240",
+      "T": "1500",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1010,
+        1011
+      ],
+      "pair": "10",
+      "oldClosed": "33",
+      "newClosed": "16",
+      "bound": "10",
+      "oldPairClosed": "10",
+      "B": "16",
+      "U": "13",
+      "V": "1987",
+      "H": "30",
+      "pivots": [
+        "101",
+        "337"
+      ],
+      "Q": "8670",
+      "T": "2195",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 1,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1011,
+        1012
+      ],
+      "pair": "44",
+      "oldClosed": "39",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "39",
+      "B": "15",
+      "U": "95",
+      "V": "1642",
+      "H": "69",
+      "pivots": [
+        "337",
+        "11"
+      ],
+      "Q": "12288",
+      "T": "2759",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1012,
+        1013
+      ],
+      "pair": "44",
+      "oldClosed": "34",
+      "newClosed": "13",
+      "bound": "13",
+      "oldPairClosed": "34",
+      "B": "13",
+      "U": "45",
+      "V": "920",
+      "H": "11",
+      "pivots": [
+        "23",
+        "1013"
+      ],
+      "Q": "2156",
+      "T": "1505",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1013,
+        1014
+      ],
+      "pair": "156",
+      "oldClosed": "32",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "32",
+      "B": "27",
+      "U": "339",
+      "V": "2379",
+      "H": "26",
+      "pivots": [
+        "1013",
+        "3"
+      ],
+      "Q": "20384",
+      "T": "11532",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 0,
+      "hybrid": "16"
+    },
+    {
+      "t": [
+        1,
+        1014,
+        1015
+      ],
+      "pair": "156",
+      "oldClosed": "38",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "38",
+      "B": "20",
+      "U": "191",
+      "V": "2865",
+      "H": "210",
+      "pivots": [
+        "13",
+        "29"
+      ],
+      "Q": "92610",
+      "T": "6685",
+      "pivotChecks": 9,
+      "betterSamePivot": 8,
+      "worseSamePivot": 0,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1015,
+        1016
+      ],
+      "pair": "35",
+      "oldClosed": "44",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "35",
+      "B": "19",
+      "U": "153",
+      "V": "3316",
+      "H": "290",
+      "pivots": [
+        "7",
+        "127"
+      ],
+      "Q": "80000",
+      "T": "5908",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1016,
+        1017
+      ],
+      "pair": "9",
+      "oldClosed": "48",
+      "newClosed": "31",
+      "bound": "9",
+      "oldPairClosed": "9",
+      "B": "31",
+      "U": "17",
+      "V": "2880",
+      "H": "6",
+      "pivots": [
+        "127",
+        "113"
+      ],
+      "Q": "6144",
+      "T": "3407",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1017,
+        1018
+      ],
+      "pair": "9",
+      "oldClosed": "35",
+      "newClosed": "25",
+      "bound": "9",
+      "oldPairClosed": "9",
+      "B": "25",
+      "U": "11",
+      "V": "1865",
+      "H": "6",
+      "pivots": [
+        "113",
+        "509"
+      ],
+      "Q": "4056",
+      "T": "2140",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1018,
+        1019
+      ],
+      "pair": "2",
+      "oldClosed": "23",
+      "newClosed": "23",
+      "bound": "2",
+      "oldPairClosed": "2",
+      "B": "23",
+      "U": "3",
+      "V": "509",
+      "H": "2",
+      "pivots": [
+        "509",
+        "1019"
+      ],
+      "Q": "1152",
+      "T": "578",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "2"
+    },
+    {
+      "t": [
+        1,
+        1019,
+        1020
+      ],
+      "pair": "60",
+      "oldClosed": "41",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "41",
+      "B": "15",
+      "U": "61",
+      "V": "1496",
+      "H": "15",
+      "pivots": [
+        "1019",
+        "17"
+      ],
+      "Q": "3840",
+      "T": "2411",
+      "pivotChecks": 4,
+      "betterSamePivot": 3,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1020,
+        1021
+      ],
+      "pair": "60",
+      "oldClosed": "41",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "41",
+      "B": "15",
+      "U": "61",
+      "V": "1496",
+      "H": "15",
+      "pivots": [
+        "17",
+        "1021"
+      ],
+      "Q": "3840",
+      "T": "2411",
+      "pivotChecks": 4,
+      "betterSamePivot": 3,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1021,
+        1022
+      ],
+      "pair": "14",
+      "oldClosed": "26",
+      "newClosed": "15",
+      "bound": "14",
+      "oldPairClosed": "14",
+      "B": "15",
+      "U": "15",
+      "V": "1387",
+      "H": "14",
+      "pivots": [
+        "1021",
+        "73"
+      ],
+      "Q": "3584",
+      "T": "1612",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1022,
+        1023
+      ],
+      "pair": "33",
+      "oldClosed": "34",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "33",
+      "B": "19",
+      "U": "179",
+      "V": "3131",
+      "H": "4818",
+      "pivots": [
+        "7",
+        "31"
+      ],
+      "Q": "528000",
+      "T": "5790",
+      "pivotChecks": 9,
+      "betterSamePivot": 7,
+      "worseSamePivot": 2,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1023,
+        1024
+      ],
+      "pair": "5120",
+      "oldClosed": "75",
+      "newClosed": "105",
+      "bound": "105",
+      "oldPairClosed": "75",
+      "B": "105",
+      "U": "5461",
+      "V": "1920",
+      "H": "341",
+      "pivots": [
+        "3",
+        "2"
+      ],
+      "Q": "3831476",
+      "T": "575325",
+      "pivotChecks": 3,
+      "betterSamePivot": 0,
+      "worseSamePivot": 3,
+      "hybrid": "21"
+    },
+    {
+      "t": [
+        1,
+        1024,
+        1025
+      ],
+      "pair": "512",
+      "oldClosed": "34",
+      "newClosed": "54",
+      "bound": "54",
+      "oldPairClosed": "34",
+      "B": "54",
+      "U": "1106",
+      "V": "200",
+      "H": "41",
+      "pivots": [
+        "2",
+        "5"
+      ],
+      "Q": "124025",
+      "T": "59924",
+      "pivotChecks": 2,
+      "betterSamePivot": 0,
+      "worseSamePivot": 2,
+      "hybrid": "32"
+    },
+    {
+      "t": [
+        1,
+        1025,
+        1026
+      ],
+      "pair": "54",
+      "oldClosed": "46",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "46",
+      "B": "21",
+      "U": "79",
+      "V": "2153",
+      "H": "10",
+      "pivots": [
+        "41",
+        "19"
+      ],
+      "Q": "4840",
+      "T": "3812",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1026,
+        1027
+      ],
+      "pair": "54",
+      "oldClosed": "42",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "42",
+      "B": "15",
+      "U": "67",
+      "V": "1461",
+      "H": "26",
+      "pivots": [
+        "19",
+        "79"
+      ],
+      "Q": "6656",
+      "T": "2466",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1027,
+        1028
+      ],
+      "pair": "13",
+      "oldClosed": "34",
+      "newClosed": "13",
+      "bound": "13",
+      "oldPairClosed": "13",
+      "B": "13",
+      "U": "83",
+      "V": "1014",
+      "H": "79",
+      "pivots": [
+        "13",
+        "257"
+      ],
+      "Q": "2744",
+      "T": "1248",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1028,
+        1029
+      ],
+      "pair": "343",
+      "oldClosed": "43",
+      "newClosed": "53",
+      "bound": "53",
+      "oldPairClosed": "43",
+      "B": "53",
+      "U": "1371",
+      "V": "3670",
+      "H": "1799",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "1102248",
+      "T": "75521",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1029,
+        1030
+      ],
+      "pair": "343",
+      "oldClosed": "39",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "39",
+      "B": "27",
+      "U": "353",
+      "V": "3985",
+      "H": "70",
+      "pivots": [
+        "3",
+        "103"
+      ],
+      "Q": "54880",
+      "T": "13516",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1030,
+        1031
+      ],
+      "pair": "10",
+      "oldClosed": "28",
+      "newClosed": "17",
+      "bound": "10",
+      "oldPairClosed": "10",
+      "B": "17",
+      "U": "11",
+      "V": "1339",
+      "H": "10",
+      "pivots": [
+        "103",
+        "1031"
+      ],
+      "Q": "3240",
+      "T": "1526",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1031,
+        1032
+      ],
+      "pair": "24",
+      "oldClosed": "44",
+      "newClosed": "27",
+      "bound": "24",
+      "oldPairClosed": "24",
+      "B": "27",
+      "U": "345",
+      "V": "2556",
+      "H": "86",
+      "pivots": [
+        "1031",
+        "3"
+      ],
+      "Q": "43904",
+      "T": "11511",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1032,
+        1033
+      ],
+      "pair": "24",
+      "oldClosed": "44",
+      "newClosed": "27",
+      "bound": "24",
+      "oldPairClosed": "24",
+      "B": "27",
+      "U": "345",
+      "V": "2556",
+      "H": "86",
+      "pivots": [
+        "3",
+        "1033"
+      ],
+      "Q": "43904",
+      "T": "11511",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1033,
+        1034
+      ],
+      "pair": "22",
+      "oldClosed": "26",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "22",
+      "B": "15",
+      "U": "95",
+      "V": "1529",
+      "H": "94",
+      "pivots": [
+        "1033",
+        "11"
+      ],
+      "Q": "8192",
+      "T": "2272",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1034,
+        1035
+      ],
+      "pair": "45",
+      "oldClosed": "40",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "40",
+      "B": "20",
+      "U": "139",
+      "V": "3737",
+      "H": "1410",
+      "pivots": [
+        "11",
+        "23"
+      ],
+      "Q": "277830",
+      "T": "5945",
+      "pivotChecks": 9,
+      "betterSamePivot": 7,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1035,
+        1036
+      ],
+      "pair": "45",
+      "oldClosed": "47",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "45",
+      "B": "19",
+      "U": "73",
+      "V": "3096",
+      "H": "105",
+      "pivots": [
+        "23",
+        "37"
+      ],
+      "Q": "42000",
+      "T": "4483",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1036,
+        1037
+      ],
+      "pair": "28",
+      "oldClosed": "36",
+      "newClosed": "16",
+      "bound": "16",
+      "oldPairClosed": "28",
+      "B": "16",
+      "U": "89",
+      "V": "1908",
+      "H": "427",
+      "pivots": [
+        "37",
+        "17"
+      ],
+      "Q": "34391",
+      "T": "2584",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1037,
+        1038
+      ],
+      "pair": "17",
+      "oldClosed": "31",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "17",
+      "B": "17",
+      "U": "67",
+      "V": "2231",
+      "H": "366",
+      "pivots": [
+        "17",
+        "173"
+      ],
+      "Q": "34992",
+      "T": "2639",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1038,
+        1039
+      ],
+      "pair": "6",
+      "oldClosed": "30",
+      "newClosed": "21",
+      "bound": "6",
+      "oldPairClosed": "6",
+      "B": "21",
+      "U": "7",
+      "V": "1211",
+      "H": "6",
+      "pivots": [
+        "173",
+        "1039"
+      ],
+      "Q": "2904",
+      "T": "1358",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1039,
+        1040
+      ],
+      "pair": "80",
+      "oldClosed": "49",
+      "newClosed": "33",
+      "bound": "33",
+      "oldPairClosed": "49",
+      "B": "33",
+      "U": "209",
+      "V": "960",
+      "H": "13",
+      "pivots": [
+        "1039",
+        "5"
+      ],
+      "Q": "15028",
+      "T": "7857",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "19"
+    },
+    {
+      "t": [
+        1,
+        1040,
+        1041
+      ],
+      "pair": "80",
+      "oldClosed": "53",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "53",
+      "B": "15",
+      "U": "83",
+      "V": "1526",
+      "H": "15",
+      "pivots": [
+        "13",
+        "347"
+      ],
+      "Q": "3840",
+      "T": "2771",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1041,
+        1042
+      ],
+      "pair": "3",
+      "oldClosed": "30",
+      "newClosed": "21",
+      "bound": "3",
+      "oldPairClosed": "3",
+      "B": "21",
+      "U": "5",
+      "V": "1215",
+      "H": "6",
+      "pivots": [
+        "347",
+        "521"
+      ],
+      "Q": "2904",
+      "T": "1320",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1042,
+        1043
+      ],
+      "pair": "7",
+      "oldClosed": "27",
+      "newClosed": "15",
+      "bound": "7",
+      "oldPairClosed": "7",
+      "B": "15",
+      "U": "9",
+      "V": "1415",
+      "H": "14",
+      "pivots": [
+        "521",
+        "149"
+      ],
+      "Q": "3584",
+      "T": "1550",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1043,
+        1044
+      ],
+      "pair": "36",
+      "oldClosed": "44",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "36",
+      "B": "17",
+      "U": "43",
+      "V": "2286",
+      "H": "21",
+      "pivots": [
+        "149",
+        "29"
+      ],
+      "Q": "6804",
+      "T": "3017",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1044,
+        1045
+      ],
+      "pair": "55",
+      "oldClosed": "47",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "47",
+      "B": "19",
+      "U": "131",
+      "V": "3218",
+      "H": "285",
+      "pivots": [
+        "29",
+        "11"
+      ],
+      "Q": "114000",
+      "T": "5707",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1045,
+        1046
+      ],
+      "pair": "55",
+      "oldClosed": "30",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "30",
+      "B": "17",
+      "U": "97",
+      "V": "2349",
+      "H": "190",
+      "pivots": [
+        "11",
+        "523"
+      ],
+      "Q": "58320",
+      "T": "3943",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1046,
+        1047
+      ],
+      "pair": "3",
+      "oldClosed": "30",
+      "newClosed": "21",
+      "bound": "3",
+      "oldPairClosed": "3",
+      "B": "21",
+      "U": "5",
+      "V": "1221",
+      "H": "6",
+      "pivots": [
+        "523",
+        "349"
+      ],
+      "Q": "2904",
+      "T": "1326",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1047,
+        1048
+      ],
+      "pair": "8",
+      "oldClosed": "44",
+      "newClosed": "27",
+      "bound": "8",
+      "oldPairClosed": "8",
+      "B": "27",
+      "U": "357",
+      "V": "2616",
+      "H": "698",
+      "pivots": [
+        "3",
+        "131"
+      ],
+      "Q": "43904",
+      "T": "11292",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1048,
+        1049
+      ],
+      "pair": "8",
+      "oldClosed": "40",
+      "newClosed": "40",
+      "bound": "8",
+      "oldPairClosed": "8",
+      "B": "40",
+      "U": "9",
+      "V": "1572",
+      "H": "2",
+      "pivots": [
+        "131",
+        "1049"
+      ],
+      "Q": "3362",
+      "T": "1932",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1049,
+        1050
+      ],
+      "pair": "150",
+      "oldClosed": "39",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "39",
+      "B": "18",
+      "U": "151",
+      "V": "2905",
+      "H": "30",
+      "pivots": [
+        "1049",
+        "7"
+      ],
+      "Q": "10830",
+      "T": "5623",
+      "pivotChecks": 4,
+      "betterSamePivot": 4,
+      "worseSamePivot": 0,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1050,
+        1051
+      ],
+      "pair": "150",
+      "oldClosed": "39",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "39",
+      "B": "18",
+      "U": "151",
+      "V": "2905",
+      "H": "30",
+      "pivots": [
+        "7",
+        "1051"
+      ],
+      "Q": "10830",
+      "T": "5623",
+      "pivotChecks": 4,
+      "betterSamePivot": 4,
+      "worseSamePivot": 0,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1051,
+        1052
+      ],
+      "pair": "4",
+      "oldClosed": "33",
+      "newClosed": "10",
+      "bound": "4",
+      "oldPairClosed": "4",
+      "B": "10",
+      "U": "5",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "1051",
+        "263"
+      ],
+      "Q": "121",
+      "T": "50",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1052,
+        1053
+      ],
+      "pair": "81",
+      "oldClosed": "51",
+      "newClosed": "48",
+      "bound": "48",
+      "oldPairClosed": "51",
+      "B": "48",
+      "U": "1133",
+      "V": "3856",
+      "H": "789",
+      "pivots": [
+        "2",
+        "13"
+      ],
+      "Q": "352947",
+      "T": "57384",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "13"
+    },
+    {
+      "t": [
+        1,
+        1053,
+        1054
+      ],
+      "pair": "81",
+      "oldClosed": "46",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "46",
+      "B": "21",
+      "U": "143",
+      "V": "4355",
+      "H": "186",
+      "pivots": [
+        "13",
+        "17"
+      ],
+      "Q": "63888",
+      "T": "7052",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1054,
+        1055
+      ],
+      "pair": "34",
+      "oldClosed": "29",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "29",
+      "B": "17",
+      "U": "67",
+      "V": "2391",
+      "H": "310",
+      "pivots": [
+        "17",
+        "211"
+      ],
+      "Q": "58320",
+      "T": "3088",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1055,
+        1056
+      ],
+      "pair": "96",
+      "oldClosed": "58",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "58",
+      "B": "21",
+      "U": "101",
+      "V": "4188",
+      "H": "30",
+      "pivots": [
+        "211",
+        "11"
+      ],
+      "Q": "14520",
+      "T": "6309",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1056,
+        1057
+      ],
+      "pair": "96",
+      "oldClosed": "57",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "57",
+      "B": "21",
+      "U": "103",
+      "V": "4250",
+      "H": "42",
+      "pivots": [
+        "11",
+        "151"
+      ],
+      "Q": "20328",
+      "T": "6413",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1057,
+        1058
+      ],
+      "pair": "92",
+      "oldClosed": "28",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "28",
+      "B": "15",
+      "U": "99",
+      "V": "1435",
+      "H": "14",
+      "pivots": [
+        "151",
+        "23"
+      ],
+      "Q": "3584",
+      "T": "2920",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1058,
+        1059
+      ],
+      "pair": "92",
+      "oldClosed": "32",
+      "newClosed": "30",
+      "bound": "30",
+      "oldPairClosed": "32",
+      "B": "30",
+      "U": "445",
+      "V": "1585",
+      "H": "706",
+      "pivots": [
+        "23",
+        "3"
+      ],
+      "Q": "59582",
+      "T": "13969",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1059,
+        1060
+      ],
+      "pair": "20",
+      "oldClosed": "41",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "20",
+      "B": "15",
+      "U": "23",
+      "V": "1554",
+      "H": "15",
+      "pivots": [
+        "353",
+        "53"
+      ],
+      "Q": "3840",
+      "T": "1899",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1060,
+        1061
+      ],
+      "pair": "20",
+      "oldClosed": "36",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "20",
+      "B": "19",
+      "U": "21",
+      "V": "848",
+      "H": "5",
+      "pivots": [
+        "53",
+        "1061"
+      ],
+      "Q": "2000",
+      "T": "1247",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1061,
+        1062
+      ],
+      "pair": "18",
+      "oldClosed": "36",
+      "newClosed": "26",
+      "bound": "18",
+      "oldPairClosed": "18",
+      "B": "26",
+      "U": "19",
+      "V": "1947",
+      "H": "6",
+      "pivots": [
+        "1061",
+        "59"
+      ],
+      "Q": "4374",
+      "T": "2441",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1062,
+        1063
+      ],
+      "pair": "18",
+      "oldClosed": "36",
+      "newClosed": "26",
+      "bound": "18",
+      "oldPairClosed": "18",
+      "B": "26",
+      "U": "19",
+      "V": "1947",
+      "H": "6",
+      "pivots": [
+        "59",
+        "1063"
+      ],
+      "Q": "4374",
+      "T": "2441",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1063,
+        1064
+      ],
+      "pair": "56",
+      "oldClosed": "43",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "43",
+      "B": "18",
+      "U": "153",
+      "V": "2604",
+      "H": "38",
+      "pivots": [
+        "1063",
+        "7"
+      ],
+      "Q": "13718",
+      "T": "5358",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "12"
+    },
+    {
+      "t": [
+        1,
+        1064,
+        1065
+      ],
+      "pair": "56",
+      "oldClosed": "49",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "49",
+      "B": "21",
+      "U": "167",
+      "V": "4166",
+      "H": "570",
+      "pivots": [
+        "7",
+        "71"
+      ],
+      "Q": "275880",
+      "T": "7673",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 3,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1065,
+        1066
+      ],
+      "pair": "26",
+      "oldClosed": "35",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "26",
+      "B": "19",
+      "U": "97",
+      "V": "3135",
+      "H": "1230",
+      "pivots": [
+        "71",
+        "13"
+      ],
+      "Q": "240000",
+      "T": "4432",
+      "pivotChecks": 9,
+      "betterSamePivot": 7,
+      "worseSamePivot": 2,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1066,
+        1067
+      ],
+      "pair": "26",
+      "oldClosed": "28",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "26",
+      "B": "18",
+      "U": "93",
+      "V": "2543",
+      "H": "902",
+      "pivots": [
+        "13",
+        "97"
+      ],
+      "Q": "150898",
+      "T": "3645",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1067,
+        1068
+      ],
+      "pair": "12",
+      "oldClosed": "40",
+      "newClosed": "15",
+      "bound": "12",
+      "oldPairClosed": "12",
+      "B": "15",
+      "U": "23",
+      "V": "1682",
+      "H": "33",
+      "pivots": [
+        "97",
+        "89"
+      ],
+      "Q": "8448",
+      "T": "2027",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1068,
+        1069
+      ],
+      "pair": "12",
+      "oldClosed": "38",
+      "newClosed": "22",
+      "bound": "12",
+      "oldPairClosed": "12",
+      "B": "22",
+      "U": "13",
+      "V": "712",
+      "H": "3",
+      "pivots": [
+        "89",
+        "1069"
+      ],
+      "Q": "1587",
+      "T": "998",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "12"
+    },
+    {
+      "t": [
+        1,
+        1069,
+        1070
+      ],
+      "pair": "10",
+      "oldClosed": "28",
+      "newClosed": "17",
+      "bound": "10",
+      "oldPairClosed": "10",
+      "B": "17",
+      "U": "11",
+      "V": "1391",
+      "H": "10",
+      "pivots": [
+        "1069",
+        "107"
+      ],
+      "Q": "3240",
+      "T": "1578",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1070,
+        1071
+      ],
+      "pair": "63",
+      "oldClosed": "42",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "42",
+      "B": "20",
+      "U": "163",
+      "V": "3827",
+      "H": "510",
+      "pivots": [
+        "107",
+        "7"
+      ],
+      "Q": "224910",
+      "T": "7087",
+      "pivotChecks": 9,
+      "betterSamePivot": 7,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1071,
+        1072
+      ],
+      "pair": "63",
+      "oldClosed": "56",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "56",
+      "B": "17",
+      "U": "79",
+      "V": "2346",
+      "H": "21",
+      "pivots": [
+        "17",
+        "67"
+      ],
+      "Q": "6804",
+      "T": "3689",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1072,
+        1073
+      ],
+      "pair": "29",
+      "oldClosed": "48",
+      "newClosed": "13",
+      "bound": "13",
+      "oldPairClosed": "29",
+      "B": "13",
+      "U": "53",
+      "V": "1044",
+      "H": "37",
+      "pivots": [
+        "67",
+        "29"
+      ],
+      "Q": "2744",
+      "T": "1066",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1073,
+        1074
+      ],
+      "pair": "29",
+      "oldClosed": "32",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "29",
+      "B": "17",
+      "U": "43",
+      "V": "2297",
+      "H": "222",
+      "pivots": [
+        "29",
+        "179"
+      ],
+      "Q": "34992",
+      "T": "2477",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1074,
+        1075
+      ],
+      "pair": "25",
+      "oldClosed": "37",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "25",
+      "B": "19",
+      "U": "31",
+      "V": "2973",
+      "H": "30",
+      "pivots": [
+        "179",
+        "43"
+      ],
+      "Q": "12000",
+      "T": "3562",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1075,
+        1076
+      ],
+      "pair": "25",
+      "oldClosed": "40",
+      "newClosed": "27",
+      "bound": "25",
+      "oldPairClosed": "25",
+      "B": "27",
+      "U": "29",
+      "V": "1720",
+      "H": "5",
+      "pivots": [
+        "43",
+        "269"
+      ],
+      "Q": "3920",
+      "T": "2503",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "11"
+    },
+    {
+      "t": [
+        1,
+        1076,
+        1077
+      ],
+      "pair": "4",
+      "oldClosed": "38",
+      "newClosed": "22",
+      "bound": "4",
+      "oldPairClosed": "4",
+      "B": "22",
+      "U": "7",
+      "V": "718",
+      "H": "3",
+      "pivots": [
+        "269",
+        "359"
+      ],
+      "Q": "1587",
+      "T": "872",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1077,
+        1078
+      ],
+      "pair": "98",
+      "oldClosed": "37",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "37",
+      "B": "19",
+      "U": "101",
+      "V": "3105",
+      "H": "42",
+      "pivots": [
+        "359",
+        "11"
+      ],
+      "Q": "16800",
+      "T": "5024",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 1,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1078,
+        1079
+      ],
+      "pair": "98",
+      "oldClosed": "33",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "33",
+      "B": "19",
+      "U": "111",
+      "V": "3383",
+      "H": "182",
+      "pivots": [
+        "11",
+        "83"
+      ],
+      "Q": "72800",
+      "T": "5492",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1079,
+        1080
+      ],
+      "pair": "216",
+      "oldClosed": "55",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "55",
+      "B": "22",
+      "U": "229",
+      "V": "2616",
+      "H": "26",
+      "pivots": [
+        "83",
+        "5"
+      ],
+      "Q": "13754",
+      "T": "7654",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "11"
+    },
+    {
+      "t": [
+        1,
+        1080,
+        1081
+      ],
+      "pair": "216",
+      "oldClosed": "55",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "55",
+      "B": "22",
+      "U": "239",
+      "V": "2654",
+      "H": "46",
+      "pivots": [
+        "5",
+        "47"
+      ],
+      "Q": "24334",
+      "T": "7912",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "11"
+    },
+    {
+      "t": [
+        1,
+        1081,
+        1082
+      ],
+      "pair": "23",
+      "oldClosed": "25",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "23",
+      "B": "15",
+      "U": "49",
+      "V": "1599",
+      "H": "94",
+      "pivots": [
+        "23",
+        "541"
+      ],
+      "Q": "8192",
+      "T": "1621",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1082,
+        1083
+      ],
+      "pair": "57",
+      "oldClosed": "32",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "32",
+      "B": "27",
+      "U": "363",
+      "V": "2593",
+      "H": "38",
+      "pivots": [
+        "541",
+        "3"
+      ],
+      "Q": "29792",
+      "T": "12394",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1083,
+        1084
+      ],
+      "pair": "57",
+      "oldClosed": "40",
+      "newClosed": "39",
+      "bound": "39",
+      "oldPairClosed": "40",
+      "B": "39",
+      "U": "365",
+      "V": "2052",
+      "H": "19",
+      "pivots": [
+        "3",
+        "271"
+      ],
+      "Q": "30400",
+      "T": "16287",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "11"
+    },
+    {
+      "t": [
+        1,
+        1084,
+        1085
+      ],
+      "pair": "35",
+      "oldClosed": "39",
+      "newClosed": "16",
+      "bound": "16",
+      "oldPairClosed": "35",
+      "B": "16",
+      "U": "39",
+      "V": "1798",
+      "H": "35",
+      "pivots": [
+        "271",
+        "31"
+      ],
+      "Q": "10115",
+      "T": "2422",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1085,
+        1086
+      ],
+      "pair": "35",
+      "oldClosed": "37",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "35",
+      "B": "19",
+      "U": "161",
+      "V": "3185",
+      "H": "930",
+      "pivots": [
+        "7",
+        "181"
+      ],
+      "Q": "240000",
+      "T": "5859",
+      "pivotChecks": 9,
+      "betterSamePivot": 7,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1086,
+        1087
+      ],
+      "pair": "6",
+      "oldClosed": "31",
+      "newClosed": "21",
+      "bound": "6",
+      "oldPairClosed": "6",
+      "B": "21",
+      "U": "7",
+      "V": "1267",
+      "H": "6",
+      "pivots": [
+        "181",
+        "1087"
+      ],
+      "Q": "2904",
+      "T": "1414",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1087,
+        1088
+      ],
+      "pair": "64",
+      "oldClosed": "196",
+      "newClosed": "130",
+      "bound": "64",
+      "oldPairClosed": "64",
+      "B": "130",
+      "U": "65",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "1087",
+        "17"
+      ],
+      "Q": "17161",
+      "T": "8450",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "64"
+    },
+    {
+      "t": [
+        1,
+        1088,
+        1089
+      ],
+      "pair": "99",
+      "oldClosed": "47",
+      "newClosed": "64",
+      "bound": "64",
+      "oldPairClosed": "47",
+      "B": "64",
+      "U": "1995",
+      "V": "1502",
+      "H": "187",
+      "pivots": [
+        "2",
+        "3"
+      ],
+      "Q": "790075",
+      "T": "129182",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "13"
+    },
+    {
+      "t": [
+        1,
+        1089,
+        1090
+      ],
+      "pair": "99",
+      "oldClosed": "42",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "42",
+      "B": "21",
+      "U": "208",
+      "V": "2869",
+      "H": "30",
+      "pivots": [
+        "11",
+        "109"
+      ],
+      "Q": "14520",
+      "T": "7237",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1090,
+        1091
+      ],
+      "pair": "10",
+      "oldClosed": "28",
+      "newClosed": "17",
+      "bound": "10",
+      "oldPairClosed": "10",
+      "B": "17",
+      "U": "11",
+      "V": "1417",
+      "H": "10",
+      "pivots": [
+        "109",
+        "1091"
+      ],
+      "Q": "3240",
+      "T": "1604",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1091,
+        1092
+      ],
+      "pair": "84",
+      "oldClosed": "42",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "42",
+      "B": "15",
+      "U": "85",
+      "V": "1664",
+      "H": "21",
+      "pivots": [
+        "1091",
+        "13"
+      ],
+      "Q": "5376",
+      "T": "2939",
+      "pivotChecks": 4,
+      "betterSamePivot": 3,
+      "worseSamePivot": 1,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1092,
+        1093
+      ],
+      "pair": "84",
+      "oldClosed": "42",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "42",
+      "B": "15",
+      "U": "85",
+      "V": "1664",
+      "H": "21",
+      "pivots": [
+        "13",
+        "1093"
+      ],
+      "Q": "5376",
+      "T": "2939",
+      "pivotChecks": 4,
+      "betterSamePivot": 3,
+      "worseSamePivot": 1,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1093,
+        1094
+      ],
+      "pair": "2",
+      "oldClosed": "24",
+      "newClosed": "24",
+      "bound": "2",
+      "oldPairClosed": "2",
+      "B": "24",
+      "U": "3",
+      "V": "547",
+      "H": "2",
+      "pivots": [
+        "1093",
+        "547"
+      ],
+      "Q": "1250",
+      "T": "619",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "2"
+    },
+    {
+      "t": [
+        1,
+        1094,
+        1095
+      ],
+      "pair": "15",
+      "oldClosed": "34",
+      "newClosed": "17",
+      "bound": "15",
+      "oldPairClosed": "15",
+      "B": "17",
+      "U": "17",
+      "V": "2153",
+      "H": "30",
+      "pivots": [
+        "547",
+        "73"
+      ],
+      "Q": "9720",
+      "T": "2442",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1095,
+        1096
+      ],
+      "pair": "15",
+      "oldClosed": "48",
+      "newClosed": "19",
+      "bound": "15",
+      "oldPairClosed": "15",
+      "B": "19",
+      "U": "23",
+      "V": "3250",
+      "H": "30",
+      "pivots": [
+        "73",
+        "137"
+      ],
+      "Q": "12000",
+      "T": "3687",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1096,
+        1097
+      ],
+      "pair": "8",
+      "oldClosed": "41",
+      "newClosed": "41",
+      "bound": "8",
+      "oldPairClosed": "8",
+      "B": "41",
+      "U": "9",
+      "V": "1644",
+      "H": "2",
+      "pivots": [
+        "137",
+        "1097"
+      ],
+      "Q": "3528",
+      "T": "2013",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1097,
+        1098
+      ],
+      "pair": "18",
+      "oldClosed": "37",
+      "newClosed": "26",
+      "bound": "18",
+      "oldPairClosed": "18",
+      "B": "26",
+      "U": "19",
+      "V": "2013",
+      "H": "6",
+      "pivots": [
+        "1097",
+        "61"
+      ],
+      "Q": "4374",
+      "T": "2507",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "14"
+    },
+    {
+      "t": [
+        1,
+        1098,
+        1099
+      ],
+      "pair": "18",
+      "oldClosed": "39",
+      "newClosed": "19",
+      "bound": "18",
+      "oldPairClosed": "18",
+      "B": "19",
+      "U": "175",
+      "V": "3105",
+      "H": "942",
+      "pivots": [
+        "61",
+        "7"
+      ],
+      "Q": "48000",
+      "T": "5471",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1099,
+        1100
+      ],
+      "pair": "100",
+      "oldClosed": "43",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "43",
+      "B": "18",
+      "U": "107",
+      "V": "2702",
+      "H": "35",
+      "pivots": [
+        "157",
+        "11"
+      ],
+      "Q": "12635",
+      "T": "4628",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1100,
+        1101
+      ],
+      "pair": "100",
+      "oldClosed": "45",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "45",
+      "B": "19",
+      "U": "103",
+      "V": "2494",
+      "H": "15",
+      "pivots": [
+        "11",
+        "367"
+      ],
+      "Q": "6000",
+      "T": "4451",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1101,
+        1102
+      ],
+      "pair": "38",
+      "oldClosed": "32",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "32",
+      "B": "17",
+      "U": "61",
+      "V": "2349",
+      "H": "174",
+      "pivots": [
+        "367",
+        "19"
+      ],
+      "Q": "34992",
+      "T": "2968",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1102,
+        1103
+      ],
+      "pair": "38",
+      "oldClosed": "26",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "26",
+      "B": "15",
+      "U": "59",
+      "V": "1615",
+      "H": "58",
+      "pivots": [
+        "19",
+        "1103"
+      ],
+      "Q": "8192",
+      "T": "2006",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1103,
+        1104
+      ],
+      "pair": "48",
+      "oldClosed": "52",
+      "newClosed": "33",
+      "bound": "33",
+      "oldPairClosed": "48",
+      "B": "33",
+      "U": "369",
+      "V": "1056",
+      "H": "23",
+      "pivots": [
+        "1103",
+        "3"
+      ],
+      "Q": "26588",
+      "T": "13233",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "19"
+    },
+    {
+      "t": [
+        1,
+        1104,
+        1105
+      ],
+      "pair": "65",
+      "oldClosed": "55",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "55",
+      "B": "18",
+      "U": "133",
+      "V": "2660",
+      "H": "255",
+      "pivots": [
+        "23",
+        "13"
+      ],
+      "Q": "92055",
+      "T": "5054",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 3,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1105,
+        1106
+      ],
+      "pair": "65",
+      "oldClosed": "34",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "34",
+      "B": "19",
+      "U": "99",
+      "V": "3425",
+      "H": "1190",
+      "pivots": [
+        "13",
+        "79"
+      ],
+      "Q": "476000",
+      "T": "5306",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 3,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1106,
+        1107
+      ],
+      "pair": "27",
+      "oldClosed": "44",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "27",
+      "B": "15",
+      "U": "41",
+      "V": "1501",
+      "H": "14",
+      "pivots": [
+        "79",
+        "41"
+      ],
+      "Q": "3584",
+      "T": "2116",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1107,
+        1108
+      ],
+      "pair": "27",
+      "oldClosed": "48",
+      "newClosed": "48",
+      "bound": "27",
+      "oldPairClosed": "27",
+      "B": "48",
+      "U": "1135",
+      "V": "1104",
+      "H": "277",
+      "pivots": [
+        "41",
+        "2"
+      ],
+      "Q": "117649",
+      "T": "54672",
+      "pivotChecks": 4,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "12"
+    },
+    {
+      "t": [
+        1,
+        1108,
+        1109
+      ],
+      "pair": "4",
+      "oldClosed": "34",
+      "newClosed": "10",
+      "bound": "4",
+      "oldPairClosed": "4",
+      "B": "10",
+      "U": "5",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "277",
+        "1109"
+      ],
+      "Q": "121",
+      "T": "50",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1109,
+        1110
+      ],
+      "pair": "30",
+      "oldClosed": "35",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "30",
+      "B": "17",
+      "U": "31",
+      "V": "2183",
+      "H": "30",
+      "pivots": [
+        "1109",
+        "37"
+      ],
+      "Q": "9720",
+      "T": "2710",
+      "pivotChecks": 4,
+      "betterSamePivot": 4,
+      "worseSamePivot": 0,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1110,
+        1111
+      ],
+      "pair": "30",
+      "oldClosed": "36",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "30",
+      "B": "19",
+      "U": "131",
+      "V": "3283",
+      "H": "3030",
+      "pivots": [
+        "37",
+        "11"
+      ],
+      "Q": "240000",
+      "T": "4881",
+      "pivotChecks": 8,
+      "betterSamePivot": 7,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1111,
+        1112
+      ],
+      "pair": "11",
+      "oldClosed": "43",
+      "newClosed": "18",
+      "bound": "11",
+      "oldPairClosed": "11",
+      "B": "18",
+      "U": "109",
+      "V": "2768",
+      "H": "202",
+      "pivots": [
+        "11",
+        "139"
+      ],
+      "Q": "13718",
+      "T": "3828",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "11"
+    },
+    {
+      "t": [
+        1,
+        1112,
+        1113
+      ],
+      "pair": "21",
+      "oldClosed": "48",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "21",
+      "B": "19",
+      "U": "29",
+      "V": "3364",
+      "H": "42",
+      "pivots": [
+        "139",
+        "53"
+      ],
+      "Q": "16800",
+      "T": "3915",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1113,
+        1114
+      ],
+      "pair": "21",
+      "oldClosed": "34",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "21",
+      "B": "17",
+      "U": "23",
+      "V": "2253",
+      "H": "42",
+      "pivots": [
+        "53",
+        "557"
+      ],
+      "Q": "13608",
+      "T": "2644",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1114,
+        1115
+      ],
+      "pair": "5",
+      "oldClosed": "29",
+      "newClosed": "18",
+      "bound": "5",
+      "oldPairClosed": "5",
+      "B": "18",
+      "U": "7",
+      "V": "1449",
+      "H": "10",
+      "pivots": [
+        "557",
+        "223"
+      ],
+      "Q": "3610",
+      "T": "1575",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1115,
+        1116
+      ],
+      "pair": "36",
+      "oldClosed": "47",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "36",
+      "B": "18",
+      "U": "41",
+      "V": "2380",
+      "H": "15",
+      "pivots": [
+        "223",
+        "31"
+      ],
+      "Q": "5415",
+      "T": "3118",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1116,
+        1117
+      ],
+      "pair": "36",
+      "oldClosed": "44",
+      "newClosed": "32",
+      "bound": "32",
+      "oldPairClosed": "36",
+      "B": "32",
+      "U": "37",
+      "V": "1488",
+      "H": "3",
+      "pivots": [
+        "31",
+        "1117"
+      ],
+      "Q": "3267",
+      "T": "2672",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "19"
+    },
+    {
+      "t": [
+        1,
+        1117,
+        1118
+      ],
+      "pair": "26",
+      "oldClosed": "26",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "26",
+      "B": "15",
+      "U": "87",
+      "V": "1651",
+      "H": "86",
+      "pivots": [
+        "1117",
+        "13"
+      ],
+      "Q": "8192",
+      "T": "2254",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1118,
+        1119
+      ],
+      "pair": "26",
+      "oldClosed": "33",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "26",
+      "B": "17",
+      "U": "89",
+      "V": "2397",
+      "H": "258",
+      "pivots": [
+        "13",
+        "373"
+      ],
+      "Q": "34992",
+      "T": "3260",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1119,
+        1120
+      ],
+      "pair": "160",
+      "oldClosed": "60",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "60",
+      "B": "21",
+      "U": "163",
+      "V": "4442",
+      "H": "30",
+      "pivots": [
+        "373",
+        "7"
+      ],
+      "Q": "14520",
+      "T": "7865",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1120,
+        1121
+      ],
+      "pair": "160",
+      "oldClosed": "58",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "58",
+      "B": "22",
+      "U": "219",
+      "V": "4798",
+      "H": "590",
+      "pivots": [
+        "7",
+        "19"
+      ],
+      "Q": "121670",
+      "T": "8932",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1121,
+        1122
+      ],
+      "pair": "66",
+      "oldClosed": "35",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "35",
+      "B": "19",
+      "U": "121",
+      "V": "3427",
+      "H": "1938",
+      "pivots": [
+        "59",
+        "11"
+      ],
+      "Q": "775200",
+      "T": "5726",
+      "pivotChecks": 8,
+      "betterSamePivot": 6,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1122,
+        1123
+      ],
+      "pair": "66",
+      "oldClosed": "34",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "34",
+      "B": "17",
+      "U": "103",
+      "V": "2365",
+      "H": "102",
+      "pivots": [
+        "11",
+        "1123"
+      ],
+      "Q": "33048",
+      "T": "4116",
+      "pivotChecks": 4,
+      "betterSamePivot": 3,
+      "worseSamePivot": 0,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1123,
+        1124
+      ],
+      "pair": "4",
+      "oldClosed": "34",
+      "newClosed": "10",
+      "bound": "4",
+      "oldPairClosed": "4",
+      "B": "10",
+      "U": "5",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "1123",
+        "281"
+      ],
+      "Q": "121",
+      "T": "50",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1124,
+        1125
+      ],
+      "pair": "375",
+      "oldClosed": "51",
+      "newClosed": "60",
+      "bound": "60",
+      "oldPairClosed": "51",
+      "B": "60",
+      "U": "1799",
+      "V": "2620",
+      "H": "843",
+      "pivots": [
+        "2",
+        "5"
+      ],
+      "Q": "680943",
+      "T": "109680",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "19"
+    },
+    {
+      "t": [
+        1,
+        1125,
+        1126
+      ],
+      "pair": "375",
+      "oldClosed": "45",
+      "newClosed": "50",
+      "bound": "50",
+      "oldPairClosed": "45",
+      "B": "50",
+      "U": "1238",
+      "V": "2624",
+      "H": "1689",
+      "pivots": [
+        "5",
+        "2"
+      ],
+      "Q": "397953",
+      "T": "63500",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "16"
+    },
+    {
+      "t": [
+        1,
+        1126,
+        1127
+      ],
+      "pair": "49",
+      "oldClosed": "31",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "31",
+      "B": "19",
+      "U": "51",
+      "V": "2495",
+      "H": "14",
+      "pivots": [
+        "563",
+        "23"
+      ],
+      "Q": "5600",
+      "T": "3464",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1127,
+        1128
+      ],
+      "pair": "49",
+      "oldClosed": "50",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "49",
+      "B": "21",
+      "U": "73",
+      "V": "4376",
+      "H": "42",
+      "pivots": [
+        "23",
+        "47"
+      ],
+      "Q": "20328",
+      "T": "5909",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1128,
+        1129
+      ],
+      "pair": "24",
+      "oldClosed": "46",
+      "newClosed": "28",
+      "bound": "24",
+      "oldPairClosed": "24",
+      "B": "28",
+      "U": "377",
+      "V": "2796",
+      "H": "94",
+      "pivots": [
+        "3",
+        "1129"
+      ],
+      "Q": "48778",
+      "T": "12920",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "15"
+    },
+    {
+      "t": [
+        1,
+        1129,
+        1130
+      ],
+      "pair": "10",
+      "oldClosed": "29",
+      "newClosed": "18",
+      "bound": "10",
+      "oldPairClosed": "10",
+      "B": "18",
+      "U": "11",
+      "V": "1469",
+      "H": "10",
+      "pivots": [
+        "1129",
+        "113"
+      ],
+      "Q": "3610",
+      "T": "1667",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1130,
+        1131
+      ],
+      "pair": "39",
+      "oldClosed": "37",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "37",
+      "B": "19",
+      "U": "97",
+      "V": "3315",
+      "H": "870",
+      "pivots": [
+        "113",
+        "13"
+      ],
+      "Q": "240000",
+      "T": "4807",
+      "pivotChecks": 9,
+      "betterSamePivot": 7,
+      "worseSamePivot": 1,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1131,
+        1132
+      ],
+      "pair": "39",
+      "oldClosed": "41",
+      "newClosed": "16",
+      "bound": "16",
+      "oldPairClosed": "39",
+      "B": "16",
+      "U": "91",
+      "V": "1846",
+      "H": "87",
+      "pivots": [
+        "13",
+        "283"
+      ],
+      "Q": "14739",
+      "T": "2834",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1132,
+        1133
+      ],
+      "pair": "11",
+      "oldClosed": "36",
+      "newClosed": "14",
+      "bound": "11",
+      "oldPairClosed": "11",
+      "B": "14",
+      "U": "15",
+      "V": "1030",
+      "H": "11",
+      "pivots": [
+        "283",
+        "103"
+      ],
+      "Q": "2475",
+      "T": "1240",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1133,
+        1134
+      ],
+      "pair": "162",
+      "oldClosed": "49",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "49",
+      "B": "21",
+      "U": "173",
+      "V": "4621",
+      "H": "66",
+      "pivots": [
+        "103",
+        "7"
+      ],
+      "Q": "31944",
+      "T": "8254",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1134,
+        1135
+      ],
+      "pair": "162",
+      "oldClosed": "50",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "50",
+      "B": "21",
+      "U": "167",
+      "V": "4499",
+      "H": "30",
+      "pivots": [
+        "7",
+        "227"
+      ],
+      "Q": "14520",
+      "T": "8006",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1135,
+        1136
+      ],
+      "pair": "16",
+      "oldClosed": "51",
+      "newClosed": "20",
+      "bound": "16",
+      "oldPairClosed": "16",
+      "B": "20",
+      "U": "21",
+      "V": "908",
+      "H": "5",
+      "pivots": [
+        "227",
+        "71"
+      ],
+      "Q": "2205",
+      "T": "1328",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "13"
+    },
+    {
+      "t": [
+        1,
+        1136,
+        1137
+      ],
+      "pair": "16",
+      "oldClosed": "52",
+      "newClosed": "23",
+      "bound": "16",
+      "oldPairClosed": "16",
+      "B": "23",
+      "U": "19",
+      "V": "758",
+      "H": "3",
+      "pivots": [
+        "71",
+        "379"
+      ],
+      "Q": "1728",
+      "T": "1195",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "13"
+    },
+    {
+      "t": [
+        1,
+        1137,
+        1138
+      ],
+      "pair": "3",
+      "oldClosed": "31",
+      "newClosed": "22",
+      "bound": "3",
+      "oldPairClosed": "3",
+      "B": "22",
+      "U": "5",
+      "V": "1327",
+      "H": "6",
+      "pivots": [
+        "379",
+        "569"
+      ],
+      "Q": "3174",
+      "T": "1437",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1138,
+        1139
+      ],
+      "pair": "17",
+      "oldClosed": "26",
+      "newClosed": "15",
+      "bound": "15",
+      "oldPairClosed": "17",
+      "B": "15",
+      "U": "19",
+      "V": "1641",
+      "H": "34",
+      "pivots": [
+        "569",
+        "67"
+      ],
+      "Q": "8192",
+      "T": "1859",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1139,
+        1140
+      ],
+      "pair": "60",
+      "oldClosed": "44",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "44",
+      "B": "18",
+      "U": "127",
+      "V": "2794",
+      "H": "1005",
+      "pivots": [
+        "17",
+        "19"
+      ],
+      "Q": "102885",
+      "T": "4264",
+      "pivotChecks": 8,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1140,
+        1141
+      ],
+      "pair": "60",
+      "oldClosed": "45",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "45",
+      "B": "18",
+      "U": "67",
+      "V": "2650",
+      "H": "105",
+      "pivots": [
+        "19",
+        "163"
+      ],
+      "Q": "37905",
+      "T": "3856",
+      "pivotChecks": 8,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1141,
+        1142
+      ],
+      "pair": "7",
+      "oldClosed": "28",
+      "newClosed": "15",
+      "bound": "7",
+      "oldPairClosed": "7",
+      "B": "15",
+      "U": "9",
+      "V": "1549",
+      "H": "14",
+      "pivots": [
+        "163",
+        "571"
+      ],
+      "Q": "3584",
+      "T": "1684",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1142,
+        1143
+      ],
+      "pair": "9",
+      "oldClosed": "37",
+      "newClosed": "27",
+      "bound": "9",
+      "oldPairClosed": "9",
+      "B": "27",
+      "U": "11",
+      "V": "2095",
+      "H": "6",
+      "pivots": [
+        "571",
+        "127"
+      ],
+      "Q": "4704",
+      "T": "2392",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1143,
+        1144
+      ],
+      "pair": "88",
+      "oldClosed": "52",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "52",
+      "B": "21",
+      "U": "113",
+      "V": "4296",
+      "H": "78",
+      "pivots": [
+        "127",
+        "11"
+      ],
+      "Q": "37752",
+      "T": "6669",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1144,
+        1145
+      ],
+      "pair": "88",
+      "oldClosed": "47",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "47",
+      "B": "20",
+      "U": "109",
+      "V": "3688",
+      "H": "130",
+      "pivots": [
+        "11",
+        "229"
+      ],
+      "Q": "57330",
+      "T": "5868",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1145,
+        1146
+      ],
+      "pair": "6",
+      "oldClosed": "35",
+      "newClosed": "17",
+      "bound": "6",
+      "oldPairClosed": "6",
+      "B": "17",
+      "U": "11",
+      "V": "2253",
+      "H": "30",
+      "pivots": [
+        "229",
+        "191"
+      ],
+      "Q": "9720",
+      "T": "2440",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1146,
+        1147
+      ],
+      "pair": "31",
+      "oldClosed": "33",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "31",
+      "B": "17",
+      "U": "43",
+      "V": "2453",
+      "H": "222",
+      "pivots": [
+        "191",
+        "31"
+      ],
+      "Q": "34992",
+      "T": "2595",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1147,
+        1148
+      ],
+      "pair": "31",
+      "oldClosed": "38",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "31",
+      "B": "17",
+      "U": "65",
+      "V": "2100",
+      "H": "259",
+      "pivots": [
+        "31",
+        "41"
+      ],
+      "Q": "40824",
+      "T": "2616",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1148,
+        1149
+      ],
+      "pair": "28",
+      "oldClosed": "42",
+      "newClosed": "16",
+      "bound": "16",
+      "oldPairClosed": "28",
+      "B": "16",
+      "U": "31",
+      "V": "1750",
+      "H": "21",
+      "pivots": [
+        "41",
+        "383"
+      ],
+      "Q": "6069",
+      "T": "2246",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1149,
+        1150
+      ],
+      "pair": "50",
+      "oldClosed": "39",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "39",
+      "B": "19",
+      "U": "53",
+      "V": "3181",
+      "H": "30",
+      "pivots": [
+        "383",
+        "23"
+      ],
+      "Q": "12000",
+      "T": "4188",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1150,
+        1151
+      ],
+      "pair": "50",
+      "oldClosed": "33",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "33",
+      "B": "22",
+      "U": "51",
+      "V": "2415",
+      "H": "10",
+      "pivots": [
+        "23",
+        "1151"
+      ],
+      "Q": "5290",
+      "T": "3537",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "12"
+    },
+    {
+      "t": [
+        1,
+        1151,
+        1152
+      ],
+      "pair": "768",
+      "oldClosed": "1601",
+      "newClosed": "769",
+      "bound": "768",
+      "oldPairClosed": "768",
+      "B": "769",
+      "U": "769",
+      "V": "4032",
+      "H": "2",
+      "pivots": [
+        "1151",
+        "3"
+      ],
+      "Q": "1185800",
+      "T": "595393",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "388"
+    },
+    {
+      "t": [
+        1,
+        1152,
+        1153
+      ],
+      "pair": "768",
+      "oldClosed": "1601",
+      "newClosed": "769",
+      "bound": "768",
+      "oldPairClosed": "768",
+      "B": "769",
+      "U": "769",
+      "V": "4032",
+      "H": "2",
+      "pivots": [
+        "3",
+        "1153"
+      ],
+      "Q": "1185800",
+      "T": "595393",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "388"
+    },
+    {
+      "t": [
+        1,
+        1153,
+        1154
+      ],
+      "pair": "2",
+      "oldClosed": "25",
+      "newClosed": "25",
+      "bound": "2",
+      "oldPairClosed": "2",
+      "B": "25",
+      "U": "3",
+      "V": "577",
+      "H": "2",
+      "pivots": [
+        "1153",
+        "577"
+      ],
+      "Q": "1352",
+      "T": "652",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "2"
+    },
+    {
+      "t": [
+        1,
+        1154,
+        1155
+      ],
+      "pair": "105",
+      "oldClosed": "39",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "39",
+      "B": "19",
+      "U": "167",
+      "V": "3321",
+      "H": "330",
+      "pivots": [
+        "577",
+        "7"
+      ],
+      "Q": "132000",
+      "T": "6494",
+      "pivotChecks": 8,
+      "betterSamePivot": 5,
+      "worseSamePivot": 2,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1155,
+        1156
+      ],
+      "pair": "136",
+      "oldClosed": "47",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "47",
+      "B": "22",
+      "U": "241",
+      "V": "2684",
+      "H": "105",
+      "pivots": [
+        "11",
+        "17"
+      ],
+      "Q": "55545",
+      "T": "7986",
+      "pivotChecks": 8,
+      "betterSamePivot": 4,
+      "worseSamePivot": 4,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1156,
+        1157
+      ],
+      "pair": "136",
+      "oldClosed": "38",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "38",
+      "B": "22",
+      "U": "225",
+      "V": "1144",
+      "H": "89",
+      "pivots": [
+        "17",
+        "13"
+      ],
+      "Q": "12167",
+      "T": "5236",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1157,
+        1158
+      ],
+      "pair": "13",
+      "oldClosed": "33",
+      "newClosed": "17",
+      "bound": "13",
+      "oldPairClosed": "13",
+      "B": "17",
+      "U": "19",
+      "V": "2419",
+      "H": "78",
+      "pivots": [
+        "89",
+        "193"
+      ],
+      "Q": "25272",
+      "T": "2742",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1158,
+        1159
+      ],
+      "pair": "19",
+      "oldClosed": "33",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "19",
+      "B": "17",
+      "U": "25",
+      "V": "2449",
+      "H": "114",
+      "pivots": [
+        "193",
+        "61"
+      ],
+      "Q": "34992",
+      "T": "2813",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1159,
+        1160
+      ],
+      "pair": "40",
+      "oldClosed": "46",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "40",
+      "B": "20",
+      "U": "101",
+      "V": "3808",
+      "H": "610",
+      "pivots": [
+        "19",
+        "29"
+      ],
+      "Q": "92610",
+      "T": "5068",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1160,
+        1161
+      ],
+      "pair": "40",
+      "oldClosed": "57",
+      "newClosed": "23",
+      "bound": "23",
+      "oldPairClosed": "40",
+      "B": "23",
+      "U": "259",
+      "V": "2860",
+      "H": "58",
+      "pivots": [
+        "5",
+        "43"
+      ],
+      "Q": "27648",
+      "T": "8617",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1161,
+        1162
+      ],
+      "pair": "27",
+      "oldClosed": "45",
+      "newClosed": "16",
+      "bound": "16",
+      "oldPairClosed": "27",
+      "B": "16",
+      "U": "41",
+      "V": "1577",
+      "H": "14",
+      "pivots": [
+        "43",
+        "83"
+      ],
+      "Q": "4046",
+      "T": "2233",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1162,
+        1163
+      ],
+      "pair": "14",
+      "oldClosed": "28",
+      "newClosed": "16",
+      "bound": "14",
+      "oldPairClosed": "14",
+      "B": "16",
+      "U": "15",
+      "V": "1577",
+      "H": "14",
+      "pivots": [
+        "83",
+        "1163"
+      ],
+      "Q": "4046",
+      "T": "1817",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1163,
+        1164
+      ],
+      "pair": "12",
+      "oldClosed": "40",
+      "newClosed": "23",
+      "bound": "12",
+      "oldPairClosed": "12",
+      "B": "23",
+      "U": "13",
+      "V": "776",
+      "H": "3",
+      "pivots": [
+        "1163",
+        "97"
+      ],
+      "Q": "1728",
+      "T": "1075",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "12"
+    },
+    {
+      "t": [
+        1,
+        1164,
+        1165
+      ],
+      "pair": "12",
+      "oldClosed": "43",
+      "newClosed": "16",
+      "bound": "12",
+      "oldPairClosed": "12",
+      "B": "16",
+      "U": "17",
+      "V": "1708",
+      "H": "15",
+      "pivots": [
+        "97",
+        "233"
+      ],
+      "Q": "4335",
+      "T": "1980",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1165,
+        1166
+      ],
+      "pair": "22",
+      "oldClosed": "31",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "22",
+      "B": "18",
+      "U": "111",
+      "V": "2659",
+      "H": "530",
+      "pivots": [
+        "233",
+        "11"
+      ],
+      "Q": "68590",
+      "T": "3909",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1166,
+        1167
+      ],
+      "pair": "22",
+      "oldClosed": "34",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "22",
+      "B": "17",
+      "U": "25",
+      "V": "2421",
+      "H": "66",
+      "pivots": [
+        "53",
+        "389"
+      ],
+      "Q": "21384",
+      "T": "2846",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1167,
+        1168
+      ],
+      "pair": "16",
+      "oldClosed": "53",
+      "newClosed": "23",
+      "bound": "16",
+      "oldPairClosed": "16",
+      "B": "23",
+      "U": "19",
+      "V": "778",
+      "H": "3",
+      "pivots": [
+        "389",
+        "73"
+      ],
+      "Q": "1728",
+      "T": "1215",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "13"
+    },
+    {
+      "t": [
+        1,
+        1168,
+        1169
+      ],
+      "pair": "16",
+      "oldClosed": "51",
+      "newClosed": "17",
+      "bound": "16",
+      "oldPairClosed": "16",
+      "B": "17",
+      "U": "23",
+      "V": "1002",
+      "H": "7",
+      "pivots": [
+        "73",
+        "167"
+      ],
+      "Q": "2268",
+      "T": "1393",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "13"
+    },
+    {
+      "t": [
+        1,
+        1169,
+        1170
+      ],
+      "pair": "90",
+      "oldClosed": "44",
+      "newClosed": "21",
+      "bound": "21",
+      "oldPairClosed": "44",
+      "B": "21",
+      "U": "97",
+      "V": "4083",
+      "H": "210",
+      "pivots": [
+        "167",
+        "13"
+      ],
+      "Q": "101640",
+      "T": "6120",
+      "pivotChecks": 8,
+      "betterSamePivot": 7,
+      "worseSamePivot": 0,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1170,
+        1171
+      ],
+      "pair": "90",
+      "oldClosed": "42",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "42",
+      "B": "19",
+      "U": "91",
+      "V": "3081",
+      "H": "30",
+      "pivots": [
+        "13",
+        "1171"
+      ],
+      "Q": "12000",
+      "T": "4810",
+      "pivotChecks": 4,
+      "betterSamePivot": 4,
+      "worseSamePivot": 0,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1171,
+        1172
+      ],
+      "pair": "4",
+      "oldClosed": "35",
+      "newClosed": "10",
+      "bound": "4",
+      "oldPairClosed": "4",
+      "B": "10",
+      "U": "5",
+      "V": "0",
+      "H": "1",
+      "pivots": [
+        "1171",
+        "293"
+      ],
+      "Q": "121",
+      "T": "50",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1172,
+        1173
+      ],
+      "pair": "51",
+      "oldClosed": "42",
+      "newClosed": "16",
+      "bound": "16",
+      "oldPairClosed": "42",
+      "B": "16",
+      "U": "73",
+      "V": "1904",
+      "H": "69",
+      "pivots": [
+        "293",
+        "17"
+      ],
+      "Q": "14739",
+      "T": "2766",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1173,
+        1174
+      ],
+      "pair": "51",
+      "oldClosed": "34",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "34",
+      "B": "18",
+      "U": "71",
+      "V": "2491",
+      "H": "138",
+      "pivots": [
+        "17",
+        "587"
+      ],
+      "Q": "41154",
+      "T": "3565",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1174,
+        1175
+      ],
+      "pair": "25",
+      "oldClosed": "33",
+      "newClosed": "23",
+      "bound": "23",
+      "oldPairClosed": "25",
+      "B": "23",
+      "U": "27",
+      "V": "2467",
+      "H": "10",
+      "pivots": [
+        "587",
+        "47"
+      ],
+      "Q": "5760",
+      "T": "3088",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1175,
+        1176
+      ],
+      "pair": "235",
+      "oldClosed": "55",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "55",
+      "B": "27",
+      "U": "361",
+      "V": "4428",
+      "H": "30",
+      "pivots": [
+        "47",
+        "7"
+      ],
+      "Q": "23520",
+      "T": "14175",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "9"
+    },
+    {
+      "t": [
+        1,
+        1176,
+        1177
+      ],
+      "pair": "336",
+      "oldClosed": "52",
+      "newClosed": "27",
+      "bound": "27",
+      "oldPairClosed": "52",
+      "B": "27",
+      "U": "347",
+      "V": "3618",
+      "H": "66",
+      "pivots": [
+        "7",
+        "107"
+      ],
+      "Q": "51744",
+      "T": "12987",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1177,
+        1178
+      ],
+      "pair": "38",
+      "oldClosed": "29",
+      "newClosed": "18",
+      "bound": "18",
+      "oldPairClosed": "29",
+      "B": "18",
+      "U": "145",
+      "V": "2871",
+      "H": "4066",
+      "pivots": [
+        "11",
+        "31"
+      ],
+      "Q": "260642",
+      "T": "4513",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1178,
+        1179
+      ],
+      "pair": "38",
+      "oldClosed": "39",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "38",
+      "B": "19",
+      "U": "71",
+      "V": "3301",
+      "H": "186",
+      "pivots": [
+        "19",
+        "131"
+      ],
+      "Q": "48000",
+      "T": "4232",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1179,
+        1180
+      ],
+      "pair": "20",
+      "oldClosed": "48",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "20",
+      "B": "19",
+      "U": "29",
+      "V": "2516",
+      "H": "15",
+      "pivots": [
+        "131",
+        "59"
+      ],
+      "Q": "6000",
+      "T": "3067",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "7"
+    },
+    {
+      "t": [
+        1,
+        1180,
+        1181
+      ],
+      "pair": "20",
+      "oldClosed": "38",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "20",
+      "B": "20",
+      "U": "21",
+      "V": "944",
+      "H": "5",
+      "pivots": [
+        "59",
+        "1181"
+      ],
+      "Q": "2205",
+      "T": "1364",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "15"
+    },
+    {
+      "t": [
+        1,
+        1181,
+        1182
+      ],
+      "pair": "6",
+      "oldClosed": "32",
+      "newClosed": "22",
+      "bound": "6",
+      "oldPairClosed": "6",
+      "B": "22",
+      "U": "7",
+      "V": "1379",
+      "H": "6",
+      "pivots": [
+        "1181",
+        "197"
+      ],
+      "Q": "3174",
+      "T": "1533",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1182,
+        1183
+      ],
+      "pair": "91",
+      "oldClosed": "37",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "37",
+      "B": "20",
+      "U": "175",
+      "V": "3563",
+      "H": "78",
+      "pivots": [
+        "197",
+        "7"
+      ],
+      "Q": "34398",
+      "T": "7063",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1183,
+        1184
+      ],
+      "pair": "91",
+      "oldClosed": "58",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "58",
+      "B": "22",
+      "U": "201",
+      "V": "5144",
+      "H": "26",
+      "pivots": [
+        "7",
+        "37"
+      ],
+      "Q": "13754",
+      "T": "9566",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "15"
+    },
+    {
+      "t": [
+        1,
+        1184,
+        1185
+      ],
+      "pair": "32",
+      "oldClosed": "61",
+      "newClosed": "22",
+      "bound": "22",
+      "oldPairClosed": "32",
+      "B": "22",
+      "U": "47",
+      "V": "4698",
+      "H": "30",
+      "pivots": [
+        "37",
+        "79"
+      ],
+      "Q": "15870",
+      "T": "5732",
+      "pivotChecks": 6,
+      "betterSamePivot": 3,
+      "worseSamePivot": 3,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1185,
+        1186
+      ],
+      "pair": "15",
+      "oldClosed": "36",
+      "newClosed": "17",
+      "bound": "15",
+      "oldPairClosed": "15",
+      "B": "17",
+      "U": "17",
+      "V": "2331",
+      "H": "30",
+      "pivots": [
+        "79",
+        "593"
+      ],
+      "Q": "9720",
+      "T": "2620",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "5"
+    },
+    {
+      "t": [
+        1,
+        1186,
+        1187
+      ],
+      "pair": "2",
+      "oldClosed": "25",
+      "newClosed": "25",
+      "bound": "2",
+      "oldPairClosed": "2",
+      "B": "25",
+      "U": "3",
+      "V": "593",
+      "H": "2",
+      "pivots": [
+        "593",
+        "1187"
+      ],
+      "Q": "1352",
+      "T": "668",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "2"
+    },
+    {
+      "t": [
+        1,
+        1187,
+        1188
+      ],
+      "pair": "108",
+      "oldClosed": "226",
+      "newClosed": "217",
+      "bound": "108",
+      "oldPairClosed": "108",
+      "B": "217",
+      "U": "1189",
+      "V": "1080",
+      "H": "11",
+      "pivots": [
+        "1187",
+        "2"
+      ],
+      "Q": "522764",
+      "T": "259093",
+      "pivotChecks": 3,
+      "betterSamePivot": 3,
+      "worseSamePivot": 0,
+      "hybrid": "108"
+    },
+    {
+      "t": [
+        1,
+        1188,
+        1189
+      ],
+      "pair": "108",
+      "oldClosed": "51",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "51",
+      "B": "17",
+      "U": "137",
+      "V": "1148",
+      "H": "29",
+      "pivots": [
+        "11",
+        "41"
+      ],
+      "Q": "5832",
+      "T": "3026",
+      "pivotChecks": 6,
+      "betterSamePivot": 6,
+      "worseSamePivot": 0,
+      "hybrid": "10"
+    },
+    {
+      "t": [
+        1,
+        1189,
+        1190
+      ],
+      "pair": "70",
+      "oldClosed": "34",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "34",
+      "B": "20",
+      "U": "111",
+      "V": "3727",
+      "H": "2870",
+      "pivots": [
+        "29",
+        "17"
+      ],
+      "Q": "648270",
+      "T": "5367",
+      "pivotChecks": 8,
+      "betterSamePivot": 6,
+      "worseSamePivot": 2,
+      "hybrid": "3"
+    },
+    {
+      "t": [
+        1,
+        1190,
+        1191
+      ],
+      "pair": "70",
+      "oldClosed": "39",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "39",
+      "B": "19",
+      "U": "73",
+      "V": "3361",
+      "H": "210",
+      "pivots": [
+        "17",
+        "397"
+      ],
+      "Q": "84000",
+      "T": "4748",
+      "pivotChecks": 8,
+      "betterSamePivot": 7,
+      "worseSamePivot": 1,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1191,
+        1192
+      ],
+      "pair": "8",
+      "oldClosed": "47",
+      "newClosed": "29",
+      "bound": "8",
+      "oldPairClosed": "8",
+      "B": "29",
+      "U": "405",
+      "V": "2976",
+      "H": "794",
+      "pivots": [
+        "3",
+        "149"
+      ],
+      "Q": "54000",
+      "T": "13620",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1192,
+        1193
+      ],
+      "pair": "8",
+      "oldClosed": "43",
+      "newClosed": "43",
+      "bound": "8",
+      "oldPairClosed": "8",
+      "B": "43",
+      "U": "9",
+      "V": "1788",
+      "H": "2",
+      "pivots": [
+        "149",
+        "1193"
+      ],
+      "Q": "3872",
+      "T": "2175",
+      "pivotChecks": 2,
+      "betterSamePivot": 1,
+      "worseSamePivot": 1,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1193,
+        1194
+      ],
+      "pair": "6",
+      "oldClosed": "32",
+      "newClosed": "22",
+      "bound": "6",
+      "oldPairClosed": "6",
+      "B": "22",
+      "U": "7",
+      "V": "1393",
+      "H": "6",
+      "pivots": [
+        "1193",
+        "199"
+      ],
+      "Q": "3174",
+      "T": "1547",
+      "pivotChecks": 3,
+      "betterSamePivot": 2,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1194,
+        1195
+      ],
+      "pair": "6",
+      "oldClosed": "36",
+      "newClosed": "17",
+      "bound": "6",
+      "oldPairClosed": "6",
+      "B": "17",
+      "U": "11",
+      "V": "2349",
+      "H": "30",
+      "pivots": [
+        "199",
+        "239"
+      ],
+      "Q": "9720",
+      "T": "2536",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1195,
+        1196
+      ],
+      "pair": "52",
+      "oldClosed": "40",
+      "newClosed": "17",
+      "bound": "17",
+      "oldPairClosed": "40",
+      "B": "17",
+      "U": "97",
+      "V": "2100",
+      "H": "115",
+      "pivots": [
+        "239",
+        "13"
+      ],
+      "Q": "29160",
+      "T": "3489",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1196,
+        1197
+      ],
+      "pair": "63",
+      "oldClosed": "49",
+      "newClosed": "20",
+      "bound": "20",
+      "oldPairClosed": "49",
+      "B": "20",
+      "U": "155",
+      "V": "3766",
+      "H": "483",
+      "pivots": [
+        "13",
+        "19"
+      ],
+      "Q": "194481",
+      "T": "6762",
+      "pivotChecks": 9,
+      "betterSamePivot": 6,
+      "worseSamePivot": 3,
+      "hybrid": "4"
+    },
+    {
+      "t": [
+        1,
+        1197,
+        1198
+      ],
+      "pair": "63",
+      "oldClosed": "41",
+      "newClosed": "19",
+      "bound": "19",
+      "oldPairClosed": "41",
+      "B": "19",
+      "U": "173",
+      "V": "3329",
+      "H": "114",
+      "pivots": [
+        "7",
+        "599"
+      ],
+      "Q": "45600",
+      "T": "6616",
+      "pivotChecks": 6,
+      "betterSamePivot": 5,
+      "worseSamePivot": 1,
+      "hybrid": "6"
+    },
+    {
+      "t": [
+        1,
+        1198,
+        1199
+      ],
+      "pair": "11",
+      "oldClosed": "27",
+      "newClosed": "16",
+      "bound": "11",
+      "oldPairClosed": "11",
+      "B": "16",
+      "U": "111",
+      "V": "1787",
+      "H": "218",
+      "pivots": [
+        "599",
+        "11"
+      ],
+      "Q": "9826",
+      "T": "2551",
+      "pivotChecks": 4,
+      "betterSamePivot": 2,
+      "worseSamePivot": 2,
+      "hybrid": "8"
+    },
+    {
+      "t": [
+        1,
+        1199,
+        1200
+      ],
+      "pair": "400",
+      "oldClosed": "59",
+      "newClosed": "29",
+      "bound": "29",
+      "oldPairClosed": "59",
+      "B": "29",
+      "U": "411",
+      "V": "3010",
+      "H": "55",
+      "pivots": [
+        "109",
+        "3"
+      ],
+      "Q": "49500",
+      "T": "14929",
+      "pivotChecks": 6,
+      "betterSamePivot": 4,
+      "worseSamePivot": 2,
+      "hybrid": "11"
+    }
+  ]
+}
