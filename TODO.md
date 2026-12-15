@@ -40,3 +40,12 @@
 - [ ] Read full Pasten and Wronskian preprint theorem statements; identify genuine open subproblem.
 - [ ] Preregister nonzero-Wronskian lattice certificate experiments with exhaustive small-bound baseline.
 - [ ] Execute earlier regression/replay and formal proof checks; RAM/end-to-end benchmark not yet done.
+
+## Round 5
+- [x] Preregister exact bounded solver and exhaustive oracle tests; complete fixed ranges.
+- [x] Inspect Pasten primary theorem scope; correct full-abc equivalence overstatement.
+- [x] Archive executable solver, per-triple certificates, degenerate control and bounded negatives.
+- [x] Execute earlier Python baseline and four regression tests; verify source blob hashes and record output SHA256.
+- [ ] Independent Node replay, Round 3/4 replay, resource profiles and Lean verification.
+- [ ] Obtain newer Wronskian paper full text; compare exact norms and identify nontrivial theorem gap.
+- [ ] Derive uniform transverse bounds or rigorously delimit a restricted family.
