@@ -41,3 +41,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-031–P-034
 [Round 12](round-12-optimal-exponent.md): elementary admissible progression-family lower bound, unconditional 5/24 exponent barrier using Chang Cor. 11, conditional GRH/near-linear lower transfers, and adaptive conditional upper bound from P-027. Known block-gcd lower ingredient credited; novelty of family/implication unverified.
+
+## P-035–P-037
+[Round 13](round-13-block-attainment.md): improved unconditional exponent barrier via fixed odd prime moduli and published Banks–Shparlinski result, composite-root generalization and exact block CRT attainment. Existing block-gcd lower credited; no verified novelty.
