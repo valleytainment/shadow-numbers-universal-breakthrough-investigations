@@ -1,0 +1,1577 @@
+{
+  "domain": {
+    "kMin": 2,
+    "kMax": 32,
+    "candidateCap": 10000,
+    "trialDivisorCap": 2000000
+  },
+  "count": 31,
+  "primeCaps": 0,
+  "factorCaps": 0,
+  "overlaps": 3,
+  "verified": 31,
+  "rows": [
+    {
+      "k": 2,
+      "m": "4",
+      "q": "5",
+      "c": "25",
+      "n": "24",
+      "multiplier": 1,
+      "v2": "3",
+      "factors": [
+        [
+          "2",
+          "3"
+        ],
+        [
+          "3",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "6",
+      "blockGcd": "4",
+      "progressionLower": "2",
+      "valuationLower": "2",
+      "parityStrengthenedLower": "2",
+      "effectiveLower": "2",
+      "exactGcdLower": "2",
+      "constructiveUpper": "5",
+      "witness": {
+        "weights": [
+          [
+            "3",
+            "5"
+          ],
+          [
+            "5",
+            "4"
+          ]
+        ],
+        "W": "40"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 3,
+      "m": "8",
+      "q": "17",
+      "c": "289",
+      "n": "288",
+      "multiplier": 2,
+      "v2": "5",
+      "factors": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "effectiveRadical": "6",
+      "blockGcd": "48",
+      "progressionLower": "4",
+      "valuationLower": "8",
+      "parityStrengthenedLower": "8",
+      "effectiveLower": "24",
+      "exactGcdLower": "24",
+      "constructiveUpper": "96",
+      "witness": {
+        "weights": [
+          [
+            "3",
+            "17"
+          ],
+          [
+            "17",
+            "96"
+          ]
+        ],
+        "W": "3264"
+      },
+      "archivedMin": 24,
+      "status": "verified"
+    },
+    {
+      "k": 4,
+      "m": "16",
+      "q": "17",
+      "c": "289",
+      "n": "288",
+      "multiplier": 1,
+      "v2": "5",
+      "factors": [
+        [
+          "2",
+          "5"
+        ],
+        [
+          "3",
+          "2"
+        ]
+      ],
+      "effectiveRadical": "6",
+      "blockGcd": "48",
+      "progressionLower": "8",
+      "valuationLower": "8",
+      "parityStrengthenedLower": "8",
+      "effectiveLower": "24",
+      "exactGcdLower": "24",
+      "constructiveUpper": "96",
+      "witness": {
+        "weights": [
+          [
+            "3",
+            "17"
+          ],
+          [
+            "17",
+            "96"
+          ]
+        ],
+        "W": "3264"
+      },
+      "archivedMin": 24,
+      "status": "verified"
+    },
+    {
+      "k": 5,
+      "m": "32",
+      "q": "97",
+      "c": "9409",
+      "n": "9408",
+      "multiplier": 3,
+      "v2": "6",
+      "factors": [
+        [
+          "2",
+          "6"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "7",
+          "2"
+        ]
+      ],
+      "effectiveRadical": "21",
+      "blockGcd": "448",
+      "progressionLower": "16",
+      "valuationLower": "16",
+      "parityStrengthenedLower": "32",
+      "effectiveLower": "224",
+      "exactGcdLower": "224",
+      "constructiveUpper": "1344",
+      "witness": {
+        "weights": [
+          [
+            "7",
+            "97"
+          ],
+          [
+            "97",
+            "1344"
+          ]
+        ],
+        "W": "260736"
+      },
+      "archivedMin": 224,
+      "status": "verified"
+    },
+    {
+      "k": 6,
+      "m": "64",
+      "q": "193",
+      "c": "37249",
+      "n": "37248",
+      "multiplier": 3,
+      "v2": "7",
+      "factors": [
+        [
+          "2",
+          "7"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "97",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "582",
+      "blockGcd": "64",
+      "progressionLower": "32",
+      "valuationLower": "32",
+      "parityStrengthenedLower": "32",
+      "effectiveLower": "32",
+      "exactGcdLower": "32",
+      "constructiveUpper": "193",
+      "witness": {
+        "weights": [
+          [
+            "97",
+            "193"
+          ],
+          [
+            "193",
+            "192"
+          ]
+        ],
+        "W": "74112"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 7,
+      "m": "128",
+      "q": "257",
+      "c": "66049",
+      "n": "66048",
+      "multiplier": 2,
+      "v2": "9",
+      "factors": [
+        [
+          "2",
+          "9"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "43",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "258",
+      "blockGcd": "256",
+      "progressionLower": "64",
+      "valuationLower": "128",
+      "parityStrengthenedLower": "128",
+      "effectiveLower": "128",
+      "exactGcdLower": "128",
+      "constructiveUpper": "768",
+      "witness": {
+        "weights": [
+          [
+            "43",
+            "257"
+          ],
+          [
+            "257",
+            "768"
+          ]
+        ],
+        "W": "394752"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 8,
+      "m": "256",
+      "q": "257",
+      "c": "66049",
+      "n": "66048",
+      "multiplier": 1,
+      "v2": "9",
+      "factors": [
+        [
+          "2",
+          "9"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "43",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "258",
+      "blockGcd": "256",
+      "progressionLower": "128",
+      "valuationLower": "128",
+      "parityStrengthenedLower": "128",
+      "effectiveLower": "128",
+      "exactGcdLower": "128",
+      "constructiveUpper": "768",
+      "witness": {
+        "weights": [
+          [
+            "43",
+            "257"
+          ],
+          [
+            "257",
+            "768"
+          ]
+        ],
+        "W": "394752"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 9,
+      "m": "512",
+      "q": "7681",
+      "c": "58997761",
+      "n": "58997760",
+      "multiplier": 15,
+      "v2": "10",
+      "factors": [
+        [
+          "2",
+          "10"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "23",
+          "1"
+        ],
+        [
+          "167",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "57615",
+      "blockGcd": "1024",
+      "progressionLower": "256",
+      "valuationLower": "256",
+      "parityStrengthenedLower": "512",
+      "effectiveLower": "512",
+      "exactGcdLower": "512",
+      "constructiveUpper": "176640",
+      "witness": {
+        "weights": [
+          [
+            "167",
+            "7681"
+          ],
+          [
+            "7681",
+            "176640"
+          ]
+        ],
+        "W": "2713543680"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 10,
+      "m": "1024",
+      "q": "12289",
+      "c": "151019521",
+      "n": "151019520",
+      "multiplier": 12,
+      "v2": "13",
+      "factors": [
+        [
+          "2",
+          "13"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "1229",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "36870",
+      "blockGcd": "4096",
+      "progressionLower": "512",
+      "valuationLower": "2048",
+      "parityStrengthenedLower": "2048",
+      "effectiveLower": "2048",
+      "exactGcdLower": "2048",
+      "constructiveUpper": "61440",
+      "witness": {
+        "weights": [
+          [
+            "1229",
+            "12289"
+          ],
+          [
+            "12289",
+            "61440"
+          ]
+        ],
+        "W": "1510072320"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 11,
+      "m": "2048",
+      "q": "12289",
+      "c": "151019521",
+      "n": "151019520",
+      "multiplier": 6,
+      "v2": "13",
+      "factors": [
+        [
+          "2",
+          "13"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "1229",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "36870",
+      "blockGcd": "4096",
+      "progressionLower": "1024",
+      "valuationLower": "2048",
+      "parityStrengthenedLower": "2048",
+      "effectiveLower": "2048",
+      "exactGcdLower": "2048",
+      "constructiveUpper": "61440",
+      "witness": {
+        "weights": [
+          [
+            "1229",
+            "12289"
+          ],
+          [
+            "12289",
+            "61440"
+          ]
+        ],
+        "W": "1510072320"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 12,
+      "m": "4096",
+      "q": "12289",
+      "c": "151019521",
+      "n": "151019520",
+      "multiplier": 3,
+      "v2": "13",
+      "factors": [
+        [
+          "2",
+          "13"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "1229",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "36870",
+      "blockGcd": "4096",
+      "progressionLower": "2048",
+      "valuationLower": "2048",
+      "parityStrengthenedLower": "2048",
+      "effectiveLower": "2048",
+      "exactGcdLower": "2048",
+      "constructiveUpper": "61440",
+      "witness": {
+        "weights": [
+          [
+            "1229",
+            "12289"
+          ],
+          [
+            "12289",
+            "61440"
+          ]
+        ],
+        "W": "1510072320"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 13,
+      "m": "8192",
+      "q": "40961",
+      "c": "1677803521",
+      "n": "1677803520",
+      "multiplier": 5,
+      "v2": "14",
+      "factors": [
+        [
+          "2",
+          "14"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "6827",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "102405",
+      "blockGcd": "16384",
+      "progressionLower": "4096",
+      "valuationLower": "4096",
+      "parityStrengthenedLower": "8192",
+      "effectiveLower": "8192",
+      "exactGcdLower": "8192",
+      "constructiveUpper": "122880",
+      "witness": {
+        "weights": [
+          [
+            "6827",
+            "40961"
+          ],
+          [
+            "40961",
+            "122880"
+          ]
+        ],
+        "W": "10066575360"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 14,
+      "m": "16384",
+      "q": "65537",
+      "c": "4295098369",
+      "n": "4295098368",
+      "multiplier": 4,
+      "v2": "17",
+      "factors": [
+        [
+          "2",
+          "17"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "331",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "21846",
+      "blockGcd": "196608",
+      "progressionLower": "8192",
+      "valuationLower": "32768",
+      "parityStrengthenedLower": "32768",
+      "effectiveLower": "98304",
+      "exactGcdLower": "98304",
+      "constructiveUpper": "6488064",
+      "witness": {
+        "weights": [
+          [
+            "331",
+            "65537"
+          ],
+          [
+            "65537",
+            "6488064"
+          ]
+        ],
+        "W": "850416500736"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 15,
+      "m": "32768",
+      "q": "65537",
+      "c": "4295098369",
+      "n": "4295098368",
+      "multiplier": 2,
+      "v2": "17",
+      "factors": [
+        [
+          "2",
+          "17"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "331",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "21846",
+      "blockGcd": "196608",
+      "progressionLower": "16384",
+      "valuationLower": "32768",
+      "parityStrengthenedLower": "32768",
+      "effectiveLower": "98304",
+      "exactGcdLower": "98304",
+      "constructiveUpper": "6488064",
+      "witness": {
+        "weights": [
+          [
+            "331",
+            "65537"
+          ],
+          [
+            "65537",
+            "6488064"
+          ]
+        ],
+        "W": "850416500736"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 16,
+      "m": "65536",
+      "q": "65537",
+      "c": "4295098369",
+      "n": "4295098368",
+      "multiplier": 1,
+      "v2": "17",
+      "factors": [
+        [
+          "2",
+          "17"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "331",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "21846",
+      "blockGcd": "196608",
+      "progressionLower": "32768",
+      "valuationLower": "32768",
+      "parityStrengthenedLower": "32768",
+      "effectiveLower": "98304",
+      "exactGcdLower": "98304",
+      "constructiveUpper": "6488064",
+      "witness": {
+        "weights": [
+          [
+            "331",
+            "65537"
+          ],
+          [
+            "65537",
+            "6488064"
+          ]
+        ],
+        "W": "850416500736"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 17,
+      "m": "131072",
+      "q": "786433",
+      "c": "618476863489",
+      "n": "618476863488",
+      "multiplier": 6,
+      "v2": "19",
+      "factors": [
+        [
+          "2",
+          "19"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "35747",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "2359302",
+      "blockGcd": "262144",
+      "progressionLower": "65536",
+      "valuationLower": "131072",
+      "parityStrengthenedLower": "131072",
+      "effectiveLower": "131072",
+      "exactGcdLower": "131072",
+      "constructiveUpper": "8650752",
+      "witness": {
+        "weights": [
+          [
+            "35747",
+            "786433"
+          ],
+          [
+            "786433",
+            "8650752"
+          ]
+        ],
+        "W": "13606473695232"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 18,
+      "m": "262144",
+      "q": "786433",
+      "c": "618476863489",
+      "n": "618476863488",
+      "multiplier": 3,
+      "v2": "19",
+      "factors": [
+        [
+          "2",
+          "19"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "35747",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "2359302",
+      "blockGcd": "262144",
+      "progressionLower": "131072",
+      "valuationLower": "131072",
+      "parityStrengthenedLower": "131072",
+      "effectiveLower": "131072",
+      "exactGcdLower": "131072",
+      "constructiveUpper": "8650752",
+      "witness": {
+        "weights": [
+          [
+            "35747",
+            "786433"
+          ],
+          [
+            "786433",
+            "8650752"
+          ]
+        ],
+        "W": "13606473695232"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 19,
+      "m": "524288",
+      "q": "5767169",
+      "c": "33260238274561",
+      "n": "33260238274560",
+      "multiplier": 11,
+      "v2": "20",
+      "factors": [
+        [
+          "2",
+          "20"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "192239",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "31719435",
+      "blockGcd": "1048576",
+      "progressionLower": "262144",
+      "valuationLower": "262144",
+      "parityStrengthenedLower": "524288",
+      "effectiveLower": "524288",
+      "exactGcdLower": "524288",
+      "constructiveUpper": "86507520",
+      "witness": {
+        "weights": [
+          [
+            "192239",
+            "5767169"
+          ],
+          [
+            "5767169",
+            "86507520"
+          ]
+        ],
+        "W": "997806975221760"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 20,
+      "m": "1048576",
+      "q": "7340033",
+      "c": "53876084441089",
+      "n": "53876084441088",
+      "multiplier": 7,
+      "v2": "21",
+      "factors": [
+        [
+          "2",
+          "21"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "7",
+          "1"
+        ],
+        [
+          "13",
+          "1"
+        ],
+        [
+          "139",
+          "1"
+        ],
+        [
+          "677",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "51380238",
+      "blockGcd": "1048576",
+      "progressionLower": "524288",
+      "valuationLower": "524288",
+      "parityStrengthenedLower": "524288",
+      "effectiveLower": "524288",
+      "exactGcdLower": "524288",
+      "constructiveUpper": "39790313472",
+      "witness": {
+        "weights": [
+          [
+            "677",
+            "7340033"
+          ],
+          [
+            "7340033",
+            "39790313472"
+          ]
+        ],
+        "W": "584124427929649152"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 21,
+      "m": "2097152",
+      "q": "23068673",
+      "c": "532163673980929",
+      "n": "532163673980928",
+      "multiplier": 11,
+      "v2": "22",
+      "factors": [
+        [
+          "2",
+          "22"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "11",
+          "1"
+        ],
+        [
+          "53",
+          "1"
+        ],
+        [
+          "24181",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "42292569",
+      "blockGcd": "12582912",
+      "progressionLower": "1048576",
+      "valuationLower": "1048576",
+      "parityStrengthenedLower": "2097152",
+      "effectiveLower": "6291456",
+      "exactGcdLower": "6291456",
+      "constructiveUpper": "11003756544",
+      "witness": {
+        "weights": [
+          [
+            "24181",
+            "23068673"
+          ],
+          [
+            "23068673",
+            "11003756544"
+          ]
+        ],
+        "W": "507684122970292224"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 22,
+      "m": "4194304",
+      "q": "104857601",
+      "c": "10995116487475201",
+      "n": "10995116487475200",
+      "multiplier": 25,
+      "v2": "23",
+      "factors": [
+        [
+          "2",
+          "23"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "2"
+        ],
+        [
+          "1291",
+          "1"
+        ],
+        [
+          "13537",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "524288010",
+      "blockGcd": "20971520",
+      "progressionLower": "2097152",
+      "valuationLower": "2097152",
+      "parityStrengthenedLower": "2097152",
+      "effectiveLower": "10485760",
+      "exactGcdLower": "10485760",
+      "constructiveUpper": "406113484800",
+      "witness": {
+        "weights": [
+          [
+            "13537",
+            "104857601"
+          ],
+          [
+            "104857601",
+            "406113484800"
+          ]
+        ],
+        "W": "85168171499755929600"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 23,
+      "m": "8388608",
+      "q": "167772161",
+      "c": "28147498006609921",
+      "n": "28147498006609920",
+      "multiplier": 20,
+      "v2": "26",
+      "factors": [
+        [
+          "2",
+          "26"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "27962027",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "419430405",
+      "blockGcd": "67108864",
+      "progressionLower": "4194304",
+      "valuationLower": "16777216",
+      "parityStrengthenedLower": "33554432",
+      "effectiveLower": "33554432",
+      "exactGcdLower": "33554432",
+      "constructiveUpper": "503316480",
+      "witness": {
+        "weights": [
+          [
+            "27962027",
+            "167772161"
+          ],
+          [
+            "167772161",
+            "503316480"
+          ]
+        ],
+        "W": "168884987033026560"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 24,
+      "m": "16777216",
+      "q": "167772161",
+      "c": "28147498006609921",
+      "n": "28147498006609920",
+      "multiplier": 10,
+      "v2": "26",
+      "factors": [
+        [
+          "2",
+          "26"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "27962027",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "419430405",
+      "blockGcd": "67108864",
+      "progressionLower": "8388608",
+      "valuationLower": "16777216",
+      "parityStrengthenedLower": "33554432",
+      "effectiveLower": "33554432",
+      "exactGcdLower": "33554432",
+      "constructiveUpper": "503316480",
+      "witness": {
+        "weights": [
+          [
+            "27962027",
+            "167772161"
+          ],
+          [
+            "167772161",
+            "503316480"
+          ]
+        ],
+        "W": "168884987033026560"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 25,
+      "m": "33554432",
+      "q": "167772161",
+      "c": "28147498006609921",
+      "n": "28147498006609920",
+      "multiplier": 5,
+      "v2": "26",
+      "factors": [
+        [
+          "2",
+          "26"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "27962027",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "419430405",
+      "blockGcd": "67108864",
+      "progressionLower": "16777216",
+      "valuationLower": "16777216",
+      "parityStrengthenedLower": "33554432",
+      "effectiveLower": "33554432",
+      "exactGcdLower": "33554432",
+      "constructiveUpper": "503316480",
+      "witness": {
+        "weights": [
+          [
+            "27962027",
+            "167772161"
+          ],
+          [
+            "167772161",
+            "503316480"
+          ]
+        ],
+        "W": "168884987033026560"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 26,
+      "m": "67108864",
+      "q": "469762049",
+      "c": "220676382680678401",
+      "n": "220676382680678400",
+      "multiplier": 7,
+      "v2": "27",
+      "factors": [
+        [
+          "2",
+          "27"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "2"
+        ],
+        [
+          "7",
+          "1"
+        ],
+        [
+          "3131747",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "657666870",
+      "blockGcd": "335544320",
+      "progressionLower": "33554432",
+      "valuationLower": "33554432",
+      "parityStrengthenedLower": "33554432",
+      "effectiveLower": "167772160",
+      "exactGcdLower": "167772160",
+      "constructiveUpper": "35232153600",
+      "witness": {
+        "weights": [
+          [
+            "3131747",
+            "469762049"
+          ],
+          [
+            "469762049",
+            "35232153600"
+          ]
+        ],
+        "W": "33101457331637452800"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 27,
+      "m": "134217728",
+      "q": "2013265921",
+      "c": "4053239668659978241",
+      "n": "4053239668659978240",
+      "multiplier": 15,
+      "v2": "28",
+      "factors": [
+        [
+          "2",
+          "28"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "31",
+          "1"
+        ],
+        [
+          "32472031",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "15099494415",
+      "blockGcd": "268435456",
+      "progressionLower": "67108864",
+      "valuationLower": "67108864",
+      "parityStrengthenedLower": "134217728",
+      "effectiveLower": "134217728",
+      "exactGcdLower": "134217728",
+      "constructiveUpper": "62411243520",
+      "witness": {
+        "weights": [
+          [
+            "32472031",
+            "2013265921"
+          ],
+          [
+            "2013265921",
+            "62411243520"
+          ]
+        ],
+        "W": "251300859332096163840"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 28,
+      "m": "268435456",
+      "q": "3221225473",
+      "c": "10376293547904073729",
+      "n": "10376293547904073728",
+      "multiplier": 12,
+      "v2": "31",
+      "factors": [
+        [
+          "2",
+          "31"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "79",
+          "1"
+        ],
+        [
+          "20387503",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "9663676422",
+      "blockGcd": "1073741824",
+      "progressionLower": "134217728",
+      "valuationLower": "536870912",
+      "parityStrengthenedLower": "536870912",
+      "effectiveLower": "536870912",
+      "exactGcdLower": "536870912",
+      "constructiveUpper": "254476812288",
+      "witness": {
+        "weights": [
+          [
+            "20387503",
+            "3221225473"
+          ],
+          [
+            "3221225473",
+            "254476812288"
+          ]
+        ],
+        "W": "1639454380059890024448"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 29,
+      "m": "536870912",
+      "q": "3221225473",
+      "c": "10376293547904073729",
+      "n": "10376293547904073728",
+      "multiplier": 6,
+      "v2": "31",
+      "factors": [
+        [
+          "2",
+          "31"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "79",
+          "1"
+        ],
+        [
+          "20387503",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "9663676422",
+      "blockGcd": "1073741824",
+      "progressionLower": "268435456",
+      "valuationLower": "536870912",
+      "parityStrengthenedLower": "536870912",
+      "effectiveLower": "536870912",
+      "exactGcdLower": "536870912",
+      "constructiveUpper": "254476812288",
+      "witness": {
+        "weights": [
+          [
+            "20387503",
+            "3221225473"
+          ],
+          [
+            "3221225473",
+            "254476812288"
+          ]
+        ],
+        "W": "1639454380059890024448"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 30,
+      "m": "1073741824",
+      "q": "3221225473",
+      "c": "10376293547904073729",
+      "n": "10376293547904073728",
+      "multiplier": 3,
+      "v2": "31",
+      "factors": [
+        [
+          "2",
+          "31"
+        ],
+        [
+          "3",
+          "1"
+        ],
+        [
+          "79",
+          "1"
+        ],
+        [
+          "20387503",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "9663676422",
+      "blockGcd": "1073741824",
+      "progressionLower": "536870912",
+      "valuationLower": "536870912",
+      "parityStrengthenedLower": "536870912",
+      "effectiveLower": "536870912",
+      "exactGcdLower": "536870912",
+      "constructiveUpper": "254476812288",
+      "witness": {
+        "weights": [
+          [
+            "20387503",
+            "3221225473"
+          ],
+          [
+            "3221225473",
+            "254476812288"
+          ]
+        ],
+        "W": "1639454380059890024448"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 31,
+      "m": "2147483648",
+      "q": "75161927681",
+      "c": "5649315372723874037761",
+      "n": "5649315372723874037760",
+      "multiplier": 35,
+      "v2": "32",
+      "factors": [
+        [
+          "2",
+          "32"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "7",
+          "1"
+        ],
+        [
+          "307",
+          "1"
+        ],
+        [
+          "821",
+          "1"
+        ],
+        [
+          "16567",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "438444578145",
+      "blockGcd": "12884901888",
+      "progressionLower": "1073741824",
+      "valuationLower": "1073741824",
+      "parityStrengthenedLower": "2147483648",
+      "effectiveLower": "6442450944",
+      "exactGcdLower": "6442450944",
+      "constructiveUpper": "170499045473648640",
+      "witness": {
+        "weights": [
+          [
+            "16567",
+            "75161927681"
+          ],
+          [
+            "75161927681",
+            "170499045473648640"
+          ]
+        ],
+        "W": "25630073851139818941768007680"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    },
+    {
+      "k": 32,
+      "m": "4294967296",
+      "q": "77309411329",
+      "c": "5976745080036513546241",
+      "n": "5976745080036513546240",
+      "multiplier": 18,
+      "v2": "34",
+      "factors": [
+        [
+          "2",
+          "34"
+        ],
+        [
+          "3",
+          "2"
+        ],
+        [
+          "5",
+          "1"
+        ],
+        [
+          "29",
+          "1"
+        ],
+        [
+          "173",
+          "1"
+        ],
+        [
+          "1540949",
+          "1"
+        ]
+      ],
+      "effectiveRadical": "115964116995",
+      "blockGcd": "51539607552",
+      "progressionLower": "2147483648",
+      "valuationLower": "4294967296",
+      "parityStrengthenedLower": "8589934592",
+      "effectiveLower": "25769803776",
+      "exactGcdLower": "25769803776",
+      "constructiveUpper": "1939306583162880",
+      "witness": {
+        "weights": [
+          [
+            "1540949",
+            "77309411329"
+          ],
+          [
+            "77309411329",
+            "1939306583162880"
+          ]
+        ],
+        "W": "299853300661553271448535040"
+      },
+      "archivedMin": null,
+      "status": "verified"
+    }
+  ]
+}
