@@ -35,3 +35,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-024–P-026
 [Round 10](round-10-residue-injective.md): residue-box injectivity, explicit sufficient upper bound and restricted-family asymptotic/weak-abc reduction. Conditional radical hypothesis explicit; bounded-exponent corollary unconditional. Novelty not established, formal verification pending.
+
+## P-027–P-030
+[Round 11](round-11-half-exponent.md): separated-range unconditional explicit upper bound; conditional half-exponent under classical abc; effective-radical divisibility and singleton-block lower (related prior exact W/gcd results credited); necessary/sufficient family-growth criterion. Candidate strengthening of Pasten conditional theorem; independent proof review/Lean/novelty pending.
