@@ -91,3 +91,12 @@
 - [ ] Independent Node replay and formalization of P-024–026; compare all-nonunit weak-abc implication with literature.
 - [ ] Attack unbounded exponents and deficient retained radical; isolate one-unit singleton-prime-power obstruction.
 - [ ] Investigate arithmetic source of polynomial radical lower bound without assuming a weak abc statement.
+
+## Round 11
+- [x] Preregister separated-range theorem and test every cross-block pivot with exact arithmetic.
+- [x] Independent Python re-enumeration, 11216 pivot checks, full 206 Pareto witness audit and archived-source hash comparison.
+- [x] Derive conditional half-exponent, effective radical divisibility and necessary/sufficient family-growth criterion; inspect exact external abc statement and published exponent comparison.
+- [x] Archive negative finite-performance comparison; retain exact optimized hybrid.
+- [ ] Independent mathematical review and formalization of P-024/P-027/P-028/P-030 (Lean unavailable in this runtime).
+- [ ] Full novelty audit, including recent weighted-derivative lattice and forced-divisor preprints; verify candidate conditional exponent before external publication.
+- [ ] Independently establish polynomial radical growth for admissible families if seeking an unconditional proof rather than using the external abc theorem.
