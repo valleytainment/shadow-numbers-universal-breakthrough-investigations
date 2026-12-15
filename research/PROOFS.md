@@ -20,3 +20,6 @@ See [Round 3](round-3-local-geometry.md) for complete elementary discriminant, m
 
 ## P-010 — bounded block-join equivalence
 See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility via disjoint supports, no novelty claimed.
+
+## P-011–P-013
+[Round 6](round-6-wronskian-bounds.md): known W image via gcd minors and scalar norm bound, exact bounded congruence relaxation via CRT, closed-form norm for (1,b,c) with consecutive prime powers. Elementary proofs; no novelty claim.
