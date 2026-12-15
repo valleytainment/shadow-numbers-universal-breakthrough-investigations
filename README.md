@@ -55,3 +55,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 14
 [Preregistration](research/round-14-preregistration.md) · [normalized block proofs](research/round-14-normalized-blocks.md) · [experiment](experiments/normalized_block_round14.mjs) · [results](results/normalized-block-round14.json). Exact fixed-target compression to bounded exponent equations, constructive graph certificates, and counterexamples to universal lower-bound attainment. Reproduce: `node experiments/normalized_block_round14.mjs`.
+
+## Round 15
+[Block-height preregistration](research/round-15-preregistration.md) · [proximity preregistration](research/round-15-proximity-preregistration.md) · [smooth growth and fixed-W proximity proofs](research/round-15-smooth-growth-proximity.md) · [block-height results](results/block-height-round15.json) · [fixed-W results](results/fixed-w-proximity-round15.json). Reproduce with `node experiments/block_height_round15.mjs` and `node experiments/fixed_w_proximity_round15.mjs`. Smooth-family exponent characterization is unconditional; global exponent remains open.
