@@ -100,3 +100,12 @@
 - [ ] Independent mathematical review and formalization of P-024/P-027/P-028/P-030 (Lean unavailable in this runtime).
 - [ ] Full novelty audit, including recent weighted-derivative lattice and forced-divisor preprints; verify candidate conditional exponent before external publication.
 - [ ] Independently establish polynomial radical growth for admissible families if seeking an unconditional proof rather than using the external abc theorem.
+
+## Round 12
+- [x] Audit Round 11 residue and half-exponent proof, compare Pasten weaker-nondegeneracy theorem.
+- [x] Derive admissible prime-square progression lower family and unconditional 5/24 threshold from Chang Cor. 11; credit prior block-gcd bound.
+- [x] Execute 31 exact progression cases, archive prime/factor certificates and finite bound intervals.
+- [x] Derive adaptive conditional pivot exponent and separate GRH/near-linear implications.
+- [ ] Full external novelty and expert mathematical review, formalize P-024/P-027/P-031/P-032; no Lean execution this round.
+- [ ] Investigate stronger unconditional progression-prime results and alternative lower families; close 5/24–1/2 gap or prove barriers.
+- [ ] Universal independent upper proof still requires arithmetic radical growth; do not imply it follows from finite checks.
