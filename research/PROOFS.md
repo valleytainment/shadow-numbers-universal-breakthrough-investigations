@@ -26,3 +26,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-014–P-017
 [Round 7](round-7-exact-minima.md) proves finite cross-block upper bound, exact two-coordinate elimination, specialized central sumset saturation with persistent fringe, and exact norm/W Pareto frontier for a selected triple. Established mathematical ingredients; originality unverified.
+
+## P-018–P-020
+[Round 8](round-8-pareto-periodicity.md): exact one-parameter W fiber and finite Pareto completeness; tight real slope and eventual affine periodicity with explicit period; exact stabilization example. No originality claim, general parametric IP prior art.
