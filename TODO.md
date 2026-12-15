@@ -116,3 +116,10 @@
 - [x] Implement block CRT attainment and complete 48 entries / 35 distinct exact minima; document duplicates and supplemental adjustment.
 - [ ] Independent Node replay, formalize P-024/P-027/P-035/P-037, full novelty and expert review.
 - [ ] Seek larger unconditional lower exponent without relying on stronger unproved prime-distribution assumptions, or improve conditional upper bound.
+
+## Round 14
+- [x] Prove normalized gcd factorization and exact bounded-target CRT reduction.
+- [x] Prove interval saturation and constructive residue-graph bound; execute 153944 oracle and 3289 target comparisons.
+- [x] Reconstruct all 35 large minima without large-box search; document nine lower-bound nonattainments and least-W counterexample.
+- [ ] Exploit normalized exponent equations for genuinely sharper asymptotic bounds; audit sparse powerful-modulus prime hypotheses before claiming stronger lower exponent.
+- [ ] Independent replay and formal/external proof review; no verified novelty yet.
