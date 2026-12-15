@@ -35,3 +35,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 8
 [Source audit](round-8-pareto-periodicity.md): Laniewski and Müller arXiv:2610.26490 mirrored PDF pp.3–4 (text and page images inspected), Lemma 4.1 and Corollary 4.3; Shen arXiv:1510.01343 / DOI 10.1137/16M1102458 (abstract). Prior art explicit; complete independent review pending.
+
+## Round 9
+[Source audit](round-9-sparse-transverse.md): Pasten 2022, Conj. 3.9, Lemma 4.4, Thm. 4.5, Cor. 4.6, and Sutherland external abc verification status updated Dec 12 2026. External theorem implication conditional, no independent proof claim.
