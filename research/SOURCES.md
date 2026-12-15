@@ -38,3 +38,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 9
 [Source audit](round-9-sparse-transverse.md): Pasten 2022, Conj. 3.9, Lemma 4.4, Thm. 4.5, Cor. 4.6, and Sutherland external abc verification status updated Dec 12 2026. External theorem implication conditional, no independent proof claim.
+
+## Round 10
+[Proof and source audit](round-10-residue-injective.md): Pasten DOI 10.4153/S0008439521000990, Theorem 3.3, Lemma 4.4, Theorem 4.5 and Corollary 4.6; Laniewski et al. arXiv:2610.26490. Basic prime congruence is prior art; restricted-box proof and scope refinement need external novelty review. External abc verification status not freshly audited this round.
