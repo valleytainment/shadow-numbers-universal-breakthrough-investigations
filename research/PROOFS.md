@@ -29,3 +29,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-018–P-020
 [Round 8](round-8-pareto-periodicity.md): exact one-parameter W fiber and finite Pareto completeness; tight real slope and eventual affine periodicity with explicit period; exact stabilization example. No originality claim, general parametric IP prior art.
+
+## P-021–P-023
+[Round 9](round-9-sparse-transverse.md): transverse three-coordinate pigeonhole lemma, unconditional power saving on specified large-prime families, generic rank-two obstruction. Elementary derivations, novelty unestablished; no formal Lean verification.
