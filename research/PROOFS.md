@@ -38,3 +38,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-027–P-030
 [Round 11](round-11-half-exponent.md): separated-range unconditional explicit upper bound; conditional half-exponent under classical abc; effective-radical divisibility and singleton-block lower (related prior exact W/gcd results credited); necessary/sufficient family-growth criterion. Candidate strengthening of Pasten conditional theorem; independent proof review/Lean/novelty pending.
+
+## P-031–P-034
+[Round 12](round-12-optimal-exponent.md): elementary admissible progression-family lower bound, unconditional 5/24 exponent barrier using Chang Cor. 11, conditional GRH/near-linear lower transfers, and adaptive conditional upper bound from P-027. Known block-gcd lower ingredient credited; novelty of family/implication unverified.
