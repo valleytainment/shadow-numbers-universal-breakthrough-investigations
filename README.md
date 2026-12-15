@@ -64,3 +64,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 17
 [Preregistration](research/round-17-preregistration.md) · [Global lattice proofs P-051–055](research/round-17-global-lattice.md) · [Exact hybrid results](results/global-lattice-round17.json) · [Independent certificate audit](results/global-lattice-certificate-audit.json). Global deterministic polynomial-time subpower approximation and randomized exact subexponential route on factored input via established integer programming; no general polynomial-time exact claim. Reproduce `node experiments/global_lattice_round17.mjs` and `node experiments/global_lattice_certificate_audit.mjs`.
+
+## Round 18
+[Preregistration](research/round-18-preregistration.md) · [Projection preregistration](research/round-18-projection-preregistration.md) · [Proofs P-056–059](research/round-18-fixed-dimension-projection.md). Restricted-support radical bound and fixed-dimensional additive approximation to global minimum, given prime factors. Reproduce `node experiments/selective_support_round18.mjs`, `node experiments/small_prime_projection_round18.mjs`, `node experiments/round18_certificate_audit.mjs`. Universal exponent remains open.
