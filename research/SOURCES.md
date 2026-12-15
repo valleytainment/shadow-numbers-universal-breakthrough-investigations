@@ -32,3 +32,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 7
 [Research audit](round-7-exact-minima.md): Pasten, Laniewski et al., Nathanson/Granville–Walker higher sumsets (search excerpts), exact integer programming DOI 10.1007/s10107-024-02084-1. Literature overlap acknowledged; independent full-text review pending.
+
+## Round 8
+[Source audit](round-8-pareto-periodicity.md): Laniewski and Müller arXiv:2610.26490 mirrored PDF pp.3–4 (text and page images inspected), Lemma 4.1 and Corollary 4.3; Shen arXiv:1510.01343 / DOI 10.1137/16M1102458 (abstract). Prior art explicit; complete independent review pending.
