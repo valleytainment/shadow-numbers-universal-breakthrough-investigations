@@ -40,3 +40,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 9
 [Preregistration](research/round-9-preregistration.md) · [restricted-family theorem and obstruction](research/round-9-sparse-transverse.md) · [results](results/sparse-round9.json). Reproduce: `node experiments/sparse_transverse.mjs`. Universal theorem remains unproved independently.
+
+## Round 10
+[Preregistration](research/round-10-preregistration.md) · [residue-injective proof](research/round-10-residue-injective.md) · [results](results/residue-round10.json) · [supplemental audit](results/residue-round10-supplement.json). Reproduce: `node experiments/residue_injective.mjs`. Unconditional bounded-exponent family power saving; conditional weak-abc reduction for all-nonunit triples, not a universal proof.
