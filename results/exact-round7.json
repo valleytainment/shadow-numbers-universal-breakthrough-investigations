@@ -1,0 +1,4328 @@
+{
+  "python": "3.13.5",
+  "oracleChecks": 556,
+  "priorMinimaAgreed": 112,
+  "directScanAgreed": 121,
+  "total": 121,
+  "newlySolved": 9,
+  "unresolved": 0,
+  "searchNodes": 278828,
+  "sourceSha256Local": "1be07c580d9d8f945eeb72aea0d3428a8a898950db7f5105d8662805372f3b37",
+  "fullLocalOutputSha256": "98122f430118c710fbf8bdfc02b45245d8cb9be1b6e59caa4e464bdefd272aa8",
+  "note": "Compact merged archive uses existing Round 6 witnesses for its 112 matching minima and Python Round 7 witnesses for the nine new minima. Full fresh output reproducible from solver; not byte-identical to this compact archive.",
+  "rows": [
+    {
+      "t": [
+        1,
+        8,
+        9
+      ],
+      "min": 2,
+      "cert": {
+        "d": [
+          0,
+          -12,
+          -12
+        ],
+        "W": -12,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        5,
+        27,
+        32
+      ],
+      "min": 3,
+      "cert": {
+        "d": [
+          -1,
+          81,
+          80
+        ],
+        "W": 432,
+        "weights": [
+          [
+            5,
+            -1
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        48,
+        49
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          0,
+          -112,
+          -112
+        ],
+        "W": -112,
+        "weights": [
+          [
+            2,
+            -2
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            7,
+            -8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        63,
+        64
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          0,
+          -192,
+          -192
+        ],
+        "W": -192,
+        "weights": [
+          [
+            3,
+            -5
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            2,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        80,
+        81
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          0,
+          -432,
+          -432
+        ],
+        "W": -432,
+        "weights": [
+          [
+            2,
+            -3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        32,
+        49,
+        81
+      ],
+      "min": 2,
+      "cert": {
+        "d": [
+          -80,
+          -28,
+          -108
+        ],
+        "W": 3024,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            7,
+            -2
+          ],
+          [
+            3,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        4,
+        121,
+        125
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -4,
+          154,
+          150
+        ],
+        "W": 1100,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            11,
+            7
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        3,
+        125,
+        128
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -2,
+          450,
+          448
+        ],
+        "W": 1600,
+        "weights": [
+          [
+            3,
+            -2
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        224,
+        225
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          0,
+          -960,
+          -960
+        ],
+        "W": -960,
+        "weights": [
+          [
+            2,
+            -2
+          ],
+          [
+            7,
+            5
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            5,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        242,
+        243
+      ],
+      "min": 27,
+      "cert": {
+        "d": [
+          0,
+          -4455,
+          -4455
+        ],
+        "W": -4455,
+        "weights": [
+          [
+            2,
+            -27
+          ],
+          [
+            11,
+            -27
+          ],
+          [
+            3,
+            -11
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2,
+        243,
+        245
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          -1,
+          -405,
+          -406
+        ],
+        "W": -567,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            5,
+            -4
+          ],
+          [
+            7,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        7,
+        243,
+        250
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          -5,
+          405,
+          400
+        ],
+        "W": 4050,
+        "weights": [
+          [
+            7,
+            -5
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        13,
+        243,
+        256
+      ],
+      "min": 23,
+      "cert": {
+        "d": [
+          -23,
+          -2025,
+          -2048
+        ],
+        "W": -20736,
+        "weights": [
+          [
+            13,
+            -23
+          ],
+          [
+            3,
+            -5
+          ],
+          [
+            2,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        81,
+        175,
+        256
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -540,
+          540,
+          0
+        ],
+        "W": 138240,
+        "weights": [
+          [
+            3,
+            -5
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        288,
+        289
+      ],
+      "min": 24,
+      "cert": {
+        "d": [
+          0,
+          -816,
+          -816
+        ],
+        "W": -816,
+        "weights": [
+          [
+            2,
+            -7
+          ],
+          [
+            3,
+            22
+          ],
+          [
+            17,
+            -24
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        100,
+        243,
+        343
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          480,
+          -1215,
+          -735
+        ],
+        "W": -238140,
+        "weights": [
+          [
+            2,
+            4
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            3,
+            -3
+          ],
+          [
+            7,
+            -5
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        32,
+        343,
+        375
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          -400,
+          0,
+          -400
+        ],
+        "W": 137200,
+        "weights": [
+          [
+            2,
+            -5
+          ],
+          [
+            7,
+            0
+          ],
+          [
+            3,
+            -5
+          ],
+          [
+            5,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        5,
+        507,
+        512
+      ],
+      "min": 10,
+      "cert": {
+        "d": [
+          -10,
+          2314,
+          2304
+        ],
+        "W": 16640,
+        "weights": [
+          [
+            5,
+            -10
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            13,
+            8
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        169,
+        343,
+        512
+      ],
+      "upper": 147,
+      "min": 34,
+      "cert": {
+        "weights": [
+          [
+            2,
+            2
+          ],
+          [
+            7,
+            34
+          ],
+          [
+            13,
+            -15
+          ]
+        ],
+        "d": [
+          -390,
+          4998,
+          4608
+        ],
+        "W": 978432
+      },
+      "calls": 10,
+      "nodes": 121
+    },
+    {
+      "t": [
+        1,
+        512,
+        513
+      ],
+      "min": 13,
+      "cert": {
+        "d": [
+          0,
+          -6912,
+          -6912
+        ],
+        "W": -6912,
+        "weights": [
+          [
+            2,
+            -3
+          ],
+          [
+            3,
+            -13
+          ],
+          [
+            19,
+            -9
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        27,
+        512,
+        539
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -189,
+          0,
+          -189
+        ],
+        "W": 96768,
+        "weights": [
+          [
+            3,
+            -7
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            7,
+            1
+          ],
+          [
+            11,
+            -7
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        624,
+        625
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          0,
+          -2000,
+          -2000
+        ],
+        "W": -2000,
+        "weights": [
+          [
+            2,
+            -2
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            6
+          ],
+          [
+            5,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        49,
+        576,
+        625
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -112,
+          2112,
+          2000
+        ],
+        "W": 168000,
+        "weights": [
+          [
+            7,
+            -8
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        81,
+        544,
+        625
+      ],
+      "min": 3,
+      "cert": {
+        "d": [
+          -108,
+          -1392,
+          -1500
+        ],
+        "W": -54000,
+        "weights": [
+          [
+            3,
+            -1
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            17,
+            -1
+          ],
+          [
+            5,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        675,
+        676
+      ],
+      "min": 9,
+      "cert": {
+        "d": [
+          0,
+          -7020,
+          -7020
+        ],
+        "W": -7020,
+        "weights": [
+          [
+            3,
+            -8
+          ],
+          [
+            5,
+            -6
+          ],
+          [
+            2,
+            -9
+          ],
+          [
+            13,
+            -9
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        728,
+        729
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          0,
+          -2916,
+          -2916
+        ],
+        "W": -2916,
+        "weights": [
+          [
+            2,
+            -3
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            3,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        25,
+        704,
+        729
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -20,
+          8768,
+          8748
+        ],
+        "W": 233280,
+        "weights": [
+          [
+            5,
+            -2
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        104,
+        625,
+        729
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          500,
+          -500,
+          0
+        ],
+        "W": -364500,
+        "weights": [
+          [
+            2,
+            3
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            3,
+            0
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        200,
+        529,
+        729
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -1320,
+          -138,
+          -1458
+        ],
+        "W": 670680,
+        "weights": [
+          [
+            2,
+            -6
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            23,
+            -3
+          ],
+          [
+            3,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        960,
+        961
+      ],
+      "min": 32,
+      "cert": {
+        "d": [
+          0,
+          -1984,
+          -1984
+        ],
+        "W": -1984,
+        "weights": [
+          [
+            2,
+            -6
+          ],
+          [
+            3,
+            31
+          ],
+          [
+            5,
+            28
+          ],
+          [
+            31,
+            -32
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        343,
+        625,
+        968
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -1176,
+          1000,
+          -176
+        ],
+        "W": 1078000,
+        "weights": [
+          [
+            7,
+            -8
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            11,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        1024,
+        1025
+      ],
+      "min": 12,
+      "cert": {
+        "d": [
+          0,
+          -5120,
+          -5120
+        ],
+        "W": -5120,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            5,
+            -12
+          ],
+          [
+            41,
+            -8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        5,
+        1024,
+        1029
+      ],
+      "min": 17,
+      "cert": {
+        "d": [
+          -1,
+          -10240,
+          -10241
+        ],
+        "W": -50176,
+        "weights": [
+          [
+            5,
+            -1
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            3,
+            -17
+          ],
+          [
+            7,
+            -10
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        1215,
+        1216
+      ],
+      "min": 9,
+      "cert": {
+        "d": [
+          0,
+          -10368,
+          -10368
+        ],
+        "W": -10368,
+        "weights": [
+          [
+            3,
+            -5
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            19,
+            9
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        8,
+        1323,
+        1331
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          -60,
+          1512,
+          1452
+        ],
+        "W": 91476,
+        "weights": [
+          [
+            2,
+            -5
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        81,
+        1250,
+        1331
+      ],
+      "min": 9,
+      "cert": {
+        "d": [
+          -108,
+          3375,
+          3267
+        ],
+        "W": 408375,
+        "weights": [
+          [
+            3,
+            -1
+          ],
+          [
+            2,
+            -9
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            11,
+            9
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        243,
+        1088,
+        1331
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          -1620,
+          3072,
+          1452
+        ],
+        "W": 2509056,
+        "weights": [
+          [
+            3,
+            -4
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            17,
+            -3
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        640,
+        729,
+        1369
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          11072,
+          -11664,
+          -592
+        ],
+        "W": -15536448,
+        "weights": [
+          [
+            2,
+            5
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            3,
+            -8
+          ],
+          [
+            37,
+            -8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        256,
+        1331,
+        1587
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -3072,
+          726,
+          -2346
+        ],
+        "W": 4274688,
+        "weights": [
+          [
+            2,
+            -3
+          ],
+          [
+            11,
+            2
+          ],
+          [
+            3,
+            -6
+          ],
+          [
+            23,
+            6
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        81,
+        1600,
+        1681
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -648,
+          320,
+          -328
+        ],
+        "W": 1062720,
+        "weights": [
+          [
+            3,
+            -6
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            -7
+          ],
+          [
+            41,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        23,
+        2025,
+        2048
+      ],
+      "min": 24,
+      "cert": {
+        "d": [
+          -8,
+          -78840,
+          -78848
+        ],
+        "W": -1797120,
+        "weights": [
+          [
+            23,
+            -8
+          ],
+          [
+            3,
+            -22
+          ],
+          [
+            5,
+            -24
+          ],
+          [
+            2,
+            -7
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        25,
+        2023,
+        2048
+      ],
+      "min": 17,
+      "cert": {
+        "d": [
+          -170,
+          170,
+          0
+        ],
+        "W": 348160,
+        "weights": [
+          [
+            5,
+            -17
+          ],
+          [
+            7,
+            -6
+          ],
+          [
+            17,
+            8
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        243,
+        1805,
+        2048
+      ],
+      "min": 19,
+      "cert": {
+        "d": [
+          -7695,
+          7695,
+          0
+        ],
+        "W": 15759360,
+        "weights": [
+          [
+            3,
+            -19
+          ],
+          [
+            5,
+            15
+          ],
+          [
+            19,
+            12
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        9,
+        2048,
+        2057
+      ],
+      "min": 16,
+      "cert": {
+        "d": [
+          -66,
+          0,
+          -66
+        ],
+        "W": 135168,
+        "weights": [
+          [
+            3,
+            -11
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            11,
+            5
+          ],
+          [
+            17,
+            -16
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        11,
+        2176,
+        2187
+      ],
+      "min": 15,
+      "cert": {
+        "d": [
+          -1,
+          -76544,
+          -76545
+        ],
+        "W": -839808,
+        "weights": [
+          [
+            11,
+            -1
+          ],
+          [
+            2,
+            -10
+          ],
+          [
+            17,
+            -3
+          ],
+          [
+            3,
+            -15
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        139,
+        2048,
+        2187
+      ],
+      "upper": 5103,
+      "min": 64,
+      "cert": {
+        "weights": [
+          [
+            2,
+            29
+          ],
+          [
+            3,
+            64
+          ],
+          [
+            139,
+            -64
+          ]
+        ],
+        "d": [
+          -64,
+          326656,
+          326592
+        ],
+        "W": 45536256
+      },
+      "calls": 15,
+      "nodes": 547
+    },
+    {
+      "t": [
+        512,
+        1675,
+        2187
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -4608,
+          -495,
+          -5103
+        ],
+        "W": 7464960,
+        "weights": [
+          [
+            2,
+            -2
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            67,
+            7
+          ],
+          [
+            3,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        10,
+        2187,
+        2197
+      ],
+      "min": 10,
+      "cert": {
+        "d": [
+          33,
+          -5103,
+          -5070
+        ],
+        "W": -123201,
+        "weights": [
+          [
+            2,
+            3
+          ],
+          [
+            5,
+            9
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            13,
+            -10
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        81,
+        2116,
+        2197
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -648,
+          -1380,
+          -2028
+        ],
+        "W": 1259388,
+        "weights": [
+          [
+            3,
+            -6
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            23,
+            4
+          ],
+          [
+            13,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        2303,
+        2304
+      ],
+      "min": 18,
+      "cert": {
+        "d": [
+          0,
+          -10752,
+          -10752
+        ],
+        "W": -10752,
+        "weights": [
+          [
+            7,
+            -15
+          ],
+          [
+            47,
+            -18
+          ],
+          [
+            2,
+            -4
+          ],
+          [
+            3,
+            17
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        125,
+        2187,
+        2312
+      ],
+      "min": 10,
+      "cert": {
+        "d": [
+          -225,
+          35721,
+          35496
+        ],
+        "W": 4957200,
+        "weights": [
+          [
+            5,
+            -3
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            2,
+            10
+          ],
+          [
+            17,
+            3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        2400,
+        2401
+      ],
+      "min": 20,
+      "cert": {
+        "d": [
+          0,
+          -27440,
+          -27440
+        ],
+        "W": -27440,
+        "weights": [
+          [
+            2,
+            -9
+          ],
+          [
+            3,
+            14
+          ],
+          [
+            5,
+            16
+          ],
+          [
+            7,
+            -20
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        25,
+        2376,
+        2401
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          -20,
+          5508,
+          5488
+        ],
+        "W": 185220,
+        "weights": [
+          [
+            5,
+            -2
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            11,
+            -2
+          ],
+          [
+            7,
+            4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        192,
+        2209,
+        2401
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          -2368,
+          -376,
+          -2744
+        ],
+        "W": 5158720,
+        "weights": [
+          [
+            2,
+            -4
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            47,
+            -4
+          ],
+          [
+            7,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1024,
+        1377,
+        2401
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -20480,
+          9504,
+          -10976
+        ],
+        "W": 37933056,
+        "weights": [
+          [
+            2,
+            -4
+          ],
+          [
+            3,
+            5
+          ],
+          [
+            17,
+            4
+          ],
+          [
+            7,
+            -8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        99,
+        2401,
+        2500
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          360,
+          -6860,
+          -6500
+        ],
+        "W": -1543500,
+        "weights": [
+          [
+            3,
+            6
+          ],
+          [
+            11,
+            -4
+          ],
+          [
+            7,
+            -5
+          ],
+          [
+            2,
+            -5
+          ],
+          [
+            5,
+            3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        625,
+        2048,
+        2673
+      ],
+      "min": 13,
+      "cert": {
+        "d": [
+          -6500,
+          45056,
+          38556
+        ],
+        "W": 41472000,
+        "weights": [
+          [
+            5,
+            -13
+          ],
+          [
+            2,
+            4
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            11,
+            12
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        3024,
+        3025
+      ],
+      "min": 16,
+      "cert": {
+        "d": [
+          0,
+          -23760,
+          -23760
+        ],
+        "W": -23760,
+        "weights": [
+          [
+            2,
+            -13
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            7,
+            15
+          ],
+          [
+            5,
+            -16
+          ],
+          [
+            11,
+            -8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        875,
+        2197,
+        3072
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          2525,
+          -3549,
+          -1024
+        ],
+        "W": -8652800,
+        "weights": [
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            -5
+          ],
+          [
+            13,
+            -7
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            3,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        53,
+        3072,
+        3125
+      ],
+      "min": 19,
+      "cert": {
+        "d": [
+          -17,
+          59392,
+          59375
+        ],
+        "W": 3200000,
+        "weights": [
+          [
+            53,
+            -17
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            5,
+            19
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        128,
+        2997,
+        3125
+      ],
+      "min": 11,
+      "cert": {
+        "d": [
+          -4928,
+          11178,
+          6250
+        ],
+        "W": 16200000,
+        "weights": [
+          [
+            2,
+            -11
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            37,
+            -10
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        11,
+        3125,
+        3136
+      ],
+      "upper": 896,
+      "min": 38,
+      "cert": {
+        "weights": [
+          [
+            2,
+            -9
+          ],
+          [
+            5,
+            -38
+          ],
+          [
+            7,
+            -38
+          ],
+          [
+            11,
+            30
+          ]
+        ],
+        "d": [
+          30,
+          -118750,
+          -118720
+        ],
+        "W": -1400000
+      },
+      "calls": 13,
+      "nodes": 21475
+    },
+    {
+      "t": [
+        1024,
+        2187,
+        3211
+      ],
+      "min": 13,
+      "cert": {
+        "d": [
+          -66560,
+          66339,
+          -221
+        ],
+        "W": 213497856,
+        "weights": [
+          [
+            2,
+            -13
+          ],
+          [
+            3,
+            13
+          ],
+          [
+            13,
+            4
+          ],
+          [
+            19,
+            -13
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        25,
+        3456,
+        3481
+      ],
+      "min": 16,
+      "cert": {
+        "d": [
+          -160,
+          -1728,
+          -1888
+        ],
+        "W": 509760,
+        "weights": [
+          [
+            5,
+            -16
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            59,
+            -16
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        459,
+        3125,
+        3584
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          3699,
+          -21875,
+          -18176
+        ],
+        "W": -21600000,
+        "weights": [
+          [
+            3,
+            8
+          ],
+          [
+            17,
+            1
+          ],
+          [
+            5,
+            -7
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            7,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        128,
+        3645,
+        3773
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -3136,
+          0,
+          -3136
+        ],
+        "W": 11430720,
+        "weights": [
+          [
+            2,
+            -7
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            0
+          ],
+          [
+            7,
+            -3
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        648,
+        3125,
+        3773
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          2700,
+          -12500,
+          -9800
+        ],
+        "W": -16537500,
+        "weights": [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            5,
+            -4
+          ],
+          [
+            7,
+            -5
+          ],
+          [
+            11,
+            -5
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        3887,
+        3888
+      ],
+      "min": 31,
+      "cert": {
+        "d": [
+          0,
+          -16848,
+          -16848
+        ],
+        "W": -16848,
+        "weights": [
+          [
+            13,
+            -31
+          ],
+          [
+            23,
+            10
+          ],
+          [
+            2,
+            -28
+          ],
+          [
+            3,
+            31
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        3968,
+        3969
+      ],
+      "min": 14,
+      "cert": {
+        "d": [
+          0,
+          -12096,
+          -12096
+        ],
+        "W": -12096,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            31,
+            14
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            7,
+            8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        512,
+        3481,
+        3993
+      ],
+      "min": 5,
+      "cert": {
+        "d": [
+          -6912,
+          -590,
+          -7502
+        ],
+        "W": 23758592,
+        "weights": [
+          [
+            2,
+            -3
+          ],
+          [
+            59,
+            -5
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            11,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        7,
+        3993,
+        4000
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -3,
+          5203,
+          5200
+        ],
+        "W": 48400,
+        "weights": [
+          [
+            7,
+            -3
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            11,
+            6
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        4095,
+        4096
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          0,
+          -24576,
+          -24576
+        ],
+        "W": -24576,
+        "weights": [
+          [
+            3,
+            -8
+          ],
+          [
+            5,
+            -4
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            13,
+            -2
+          ],
+          [
+            2,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        125,
+        3971,
+        4096
+      ],
+      "min": 19,
+      "cert": {
+        "d": [
+          -1425,
+          1425,
+          0
+        ],
+        "W": 5836800,
+        "weights": [
+          [
+            5,
+            -19
+          ],
+          [
+            11,
+            -3
+          ],
+          [
+            19,
+            6
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        375,
+        3721,
+        4096
+      ],
+      "min": 25,
+      "cert": {
+        "d": [
+          3050,
+          -3050,
+          0
+        ],
+        "W": -12492800,
+        "weights": [
+          [
+            3,
+            -17
+          ],
+          [
+            5,
+            23
+          ],
+          [
+            61,
+            -25
+          ],
+          [
+            2,
+            0
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        11,
+        4096,
+        4107
+      ],
+      "min": 16,
+      "cert": {
+        "d": [
+          -8,
+          24576,
+          24568
+        ],
+        "W": 303104,
+        "weights": [
+          [
+            11,
+            -8
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            16
+          ],
+          [
+            37,
+            12
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        35,
+        4096,
+        4131
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -15,
+          -49152,
+          -49167
+        ],
+        "W": -1658880,
+        "weights": [
+          [
+            5,
+            -5
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            3,
+            -7
+          ],
+          [
+            17,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        256,
+        3969,
+        4225
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          -1024,
+          8694,
+          7670
+        ],
+        "W": 6289920,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            13,
+            4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2048,
+        2187,
+        4235
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -11264,
+          0,
+          -11264
+        ],
+        "W": 24634368,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            5,
+            -7
+          ],
+          [
+            7,
+            -5
+          ],
+          [
+            11,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        4374,
+        4375
+      ],
+      "min": 23,
+      "cert": {
+        "d": [
+          0,
+          -91125,
+          -91125
+        ],
+        "W": -91125,
+        "weights": [
+          [
+            2,
+            -23
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            5,
+            -23
+          ],
+          [
+            7,
+            -17
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        49,
+        4864,
+        4913
+      ],
+      "min": 13,
+      "cert": {
+        "d": [
+          -140,
+          -3328,
+          -3468
+        ],
+        "W": 517888,
+        "weights": [
+          [
+            7,
+            -10
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            19,
+            -13
+          ],
+          [
+            17,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        128,
+        4913,
+        5041
+      ],
+      "min": 17,
+      "cert": {
+        "d": [
+          -7616,
+          5202,
+          -2414
+        ],
+        "W": 38083264,
+        "weights": [
+          [
+            2,
+            -17
+          ],
+          [
+            17,
+            6
+          ],
+          [
+            71,
+            -17
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        17,
+        5103,
+        5120
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -3,
+          43011,
+          43008
+        ],
+        "W": 746496,
+        "weights": [
+          [
+            17,
+            -3
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            -8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2187,
+        3125,
+        5312
+      ],
+      "min": 18,
+      "cert": {
+        "d": [
+          -66339,
+          -28125,
+          -94464
+        ],
+        "W": 145800000,
+        "weights": [
+          [
+            3,
+            -13
+          ],
+          [
+            5,
+            -9
+          ],
+          [
+            2,
+            -6
+          ],
+          [
+            83,
+            18
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1331,
+        4096,
+        5427
+      ],
+      "min": 10,
+      "cert": {
+        "d": [
+          -2178,
+          73728,
+          71550
+        ],
+        "W": 107053056,
+        "weights": [
+          [
+            11,
+            -6
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            67,
+            -10
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        7,
+        5625,
+        5632
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          -2,
+          53250,
+          53248
+        ],
+        "W": 384000,
+        "weights": [
+          [
+            7,
+            -2
+          ],
+          [
+            3,
+            7
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            11,
+            5
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2401,
+        3375,
+        5776
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -10976,
+          43200,
+          32224
+        ],
+        "W": 140767200,
+        "weights": [
+          [
+            7,
+            -8
+          ],
+          [
+            3,
+            8
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            19,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        5831,
+        5832
+      ],
+      "upper": 2916,
+      "min": 51,
+      "cert": {
+        "weights": [
+          [
+            3,
+            26
+          ],
+          [
+            2,
+            -51
+          ],
+          [
+            7,
+            -51
+          ],
+          [
+            17,
+            -45
+          ]
+        ],
+        "d": [
+          0,
+          -142884,
+          -142884
+        ],
+        "W": -142884
+      },
+      "calls": 15,
+      "nodes": 470
+    },
+    {
+      "t": [
+        19,
+        6125,
+        6144
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -2,
+          27650,
+          27648
+        ],
+        "W": 537600,
+        "weights": [
+          [
+            19,
+            -2
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            7,
+            -1
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        9,
+        6241,
+        6250
+      ],
+      "upper": 79,
+      "min": 41,
+      "cert": {
+        "weights": [
+          [
+            5,
+            19
+          ],
+          [
+            2,
+            -40
+          ],
+          [
+            79,
+            -41
+          ],
+          [
+            3,
+            38
+          ]
+        ],
+        "d": [
+          228,
+          -6478,
+          -6250
+        ],
+        "W": -1481250
+      },
+      "calls": 10,
+      "nodes": 264
+    },
+    {
+      "t": [
+        1,
+        6399,
+        6400
+      ],
+      "min": 32,
+      "cert": {
+        "d": [
+          0,
+          -207360,
+          -207360
+        ],
+        "W": -207360,
+        "weights": [
+          [
+            3,
+            -24
+          ],
+          [
+            79,
+            -32
+          ],
+          [
+            2,
+            -11
+          ],
+          [
+            5,
+            29
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        6560,
+        6561
+      ],
+      "min": 7,
+      "cert": {
+        "d": [
+          0,
+          -104976,
+          -104976
+        ],
+        "W": -104976,
+        "weights": [
+          [
+            2,
+            -7
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            41,
+            4
+          ],
+          [
+            3,
+            -6
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        161,
+        6400,
+        6561
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -16,
+          -104960,
+          -104976
+        ],
+        "W": -16796160,
+        "weights": [
+          [
+            7,
+            -1
+          ],
+          [
+            23,
+            1
+          ],
+          [
+            2,
+            -4
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            3,
+            -6
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        289,
+        6272,
+        6561
+      ],
+      "min": 16,
+      "cert": {
+        "d": [
+          -544,
+          -69440,
+          -69984
+        ],
+        "W": -16656192,
+        "weights": [
+          [
+            17,
+            -16
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            7,
+            -2
+          ],
+          [
+            3,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        320,
+        6241,
+        6561
+      ],
+      "min": 19,
+      "cert": {
+        "d": [
+          19392,
+          -1896,
+          17496
+        ],
+        "W": -121632192,
+        "weights": [
+          [
+            2,
+            19
+          ],
+          [
+            5,
+            18
+          ],
+          [
+            79,
+            -12
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        961,
+        5600,
+        6561
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -248,
+          -52240,
+          -52488
+        ],
+        "W": -48813840,
+        "weights": [
+          [
+            31,
+            -4
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            5,
+            -6
+          ],
+          [
+            7,
+            4
+          ],
+          [
+            3,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1024,
+        5537,
+        6561
+      ],
+      "min": 10,
+      "cert": {
+        "d": [
+          -51200,
+          -1288,
+          -52488
+        ],
+        "W": 282175488,
+        "weights": [
+          [
+            2,
+            -10
+          ],
+          [
+            7,
+            -1
+          ],
+          [
+            113,
+            6
+          ],
+          [
+            3,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2209,
+        4352,
+        6561
+      ],
+      "min": 8,
+      "cert": {
+        "d": [
+          -752,
+          105728,
+          104976
+        ],
+        "W": 236825856,
+        "weights": [
+          [
+            47,
+            -8
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            17,
+            5
+          ],
+          [
+            3,
+            6
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2401,
+        4160,
+        6561
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -8232,
+          25728,
+          17496
+        ],
+        "W": 96018048,
+        "weights": [
+          [
+            7,
+            -6
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            3,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        64,
+        6561,
+        6625
+      ],
+      "min": 15,
+      "cert": {
+        "d": [
+          -2688,
+          52488,
+          49800
+        ],
+        "W": 20995200,
+        "weights": [
+          [
+            2,
+            -14
+          ],
+          [
+            3,
+            3
+          ],
+          [
+            5,
+            13
+          ],
+          [
+            53,
+            -15
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        64,
+        6591,
+        6655
+      ],
+      "min": 1,
+      "cert": {
+        "d": [
+          -192,
+          676,
+          484
+        ],
+        "W": 1308736,
+        "weights": [
+          [
+            2,
+            -1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            13,
+            -1
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            11,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        6655,
+        6656
+      ],
+      "min": 11,
+      "cert": {
+        "d": [
+          0,
+          -30976,
+          -30976
+        ],
+        "W": -30976,
+        "weights": [
+          [
+            5,
+            -11
+          ],
+          [
+            11,
+            -9
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            13,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        784,
+        6075,
+        6859
+      ],
+      "min": 3,
+      "cert": {
+        "d": [
+          2016,
+          -5265,
+          -3249
+        ],
+        "W": -16374960,
+        "weights": [
+          [
+            2,
+            1
+          ],
+          [
+            7,
+            2
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            5,
+            2
+          ],
+          [
+            19,
+            -3
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        6859,
+        6860
+      ],
+      "upper": 980,
+      "min": 196,
+      "cert": {
+        "weights": [
+          [
+            2,
+            152
+          ],
+          [
+            7,
+            -191
+          ],
+          [
+            5,
+            -196
+          ],
+          [
+            19,
+            196
+          ]
+        ],
+        "d": [
+          0,
+          212268,
+          212268
+        ],
+        "W": 212268
+      },
+      "calls": 13,
+      "nodes": 2641
+    },
+    {
+      "t": [
+        16,
+        6859,
+        6875
+      ],
+      "min": 9,
+      "cert": {
+        "d": [
+          -128,
+          -9747,
+          -9875
+        ],
+        "W": 722000,
+        "weights": [
+          [
+            2,
+            -4
+          ],
+          [
+            19,
+            -9
+          ],
+          [
+            5,
+            -1
+          ],
+          [
+            11,
+            -7
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        53,
+        6859,
+        6912
+      ],
+      "upper": 1083,
+      "min": 63,
+      "cert": {
+        "weights": [
+          [
+            2,
+            13
+          ],
+          [
+            3,
+            -60
+          ],
+          [
+            19,
+            -51
+          ],
+          [
+            53,
+            -63
+          ]
+        ],
+        "d": [
+          -63,
+          -55233,
+          -55296
+        ],
+        "W": -2495232
+      },
+      "calls": 13,
+      "nodes": 640
+    },
+    {
+      "t": [
+        1183,
+        6561,
+        7744
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -104,
+          -17496,
+          -17600
+        ],
+        "W": -20015424,
+        "weights": [
+          [
+            7,
+            -6
+          ],
+          [
+            13,
+            5
+          ],
+          [
+            3,
+            -1
+          ],
+          [
+            2,
+            -1
+          ],
+          [
+            11,
+            4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        3087,
+        4913,
+        8000
+      ],
+      "min": 4,
+      "cert": {
+        "d": [
+          12201,
+          -2601,
+          9600
+        ],
+        "W": -67972800,
+        "weights": [
+          [
+            3,
+            4
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            17,
+            -3
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            5,
+            2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        19,
+        8000,
+        8019
+      ],
+      "min": 9,
+      "cert": {
+        "d": [
+          -9,
+          57600,
+          57591
+        ],
+        "W": 1166400,
+        "weights": [
+          [
+            19,
+            -9
+          ],
+          [
+            2,
+            1
+          ],
+          [
+            5,
+            7
+          ],
+          [
+            3,
+            4
+          ],
+          [
+            11,
+            -9
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        9,
+        8183,
+        8192
+      ],
+      "min": 23,
+      "cert": {
+        "d": [
+          -36,
+          53284,
+          53248
+        ],
+        "W": 774144,
+        "weights": [
+          [
+            3,
+            -6
+          ],
+          [
+            7,
+            23
+          ],
+          [
+            167,
+            -10
+          ],
+          [
+            2,
+            1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        11,
+        8181,
+        8192
+      ],
+      "min": 16,
+      "cert": {
+        "d": [
+          -4,
+          -53244,
+          -53248
+        ],
+        "W": -552960,
+        "weights": [
+          [
+            11,
+            -4
+          ],
+          [
+            3,
+            -5
+          ],
+          [
+            101,
+            16
+          ],
+          [
+            2,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        8575,
+        8576
+      ],
+      "min": 21,
+      "cert": {
+        "d": [
+          0,
+          -62720,
+          -62720
+        ],
+        "W": -62720,
+        "weights": [
+          [
+            5,
+            -14
+          ],
+          [
+            7,
+            -4
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            67,
+            -21
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        343,
+        8405,
+        8748
+      ],
+      "min": 3,
+      "cert": {
+        "d": [
+          -441,
+          6273,
+          5832
+        ],
+        "W": 5858244,
+        "weights": [
+          [
+            7,
+            -3
+          ],
+          [
+            5,
+            3
+          ],
+          [
+            41,
+            3
+          ],
+          [
+            2,
+            3
+          ],
+          [
+            3,
+            -1
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        16,
+        9245,
+        9261
+      ],
+      "min": 3,
+      "cert": {
+        "d": [
+          -96,
+          1419,
+          1323
+        ],
+        "W": 910224,
+        "weights": [
+          [
+            2,
+            -3
+          ],
+          [
+            5,
+            1
+          ],
+          [
+            43,
+            -1
+          ],
+          [
+            3,
+            1
+          ],
+          [
+            7,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1125,
+        8192,
+        9317
+      ],
+      "min": 9,
+      "cert": {
+        "d": [
+          -9075,
+          0,
+          -9075
+        ],
+        "W": 74342400,
+        "weights": [
+          [
+            3,
+            -4
+          ],
+          [
+            5,
+            -9
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            7,
+            -3
+          ],
+          [
+            11,
+            -2
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1183,
+        8192,
+        9375
+      ],
+      "min": 13,
+      "cert": {
+        "d": [
+          -2756,
+          -159744,
+          -162500
+        ],
+        "W": -166400000,
+        "weights": [
+          [
+            7,
+            -12
+          ],
+          [
+            13,
+            -4
+          ],
+          [
+            2,
+            -3
+          ],
+          [
+            3,
+            -13
+          ],
+          [
+            5,
+            -13
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        1,
+        9375,
+        9376
+      ],
+      "upper": 3125,
+      "min": 50,
+      "cert": {
+        "weights": [
+          [
+            2,
+            -15
+          ],
+          [
+            5,
+            -21
+          ],
+          [
+            3,
+            -49
+          ],
+          [
+            293,
+            50
+          ]
+        ],
+        "d": [
+          0,
+          -350000,
+          -350000
+        ],
+        "W": -350000
+      },
+      "calls": 15,
+      "nodes": 4226
+    },
+    {
+      "t": [
+        1,
+        9408,
+        9409
+      ],
+      "upper": 1344,
+      "min": 224,
+      "cert": {
+        "weights": [
+          [
+            2,
+            -2
+          ],
+          [
+            3,
+            223
+          ],
+          [
+            7,
+            -223
+          ],
+          [
+            97,
+            224
+          ]
+        ],
+        "d": [
+          0,
+          43456,
+          43456
+        ],
+        "W": 43456
+      },
+      "calls": 13,
+      "nodes": 2438
+    },
+    {
+      "t": [
+        1,
+        9800,
+        9801
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          0,
+          -41580,
+          -41580
+        ],
+        "W": -41580,
+        "weights": [
+          [
+            2,
+            -5
+          ],
+          [
+            5,
+            6
+          ],
+          [
+            7,
+            3
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            11,
+            6
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        25,
+        9801,
+        9826
+      ],
+      "min": 6,
+      "cert": {
+        "d": [
+          -30,
+          22572,
+          22542
+        ],
+        "W": 858330,
+        "weights": [
+          [
+            5,
+            -3
+          ],
+          [
+            3,
+            2
+          ],
+          [
+            11,
+            -2
+          ],
+          [
+            2,
+            6
+          ],
+          [
+            17,
+            -4
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        3125,
+        6859,
+        9984
+      ],
+      "min": 13,
+      "cert": {
+        "d": [
+          -40625,
+          3249,
+          -37376
+        ],
+        "W": 288800000,
+        "weights": [
+          [
+            5,
+            -13
+          ],
+          [
+            19,
+            3
+          ],
+          [
+            2,
+            -2
+          ],
+          [
+            3,
+            10
+          ],
+          [
+            13,
+            12
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    },
+    {
+      "t": [
+        2197,
+        7803,
+        10000
+      ],
+      "min": 11,
+      "cert": {
+        "d": [
+          -5577,
+          -90423,
+          -96000
+        ],
+        "W": -155142000,
+        "weights": [
+          [
+            13,
+            -11
+          ],
+          [
+            3,
+            -11
+          ],
+          [
+            17,
+            -5
+          ],
+          [
+            2,
+            -8
+          ],
+          [
+            5,
+            8
+          ]
+        ]
+      },
+      "certificateSource": "Round 6 (minimum independently recomputed in Round 7)"
+    }
+  ]
+}
