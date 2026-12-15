@@ -365,7 +365,7 @@ function hybrid(p,l,cap=100000){
   if(queries>=cap)return {minimum:incumbent,exact:false,queries,witness};
   queries++;
   const v=exactW(p,m*p.delta,incumbent-1n);
-  if(v){if(v.B>=incumbent)throw Error("no improvement");incumbent=v.B;witness=v;}
+  if(v){if(v.B>=incumbent)throw Error("no improvement");let lo=max([l.lower,ceil(m*p.delta,p.K)]),hi=v.B;while(lo<hi){const b=floor(lo+hi,2n);if(exactW(p,m*p.delta,b))hi=b;else lo=b+1n}const z=exactW(p,m*p.delta,lo);if(!z||z.B!==lo)throw Error("fixed target minimum");incumbent=z.B;witness=z;}
   m++;
  }
  return {minimum:incumbent,exact:true,queries,witness};
