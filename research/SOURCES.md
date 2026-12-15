@@ -65,3 +65,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 18
 [Source and proof audit](round-18-fixed-dimension-projection.md): Pasten 2106.16165; Laniewski–Müller 2610.26490; Lenstra DOI 10.1287/moor.8.4.538 (established fixed-dimensional IP). Least-prime liminf question https://mathoverflow.net/questions/419970/ ; Banks–Shparlinski arXiv:2610.19597 products of primes not single-prime estimate. No sharper applicable exponent verified, no comprehensive novelty review or external abc audit.
+
+## Round 19
+[Integrated report](round-19-deep-research-audit.md): Pasten arXiv:2106.16165 Conj. 3.9, Thms. 2.8/4.5, Cor. 4.6; Banks–Shparlinski DOI 10.1007/s11854-019-0060-4 published baseline; Runbo Li arXiv:2308.04458v8 (16 Oct 2025), https://arxiv.org/html/2308.04458v8 section 7 Theorem 11 (0.4752, statement checked, analytic proof not reproduced, refereed status not established). Laniewski–Müller arXiv:2610.26490 overlapping prior art. External abc report sources: https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/README.md ; https://math.mit.edu/~drew/abc/index.html ; https://www.nature.com/articles/d41586-026-04079-8 . External proof not replayed; no upgrade to unconditional upper.
