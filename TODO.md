@@ -155,3 +155,11 @@
 - [x] Execute 3196 small comparisons and all 156 archived all-small relaxations; separate strict relaxation counterexamples from valid witnesses; supplemental archive audit.
 - [ ] Analyze the bounded-dimensional arithmetic IP (delta=1/8), seek sharper uniform exponent/lower family rather than repeat old finite datasets.
 - [ ] Independently replay and formally review proofs P-056–059, full novelty review; implement Lenstra or other exact fixed-dimensional IP only if needed.
+
+## Round 19
+- [x] Integrate completed Deep Research report with stable sources and preserve earlier proof/experiment history.
+- [x] Recheck Li Theorem 11 in pinned arXiv v8 text; document prime-power error and exponent transfer, distinguish preprint from published baseline.
+- [x] Record Pasten's known converse and audit scope of P-028/P-059; preserve explicit abc conditionality.
+- [ ] Independently verify Li's analytic proof and publication status before promoting the 0.2376 bound to the published-input ledger.
+- [ ] Formalize P-024/P-027/P-028; request independent specialist review and full novelty assessment. No formal verification yet.
+- [ ] Seek stronger infinite lower families or a new uniform arithmetic estimate; finite benchmark growth alone does not settle the exponent.
