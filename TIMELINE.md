@@ -42,3 +42,7 @@
 - Preregistered at c15d230; independent fixed-W fiber solver, 556 complete attainable-set oracle decisions, all 121 minima reverified.
 - Complete 121 Pareto frontiers, 206 points, 51 multi-point; worst observed objective penalty 32.6x.
 - P-018–020: finite frontier solution, eventual affine periodicity, exact stabilization threshold 166 for (1,9375,9376). General prior art acknowledged. Universal small-derivative problem remains open.
+
+## 2026-12-15 ET — Round 9
+- Preregistered sparse transverse argument at 162f292. 1842 certificate checks; 108/121 benchmark improvements over pair bound.
+- P-021–023: explicit pigeonhole upper bound, restricted-family power saving, generic rank-two linear obstruction. Full universal conjecture remains open for this project.
