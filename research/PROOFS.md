@@ -32,3 +32,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-021–P-023
 [Round 9](round-9-sparse-transverse.md): transverse three-coordinate pigeonhole lemma, unconditional power saving on specified large-prime families, generic rank-two obstruction. Elementary derivations, novelty unestablished; no formal Lean verification.
+
+## P-024–P-026
+[Round 10](round-10-residue-injective.md): residue-box injectivity, explicit sufficient upper bound and restricted-family asymptotic/weak-abc reduction. Conditional radical hypothesis explicit; bounded-exponent corollary unconditional. Novelty not established, formal verification pending.
