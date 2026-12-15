@@ -83,3 +83,11 @@
 - [x] Establish unconditional large-prime restricted-family bound and generic linear-algebra obstruction.
 - [ ] Seek uniform control in smooth triples and single-prime-block one-unit cases using higher-dimensional quotient geometry or additional arithmetic structure.
 - [ ] Independent source-level review of December abc theorem and Pasten bridge; formalize P-021 and replay tests.
+
+## Round 10
+- [x] Preregister residue-box bound and constructive test with memory cap.
+- [x] Prove injectivity, monotone sufficient threshold, explicit upper bound and bounded-exponent power saving.
+- [x] Archive test results, four regressions and 17 capped cases; revalidate archived witnesses separately.
+- [ ] Independent Node replay and formalization of P-024–026; compare all-nonunit weak-abc implication with literature.
+- [ ] Attack unbounded exponents and deficient retained radical; isolate one-unit singleton-prime-power obstruction.
+- [ ] Investigate arithmetic source of polynomial radical lower bound without assuming a weak abc statement.
