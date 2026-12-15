@@ -43,3 +43,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 10
 [Preregistration](research/round-10-preregistration.md) · [residue-injective proof](research/round-10-residue-injective.md) · [results](results/residue-round10.json) · [supplemental audit](results/residue-round10-supplement.json). Reproduce: `node experiments/residue_injective.mjs`. Unconditional bounded-exponent family power saving; conditional weak-abc reduction for all-nonunit triples, not a universal proof.
+
+## Round 11
+[Preregistration](research/round-11-preregistration.md) · [conditional half-exponent and effective radical criterion](research/round-11-half-exponent.md) · [BigInt results](results/separated-round11.json) · [independent Python audit](results/round11-independent-audit.json). Candidate improvement to Pasten's conditional theorem, not an independent abc proof. Reproduce: `node experiments/separated_range.mjs`, `python experiments/pareto_frontier.py > pareto-full.json`, `python experiments/round11_independent_audit.py pareto-full.json`.
