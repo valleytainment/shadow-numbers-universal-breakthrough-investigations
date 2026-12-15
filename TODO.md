@@ -57,3 +57,13 @@
 - [ ] Independent Node replay and resource profiling; Round 3/4 replay and Lean remain pending.
 - [ ] Preregister residue-aware reachable-set experiments targeting (1,9375,9376) and other relaxation gaps; compare numerical semigroup and lattice covering methods.
 - [ ] Full competing-paper review; establish genuine novelty and theorem-level utility before publication.
+
+## Round 7
+- [x] Preregister exact finite solver and oracle comparisons.
+- [x] Recover after failed JS oracle check using arbitrary-precision Python.
+- [x] Solve all nine remaining triples; recompute all 121, compare prior 112 and independent direct search.
+- [x] Derive and test central saturation for two generators and permanent fringe holes.
+- [x] Certify exploratory norm/W Pareto example.
+- [ ] Independently replay committed Python source and structural checks; formalize proof in Lean.
+- [ ] Audit literature for tight bounded sumset threshold and exact IP prior art; review full competing Wronskian paper.
+- [ ] Preregister matched quality<=1 controls and held-out families; study uniform Pareto/norm bounds rather than further brute force on completed benchmark.
