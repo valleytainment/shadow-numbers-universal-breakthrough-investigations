@@ -46,3 +46,8 @@
 ## 2026-12-15 ET — Round 9
 - Preregistered sparse transverse argument at 162f292. 1842 certificate checks; 108/121 benchmark improvements over pair bound.
 - P-021–023: explicit pigeonhole upper bound, restricted-family power saving, generic rank-two linear obstruction. Full universal conjecture remains open for this project.
+
+## 2026-12-15 ET — Round 10
+- Preregistered at fd45236; residue-injective transverse boxes remove zero-W collisions by construction.
+- P-024–026: explicit bound, conditional restricted-domain weak-abc equivalence, unconditional bounded-prime-exponent power saving.
+- 1842 checks, 1825 new witnesses, 17 memory caps with prior witnesses revalidated; 114/121 benchmark improvements, four regressions retained in hybrid. No universal or novelty claim.
