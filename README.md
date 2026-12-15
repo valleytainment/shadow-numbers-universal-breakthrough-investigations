@@ -28,3 +28,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 5
 [Preregistration](research/round-5-preregistration.md) · [report](research/round-5-derivative-certificates.md) · [certificates](results/derivatives-round5.json) · [Python replay](results/python-regression-round5.md). Run `node experiments/derivative_certificates.mjs` and `python -m unittest discover -s tests -v` from root.
+
+## Round 6
+[Preregistration](research/round-6-preregistration.md) · [report](research/round-6-wronskian-bounds.md) · [results](results/wronskian-round6.json). Run `node experiments/wronskian_bounds.mjs` from root. Exact Wronskian image theorem credited to prior art; bounded congruence relaxation validated, novelty unknown.
