@@ -62,3 +62,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-060–P-062
 [Round 19 Deep Research audit](round-19-deep-research-audit.md): P-060 records Pasten's established weak-abc implication (prior art); P-061 transfers Li's unrefereed 0.4752 fixed-prime-power theorem to beta>=0.2376; P-062 re-audits existing P-028 conditional half-exponent. These are not three newly independent original theorems. Published lower baseline 0.2368 and conditional upper 1/2 retained; independent specialist/formal review and novelty pending.
+
+## P-063–P-066
+[Round 20](round-20-two-block-density.md): unconditional two-block GCD bound and cube-root corollary for squarefree b,c; near-half necessary radical deficiency; convergent effective-deficiency moments for 0<s<1; unconditional exceptional-family counts. Uses prior residue construction and elementary multiplicative convolution. Novelty and formal review unverified; no universal exponent improvement.
