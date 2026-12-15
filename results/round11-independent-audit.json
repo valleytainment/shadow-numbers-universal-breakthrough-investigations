@@ -1,0 +1,32 @@
+{
+  "small": {
+    "count": 1521,
+    "pivotChecks": 9595,
+    "betterSamePivot": 4567,
+    "worseSamePivot": 3284,
+    "betterOldClosed": 102,
+    "equalOldClosed": 1397,
+    "worseOldClosed": 22
+  },
+  "benchmark": {
+    "count": 121,
+    "pivotChecks": 621,
+    "betterSamePivot": 324,
+    "worseSamePivot": 295,
+    "betterOldClosed": 69,
+    "equalOldClosed": 11,
+    "worseOldClosed": 41
+  },
+  "consecutive": {
+    "count": 200,
+    "pivotChecks": 1000,
+    "betterSamePivot": 637,
+    "worseSamePivot": 341,
+    "betterOldClosed": 123,
+    "equalOldClosed": 71,
+    "worseOldClosed": 6
+  },
+  "frontierWitnessChecks": 206,
+  "singletonCoordinateChecks": 19,
+  "python": "3.13.5"
+}
