@@ -98,3 +98,8 @@
 - P-060: Pasten's established weak-abc consequence of a uniform power-saving derivative bound; distinguish compression from solving arithmetic growth.
 - P-061: Li arXiv:2308.04458v8 Thm. 11 supports lower threshold 0.2376 if its stated theorem holds; published baseline 0.2368 retained. Pinned HTML statement checked during integration.
 - P-062: conditional half-exponent and Round 18 projection survive model-based re-audit; independent human review, Lean, novelty and optimal beta remain open.
+
+## 2026-12-15 ET — Round 20
+- P-063–064: two-block GCD-dependent upper bound; unconditional cube-root growth (with log) for squarefree b,c; near-half norm forces a large-block radical <=c^(1/2+o(1)).
+- P-065–066: effective-deficiency moments and unconditional power-saving exceptional-set counts, at eta=1/2 O(X^(3/2+epsilon)) triples and O(X^(1/2+epsilon)) one-unit triples.
+- Executed 1877 construction cases, 552 oracle boxes, and independent SPF/convolution audit to 100000; no caps or contradictions. Related squarefree preprint identified; full novelty review pending. Global exponent unchanged.
