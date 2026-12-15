@@ -36,3 +36,5 @@ H-015 update: universal optimal exponent beta is >=5/24 by P-032, <=1/2 conditio
 H-016 update: beta>=0.2368 unconditionally, beta<=1/2 conditional on classical abc. H-018: block CRT often attains the known forced lower bound on prime-square progressions; 35 distinct examples certified, general attainment not established. Composite-root route insufficient by current simple roughness estimate.
 
 H-018 update: universal block-GCD attainment false (nine benchmark orientations; explicit proof P-042). H-019: normalized exponent equations (coefficients <=log2 n) may enable stronger asymptotic bounds; fixed-target exact reduction and constructive bound proved, universal transverse improvement not established.
+
+H-019 update: normalized exponent construction gives a global bound P(log c)^3 max(1,c/M) and matching asymptotic exponent on smooth families, plus explicit additive real/integer gap for all fixed W. H-020: improve the P-dependent additive error on large-prime families or prove sharp lower families. Universal beta unchanged.
