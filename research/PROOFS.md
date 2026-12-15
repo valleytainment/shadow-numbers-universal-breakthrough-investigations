@@ -50,3 +50,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-043–P-047
 [Round 15](round-15-smooth-growth-proximity.md): unconditional block-height existence, smooth-family exponent characterization, fixed-W integer affine line and exact real optimum, uniform additive proximity and Pareto cardinality bound, independent effective-radical upper derivation. Known W-image/CRT/geometry ingredients credited; originality unverified.
+
+## P-048–P-050
+[Round 16](round-16-polynomial-fixed-w.md): polynomial-size bounded-small-coefficient sum representation, exact polynomial-bit-complexity fixed-block target and fixed-W norm given factorizations. Standard bounded subset-sum/CRT prior art credited; original novelty unverified. No global variable-W tractability claim.
