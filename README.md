@@ -70,3 +70,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 19 — Deep Research audit
 [Integrated report and proofs P-060–062](research/round-19-deep-research-audit.md). Published-input lower threshold 0.2368; preprint-supported improvement 0.2376 if Li Theorem 11 holds; conditional upper threshold 1/2 under classical abc. Round 11 and Round 18 arguments survive model-based re-audit, not independent specialist/formal review. Pasten's established converse identifies the remaining uniform arithmetic barrier; no new numerical experiment or universal proof.
+
+## Round 20 — Unconditional cube-root and sparsity theorems
+[Proofs P-063–066](research/round-20-two-block-density.md) · [two-block experiment](results/two-block-cube-root-round20.json) · [GCD moment audit](results/gcd-density-round20.json). With G=max(g_b,g_c), B*=O(log c max(G,(cG)^(1/3))) unconditionally; if b,c squarefree, cube-root growth up to a logarithm. For fixed 1/3<eta<=1/2, exceptional count B*>=c^eta is O_epsilon(X^(3-3eta+epsilon)), or O_epsilon(X^(2-3eta+epsilon)) for a=1. Infinite sparse exceptional families remain possible. Global exponent unchanged; originality and formal review open.
