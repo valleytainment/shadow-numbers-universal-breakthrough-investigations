@@ -26,3 +26,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 5
 [Theorem-level audit](round-5-derivative-certificates.md): Pasten arXiv:2106.16165v3, Lemma 4.1, Theorem 4.5, Corollary 4.6; newer arXiv:2610.26490 abstract only; primary PDF/HTML not accessible.
+
+## Round 6
+[Source audit](round-6-wronskian-bounds.md): Laniewski et al. arXiv:2610.26490, mirrored page excerpts 3–4 plus secondary summaries; exact W image formula is prior art. Full independent manuscript review pending.
