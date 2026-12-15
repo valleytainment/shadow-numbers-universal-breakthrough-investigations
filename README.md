@@ -49,3 +49,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 12
 [Preregistration](research/round-12-preregistration.md) · [optimal-exponent proof and audit](research/round-12-optimal-exponent.md) · [exact finite certificates](results/prime-progression-round12.json). Run `node experiments/prime_progression_lower.mjs`. Unconditional lower threshold 5/24 from Chang's smooth-modulus prime theorem; conditional upper threshold 1/2 under abc; originality unverified.
+
+## Round 13
+[Preregistration](research/round-13-preregistration.md) · [fixed-prime lower exponent and CRT attainment proofs](research/round-13-block-attainment.md) · [primary results](results/block-attainment-round13.json) · [supplemental exact minima](results/block-attainment-round13-supplement.json). Reproduce with `node experiments/block_attainment_round13.mjs` and `node experiments/block_attainment_supplement.mjs`. Lower threshold improved to 0.2368 using published Banks–Shparlinski result; exact minima on 35 distinct prime-square triples. Novelty unverified.
