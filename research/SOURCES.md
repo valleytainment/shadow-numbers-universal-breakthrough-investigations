@@ -59,3 +59,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 16
 [Proof/source audit](round-16-polynomial-fixed-w.md): Polak/Rohwedder/Węgrzycki arXiv:2105.04035 / ICALP DOI 10.4230/LIPIcs.ICALP.2021.106 explicitly covers binary multiplicities, related arXiv:2307.12582 and DOI 10.1007/s10107-024-02084-1. Pasten and Laniewski–Müller arXiv:2610.26490 exact W image credited. Full novelty audit of fixed-W composition outstanding; external abc status not freshly audited.
+
+## Round 17
+[Source/proof audit](round-17-global-lattice.md): Pasten and Laniewski–Müller; Blömer–Naewe DOI 10.1016/j.tcs.2008.12.045 and Arvind–Joglekar 0804.4744 subspace avoidance; Naewe dissertation explicitly notes LLL approximation; Reis–Rothvoss FOCS 2023 arXiv:2303.14605, corroborating DOI 10.1007/s10107-024-02084-1; Naszódi–Venzin DOI 10.1007/s00454-022-00392-x. Fresh primary Hexagon preprint abstracts/provenance https://hexagonmath.org/2612.01564v1 (Dec13) and https://hexagonmath.org/2612.01866v1 (Dec14), primarily AI-generated/partial human understanding, unreviewed here. Distinct from unrelated same-number arXiv papers. No verified novelty or fresh external abc audit.
