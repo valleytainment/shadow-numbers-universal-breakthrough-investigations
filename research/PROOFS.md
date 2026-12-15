@@ -59,3 +59,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-056–059
 [Round 18](round-18-fixed-dimension-projection.md): restricted-support gcd and constructive bound, selective effective radical theorem, small-prime aggregate relaxation with explicit additive reconstruction, bounded-dimensional exponent equivalence. Lenstra fixed-dimensional IP is established prior art; novelty unverified.
+
+## P-060–P-062
+[Round 19 Deep Research audit](round-19-deep-research-audit.md): P-060 records Pasten's established weak-abc implication (prior art); P-061 transfers Li's unrefereed 0.4752 fixed-prime-power theorem to beta>=0.2376; P-062 re-audits existing P-028 conditional half-exponent. These are not three newly independent original theorems. Published lower baseline 0.2368 and conditional upper 1/2 retained; independent specialist/formal review and novelty pending.
