@@ -52,3 +52,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 13
 [Preregistration](research/round-13-preregistration.md) · [fixed-prime lower exponent and CRT attainment proofs](research/round-13-block-attainment.md) · [primary results](results/block-attainment-round13.json) · [supplemental exact minima](results/block-attainment-round13-supplement.json). Reproduce with `node experiments/block_attainment_round13.mjs` and `node experiments/block_attainment_supplement.mjs`. Lower threshold improved to 0.2368 using published Banks–Shparlinski result; exact minima on 35 distinct prime-square triples. Novelty unverified.
+
+## Round 14
+[Preregistration](research/round-14-preregistration.md) · [normalized block proofs](research/round-14-normalized-blocks.md) · [experiment](experiments/normalized_block_round14.mjs) · [results](results/normalized-block-round14.json). Exact fixed-target compression to bounded exponent equations, constructive graph certificates, and counterexamples to universal lower-bound attainment. Reproduce: `node experiments/normalized_block_round14.mjs`.
