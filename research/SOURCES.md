@@ -23,3 +23,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 4
 [Source audit](round-4-candidate-generation.md): Palenstijn/de Smit prior art and Pasten 2022, arXiv:2610.26490 (abstract-level). No full proof audit.
+
+## Round 5
+[Theorem-level audit](round-5-derivative-certificates.md): Pasten arXiv:2106.16165v3, Lemma 4.1, Theorem 4.5, Corollary 4.6; newer arXiv:2610.26490 abstract only; primary PDF/HTML not accessible.
