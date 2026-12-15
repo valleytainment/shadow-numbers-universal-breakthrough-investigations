@@ -37,3 +37,8 @@
 - Preregistered at ef35373; first JS oracle failed, replaced with Python integer solver.
 - 556 small comparisons passed; 121/121 exact finite minima, all 112 prior values match, 9 newly solved; independent direct scan agrees.
 - P-014–017: finite upper bound, two-coordinate elimination, two-generator saturation, norm/W Pareto frontier. 1857 exploratory saturation cases, 684827 membership checks. No novelty or universal theorem claim.
+
+## 2026-12-15 ET — Round 8
+- Preregistered at c15d230; independent fixed-W fiber solver, 556 complete attainable-set oracle decisions, all 121 minima reverified.
+- Complete 121 Pareto frontiers, 206 points, 51 multi-point; worst observed objective penalty 32.6x.
+- P-018–020: finite frontier solution, eventual affine periodicity, exact stabilization threshold 166 for (1,9375,9376). General prior art acknowledged. Universal small-derivative problem remains open.
