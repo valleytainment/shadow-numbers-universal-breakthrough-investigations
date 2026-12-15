@@ -23,3 +23,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-011–P-013
 [Round 6](round-6-wronskian-bounds.md): known W image via gcd minors and scalar norm bound, exact bounded congruence relaxation via CRT, closed-form norm for (1,b,c) with consecutive prime powers. Elementary proofs; no novelty claim.
+
+## P-014–P-017
+[Round 7](round-7-exact-minima.md) proves finite cross-block upper bound, exact two-coordinate elimination, specialized central sumset saturation with persistent fringe, and exact norm/W Pareto frontier for a selected triple. Established mathematical ingredients; originality unverified.
