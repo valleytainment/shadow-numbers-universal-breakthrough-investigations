@@ -72,3 +72,8 @@
 - P-038–042: exact normalized gcd and fixed-target compression, sufficient saturation, logarithmic-size residue graph construction, two explicit counterexamples.
 - 153944 oracle decisions, 3289 constructive checks passed. 35 large minima reconstructed, 31 via saturation; 17 singleton orientations audited, 9 nonattainments.
 - No sharper exponent or speed claim. Initial serialization failure corrected by rerun.
+
+## 2026-12-15 ET — Round 15
+- P-043–044: block-height construction and smooth-family growth exponent characterization; 1877 valid witnesses (1867 distinct triples), all 35 progression minima reconstructed.
+- Separately preregistered P-045–047: fixed-W scalar affine lattice and explicit additive real/integer proximity; 1128 valid target checks, 180/206 exact Pareto norm matches, second effective-radical upper bound.
+- Closed formula not superior to finite optimized hybrid; no change to global exponent interval. Independent novelty and formal review remain open.
