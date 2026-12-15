@@ -47,3 +47,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 12
 [Source and proof audit](round-12-optimal-exponent.md): Pasten 2022 Thm. 4.5/Thm. 2.8/Example 3.6; Laniewski–Müller arXiv:2610.26490 (known block-gcd lower); Chang arXiv:1201.0299v2 Cor. 11 (smooth modulus least prime exponent 12/5+o(1)), confirmed by https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.12546 ; Xylouris 2018 Linnik fallback. Targeted novelty search inconclusive, no full external analytic-proof review. External abc status not newly audited this round.
+
+## Round 13
+[Source audit](round-13-block-attainment.md): Banks–Shparlinski DOI 10.1007/s11854-019-0060-4, zbMATH review https://portal.mardi4nfdi.de/wiki/Item:Q2299475 ; Baier–Pujahari Acta Arith. 204 (2022) fixed-prime 0.4736 range, Selecta Math. DOI 10.1007/s00029-024-00934-6 corroborates Thm 3.6; arXiv:1605.07553 early rendering expressly does not improve Linnik. Shifted-prime squares arXiv:2505.23779 direct transfer weaker. Laniewski–Müller existing block gcd credited. Final analytic proof not independently reproduced; full novelty review pending.
