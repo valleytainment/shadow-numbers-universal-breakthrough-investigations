@@ -1,0 +1,30 @@
+{
+  "N": 100000,
+  "monotonicityChecks": 266400,
+  "effectiveDeficiencyChecks": 99999,
+  "gcdChecks": 99999,
+  "integerConvolutionChecks": 100000,
+  "halfMomentDiagnostics": [
+    {
+      "X": 100,
+      "halfMomentAverage": 1.7038080785343679
+    },
+    {
+      "X": 1000,
+      "halfMomentAverage": 2.0135224227322297
+    },
+    {
+      "X": 10000,
+      "halfMomentAverage": 2.227237871668289
+    },
+    {
+      "X": 100000,
+      "halfMomentAverage": 2.3603901929120434
+    }
+  ],
+  "gcdTailCounts": {
+    "10": 15837,
+    "100": 3050,
+    "1000": 476
+  }
+}
