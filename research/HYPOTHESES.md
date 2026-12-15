@@ -26,3 +26,5 @@ H-009 update: 121/121 finite minima certified with constructive upper bound and 
 H-012 update: complete finite Pareto algorithm and all benchmark frontiers established; fixed-triple eventual affine periodicity proved. H-013: control uniform minimum B* across triples, including precisely stated exceptions; no such bound proved. Pointwise m limit is not uniform c limit.
 
 H-010 update: restricted-family power saving proven by sparse transverse pigeonhole. H-013: higher-dimensional transverse quotient or arithmetic constraints may control fully smooth triples and difficult one-unit cases; open. Generic rank-two linear algebra alone cannot suffice.
+
+H-013 update: higher-dimensional residue restriction yields a power saving on bounded-valuation families and a conditional reduction to polynomial radical lower bounds for all-nonunit triples. H-014: determine whether exponent structure independently controls deficient retained radical, especially one-unit singleton-prime-power cases; unresolved. Do not assume a weak abc statement to prove it.
