@@ -57,3 +57,8 @@
 - BigInt and separate Python pivot checks: 11216; 121 archived minimum witnesses and 206 full Pareto witnesses independently re-evaluated. Closed bound does not beat optimized hybrid.
 - P-029/P-030 isolate effective radical growth, including the radical of the other term in one-unit singleton-prime-power triples. Exact W/gcd prior art credited.
 - External abc formal statements and Sutherland report checked; no independent Lean run or universal abc proof. Originality and external review outstanding.
+
+## 2026-12-15 ET — Round 12
+- Preregistered at 84a99d8. P-031–034: prime-square progression hard family; unconditional exponent barrier 5/24 (Chang); conditional GRH/near-linear transfers and adaptive upper exponent.
+- 31 BigInt cases passed exact prime/factorization, lower-bound and constructive upper-witness checks. Three overlap with old data, no caps, no large exact minima claim.
+- Round 11 conditional half proof self-audited; external novelty and formal verification open. Optimal exponent gap now 5/24 to 1/2 (upper conditional on abc).
