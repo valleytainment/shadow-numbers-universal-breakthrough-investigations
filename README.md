@@ -37,3 +37,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 8
 [Preregistration](research/round-8-preregistration.md) · [proof and report](research/round-8-pareto-periodicity.md) · [all 206 frontier pairs](results/pareto-round8.json). Reproduce full witnesses and period certificates: `python experiments/pareto_frontier.py > pareto-full.json`. Fixed-triple Pareto enumeration solved; universal small-derivative problem remains open.
+
+## Round 9
+[Preregistration](research/round-9-preregistration.md) · [restricted-family theorem and obstruction](research/round-9-sparse-transverse.md) · [results](results/sparse-round9.json). Reproduce: `node experiments/sparse_transverse.mjs`. Universal theorem remains unproved independently.
