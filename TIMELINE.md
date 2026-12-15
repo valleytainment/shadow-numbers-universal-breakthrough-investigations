@@ -87,3 +87,8 @@
 - P-051–055: full additive lattice and exponent-preserving deterministic LLL approximation; exact randomized subexponential global IP reduction; dyadic CVP; practical exact hybrid.
 - First hybrid skipped same-W minimization on 1+675=676, fixed at 27f84ce. All 294 entries and 556 boxes verified; 147/156 known LLL minima. Separate 294 basis, 884 Gram, 588 witness audit passed.
 - New Hexagon Dec13/14 single-exponential IP claims identified and separated from established 2023 algorithm; no proof replay. Universal beta unchanged.
+
+## 2026-12-15 ET — Round 18
+- P-056–057: selective prime support and truncated radical bounds. 29537 support candidates verified across 1877 entries.
+- P-058–059: aggregate all small primes to at most three scalar integer variables, additive error O(T log c), fixed-dimensional exponent reduction. At delta=1/8 at most 27 variables preserve beta.
+- 3196 projection comparisons, 34 strict relaxations; all 156 archived all-small minima solved for the relaxation, no caps; supplemental archive audit. Global exponent unchanged, no external novelty/formal review.
