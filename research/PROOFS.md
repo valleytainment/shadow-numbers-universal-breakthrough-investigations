@@ -44,3 +44,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-035–P-037
 [Round 13](round-13-block-attainment.md): improved unconditional exponent barrier via fixed odd prime moduli and published Banks–Shparlinski result, composite-root generalization and exact block CRT attainment. Existing block-gcd lower credited; no verified novelty.
+
+## P-038–P-042
+[Round 14](round-14-normalized-blocks.md): exact block-gcd factorization, fixed-target residue compression, interval saturation, constructive residue-graph bound and explicit counterexamples to lower-bound and least-W attainment. Prior exact block-gcd results credited; novelty unverified.
