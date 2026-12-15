@@ -18,3 +18,5 @@ No claim that integers have a unique hidden source or that physical reality is p
 H-007 update: lossless filter correct, runtime improvement not established; pivot to known radical-ordered generator baseline. H-009: efficient certified search for small nonzero-Wronskian arithmetic derivatives; open utility/novelty, must compare Pasten and arXiv:2610.26490.
 
 H-009 update: exact bounded solver validated against independent exhaustive oracle. Global transverse norm bound remains open. H-010: investigate useful restricted-family transverse bounds rather than merely finite minima.
+
+H-009 update: scalar divisibility and congruence relaxation certify 22 and 55 of 112 finite minima respectively; relaxed feasibility is not sufficient in general. H-011: characterize finite reachable-set holes through numerical semigroups, residue classes and lattice covering radii; open, novelty unknown. H-010 remains open (uniform transverse bound).
