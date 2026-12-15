@@ -67,3 +67,8 @@
 - P-035 raises unconditional lower threshold from 5/24 to 0.2368 using Banks–Shparlinski and fixed odd prime moduli. P-036 composite-root route does not improve it by current estimate.
 - P-037 block CRT constructs lower-bound-attaining witnesses: 44/48 primary entries; 48/48 after supplemental verification, 35 distinct triples. Largest exact minimum 25769803776. No large-box enumeration needed for these certificates.
 - Source-version distinction, duplicates, exploratory supplement and unresolved universal gap recorded.
+
+## 2026-12-15 ET — Round 14
+- P-038–042: exact normalized gcd and fixed-target compression, sufficient saturation, logarithmic-size residue graph construction, two explicit counterexamples.
+- 153944 oracle decisions, 3289 constructive checks passed. 35 large minima reconstructed, 31 via saturation; 17 singleton orientations audited, 9 nonattainments.
+- No sharper exponent or speed claim. Initial serialization failure corrected by rerun.
