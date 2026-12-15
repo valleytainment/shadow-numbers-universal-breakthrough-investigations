@@ -32,3 +32,8 @@
 - Preregistered at 49f487a; Wronskian bound confirmed as prior art from newer paper excerpts.
 - CRT relaxation and exact search: 112/121 minima <=32, 51 newly resolved; 9 above cap. 1645 oracle/prior feasibility comparisons with no false rejection.
 - 55 minima certified by relaxation plus witness, versus 22 by scalar bound; gap cases and proof P-011–013 archived.
+
+## 2026-12-14 ET — Round 7
+- Preregistered at ef35373; first JS oracle failed, replaced with Python integer solver.
+- 556 small comparisons passed; 121/121 exact finite minima, all 112 prior values match, 9 newly solved; independent direct scan agrees.
+- P-014–017: finite upper bound, two-coordinate elimination, two-generator saturation, norm/W Pareto frontier. 1857 exploratory saturation cases, 684827 membership checks. No novelty or universal theorem claim.
