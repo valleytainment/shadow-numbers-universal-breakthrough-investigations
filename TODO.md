@@ -163,3 +163,10 @@
 - [ ] Independently verify Li's analytic proof and publication status before promoting the 0.2376 bound to the published-input ledger.
 - [ ] Formalize P-024/P-027/P-028; request independent specialist review and full novelty assessment. No formal verification yet.
 - [ ] Seek stronger infinite lower families or a new uniform arithmetic estimate; finite benchmark growth alone does not settle the exponent.
+
+## Round 20
+- [x] Prove and verify two-block GCD bound; derive unconditional squarefree cube-root corollary and near-half necessary GCD condition.
+- [x] Prove effective deficiency moment and exceptional-set counting; archive independent SPF algebra audit.
+- [x] Record failed prime-free lower alternatives and related squarefree literature; preserve original global exponent ledger.
+- [ ] Obtain Tao Lin full preprint and perform proof-level overlap review; formalize P-063–066 and earlier half-exponent proof when Lean available.
+- [ ] Attack the remaining sparse high-GCD families, rather than increasing the generic benchmark; seek sharper unconditional infinite lower family or uniform arithmetic estimate.
