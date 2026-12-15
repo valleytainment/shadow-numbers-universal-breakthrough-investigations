@@ -44,3 +44,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 11
 [Detailed proof and source audit](round-11-half-exponent.md): Pasten DOI 10.4153/S0008439521000990, Conj. 3.9/Lemma 4.1/Thm. 4.5; R. Laniewski and K. Muller arXiv:2610.26490, sec. 4 exponent gap and Prop. 5.2 exact gcd lower. Recent related forced-divisor/lattice preprints surfaced but full audit pending. Pasten arXiv:2612.02284 subexponential bound not sufficient for universal polynomial radical bound. Sutherland's primary verification page https://math.mit.edu/~drew/abc/index.html (Dec 12) exact ClassicalABC/EffectiveABC statements and reported checks inspected. External proof not independently replayed. No verified novelty.
+
+## Round 12
+[Source and proof audit](round-12-optimal-exponent.md): Pasten 2022 Thm. 4.5/Thm. 2.8/Example 3.6; Laniewski–Müller arXiv:2610.26490 (known block-gcd lower); Chang arXiv:1201.0299v2 Cor. 11 (smooth modulus least prime exponent 12/5+o(1)), confirmed by https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.12546 ; Xylouris 2018 Linnik fallback. Targeted novelty search inconclusive, no full external analytic-proof review. External abc status not newly audited this round.
