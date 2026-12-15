@@ -31,3 +31,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 6
 [Preregistration](research/round-6-preregistration.md) · [report](research/round-6-wronskian-bounds.md) · [results](results/wronskian-round6.json). Run `node experiments/wronskian_bounds.mjs` from root. Exact Wronskian image theorem credited to prior art; bounded congruence relaxation validated, novelty unknown.
+
+## Round 7
+[Preregistration](research/round-7-preregistration.md) · [report](research/round-7-exact-minima.md) · [complete finite results](results/exact-round7.json). Run `python experiments/exact_diophantine.py` and `python experiments/round7_structural_checks.py`. All 121 benchmark minima certified; not a proof of abc.
