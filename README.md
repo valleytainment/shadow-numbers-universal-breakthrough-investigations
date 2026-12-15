@@ -22,3 +22,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 3
 [Research report](research/round-3-local-geometry.md) · [results](results/local-geometry-2026-12-14.json). Reproduce with Python 3.13.5 and SymPy 1.14.0: `python experiments/local_geometry.py` (from root). No original mathematical breakthrough claimed.
+
+## Round 4
+[Benchmark and proof report](research/round-4-candidate-generation.md) · [results](results/benchmark-round4.json). Run `python experiments/benchmark_round4.py`. Radical-ordered generation is known prior art; local speed comparison only.

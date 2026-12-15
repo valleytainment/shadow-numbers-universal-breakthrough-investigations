@@ -32,3 +32,11 @@
 - [ ] Independently review P-005–007 and formalize in Lean.
 - [ ] Compare lossless filter against direct radical sieve and existing ABC@Home methods using preregistered runtime/RAM metrics.
 - [ ] Audit arithmetic differential geometry and tensor geometry at theorem level; no speculative physics.
+
+## Round 4
+- [x] Execute median-of-three direct/partial/generator comparisons with exact set equality.
+- [x] Prior-art audit: radical-pair generation known; reject novelty claim.
+- [x] Derive worked arithmetic derivative minimum-norm example.
+- [ ] Read full Pasten and Wronskian preprint theorem statements; identify genuine open subproblem.
+- [ ] Preregister nonzero-Wronskian lattice certificate experiments with exhaustive small-bound baseline.
+- [ ] Execute earlier regression/replay and formal proof checks; RAM/end-to-end benchmark not yet done.

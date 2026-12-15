@@ -20,3 +20,6 @@ For each source record title, authors, DOI/arXiv or stable URL, publication/vers
 
 ## Round 3
 See [source-by-source audit and forum discussion](round-3-local-geometry.md#external-evidence-and-community), accessed 2026-12-14. Primary manuscripts not fully audited.
+
+## Round 4
+[Source audit](round-4-candidate-generation.md): Palenstijn/de Smit prior art and Pasten 2022, arXiv:2610.26490 (abstract-level). No full proof audit.

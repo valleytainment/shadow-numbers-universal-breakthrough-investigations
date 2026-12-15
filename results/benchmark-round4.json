@@ -1,0 +1,79 @@
+{
+  "python": "3.13.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "timing": "3 runs, median; radical and lower bound tables excluded, generator sorting included; distinct a<b; sequential fixed order",
+  "rows": [
+    {
+      "N": 1000,
+      "direct": {
+        "median_seconds": 0.02591,
+        "checked_pairs": 249500,
+        "hits": 31
+      },
+      "partial": {
+        "median_seconds": 0.02203,
+        "checked_pairs": 249500,
+        "hits": 31
+      },
+      "generator": {
+        "median_seconds": 0.001464,
+        "checked_pairs": 2523,
+        "hits": 31
+      }
+    },
+    {
+      "N": 2000,
+      "direct": {
+        "median_seconds": 0.094934,
+        "checked_pairs": 999000,
+        "hits": 40
+      },
+      "partial": {
+        "median_seconds": 0.098174,
+        "checked_pairs": 999000,
+        "hits": 40
+      },
+      "generator": {
+        "median_seconds": 0.002712,
+        "checked_pairs": 5719,
+        "hits": 40
+      }
+    },
+    {
+      "N": 5000,
+      "direct": {
+        "median_seconds": 0.648606,
+        "checked_pairs": 6247500,
+        "hits": 80
+      },
+      "partial": {
+        "median_seconds": 0.650395,
+        "checked_pairs": 6247500,
+        "hits": 80
+      },
+      "generator": {
+        "median_seconds": 0.00718,
+        "checked_pairs": 15163,
+        "hits": 80
+      }
+    },
+    {
+      "N": 10000,
+      "direct": {
+        "median_seconds": 2.574156,
+        "checked_pairs": 24995000,
+        "hits": 121
+      },
+      "partial": {
+        "median_seconds": 2.659148,
+        "checked_pairs": 24995000,
+        "hits": 121
+      },
+      "generator": {
+        "median_seconds": 0.016968,
+        "checked_pairs": 34346,
+        "hits": 121
+      }
+    }
+  ]
+}

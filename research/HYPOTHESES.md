@@ -14,3 +14,5 @@ No claim that integers have a unique hidden source or that physical reality is p
 - H-006: local polynomial degeneracy recovers prime valuations (P-005/006 proved by elementary identities, experimentally checked; novelty unknown; utility open).
 - H-007: lossless partial-factorization screening (P-007 proved, bounded exploratory test passed; speed advantage and novelty unestablished).
 - H-008: arithmetic differential operators or tensor geometry may supply useful non-tautological bounds; open, requires theorem-level source audit.
+
+H-007 update: lossless filter correct, runtime improvement not established; pivot to known radical-ordered generator baseline. H-009: efficient certified search for small nonzero-Wronskian arithmetic derivatives; open utility/novelty, must compare Pasten and arXiv:2610.26490.

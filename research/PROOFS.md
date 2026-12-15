@@ -14,3 +14,6 @@ By S_n=product of Phi_d for d|n,d>1, gcd(S_a,S_b)=S_gcd(a,b). Over Q the factors
 
 ## P-005/P-006/P-007
 See [Round 3](round-3-local-geometry.md) for complete elementary discriminant, modular multiplicity and exact screening proofs. Novelty unknown; independent proof review pending.
+
+## P-008/P-009
+[Round 4](round-4-candidate-generation.md) documents completeness of known radical-ordered generation and an elementary exact minimum-norm arithmetic derivative worked example. No novelty claim.

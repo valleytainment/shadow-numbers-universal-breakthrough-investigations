@@ -17,3 +17,8 @@
 - Source/forum audit, updated status of formal verification.
 - P-005 discriminant, P-006 modular root multiplicity, P-007 lossless sieve; exact tests and screening output archived.
 - No novelty or speed advantage established; next benchmark and independent review.
+
+## 2026-12-14 ET — Round 4
+- Executed three-way benchmark at four limits; exact sets agree, 121 hits at 10000, generator 151.7x local direct baseline.
+- P-008 completeness; known prior art. Partial filter speed hypothesis weakened.
+- Pasten arithmetic derivative framework and recent Wronskian preprint identified; P-009 minimum-norm worked example.
