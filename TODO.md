@@ -67,3 +67,12 @@
 - [ ] Independently replay committed Python source and structural checks; formalize proof in Lean.
 - [ ] Audit literature for tight bounded sumset threshold and exact IP prior art; review full competing Wronskian paper.
 - [ ] Preregister matched quality<=1 controls and held-out families; study uniform Pareto/norm bounds rather than further brute force on completed benchmark.
+
+## Round 8
+- [x] Preregister fixed finite frontiers and exhaustive checks.
+- [x] Independent Python direct scan and exact fiber replay; all 121 minima agree.
+- [x] Complete all 121 Pareto frontiers; archive 206 points and full replay checksum.
+- [x] Prove eventual affine periodicity with explicit period; exact special-case stabilization threshold.
+- [x] Audit Laniewski–Müller PDF pp.3–4 and general parametric IP prior art.
+- [ ] Independent third-party/Lean verification of P-018–020 and earlier proofs.
+- [ ] Derive a uniform upper bound on B* across admissible triples or identify genuine obstructions; distinguish Pasten exceptions. Matched controls and full literature review outstanding.
