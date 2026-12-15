@@ -1,0 +1,572 @@
+{
+  "genericInstances": 16275,
+  "genericChecks": 305175,
+  "genericFeasible": 224604,
+  "maximumStates": 33,
+  "compressed": 10973,
+  "blockChecks": 153944,
+  "blockFeasible": 37742,
+  "blockMaxStates": 12,
+  "progressionCount": 35,
+  "allProgressionExact": true,
+  "progressionBlockPredecessorFeasible": 34,
+  "progression": [
+    {
+      "q": "5",
+      "c": "25",
+      "L": "2",
+      "atL": [
+        "1",
+        "-2"
+      ],
+      "blockTargetAtPredecessor": false,
+      "states": 4,
+      "predecessorStates": 2
+    },
+    {
+      "q": "17",
+      "c": "289",
+      "L": "24",
+      "atL": [
+        "7",
+        "-22"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 5,
+      "predecessorStates": 5
+    },
+    {
+      "q": "97",
+      "c": "9409",
+      "L": "224",
+      "atL": [
+        "47",
+        "-218",
+        "-223"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 7,
+      "predecessorStates": 7
+    },
+    {
+      "q": "193",
+      "c": "37249",
+      "L": "32",
+      "atL": [
+        "3",
+        "-31",
+        "16"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 7,
+      "predecessorStates": 7
+    },
+    {
+      "q": "257",
+      "c": "66049",
+      "L": "128",
+      "atL": [
+        "9",
+        "-125",
+        "93"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 14,
+      "predecessorStates": 14
+    },
+    {
+      "q": "7681",
+      "c": "58997761",
+      "L": "512",
+      "atL": [
+        "59",
+        "-511",
+        "-508",
+        "-471",
+        "-410"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 17,
+      "predecessorStates": 17
+    },
+    {
+      "q": "12289",
+      "c": "151019521",
+      "L": "2048",
+      "atL": [
+        "167",
+        "-2047",
+        "-2019",
+        "1188"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 27,
+      "predecessorStates": 27
+    },
+    {
+      "q": "40961",
+      "c": "1677803521",
+      "L": "8192",
+      "atL": [
+        "624",
+        "-8191",
+        "-8189",
+        "3641"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 14,
+      "predecessorStates": 14
+    },
+    {
+      "q": "65537",
+      "c": "4295098369",
+      "L": "98304",
+      "atL": [
+        "8795",
+        "-98303",
+        "-98298",
+        "-93668"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 65,
+      "predecessorStates": 65
+    },
+    {
+      "q": "786433",
+      "c": "618476863489",
+      "L": "131072",
+      "atL": [
+        "5853",
+        "-131071",
+        "-131068",
+        "87201"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 44,
+      "predecessorStates": 44
+    },
+    {
+      "q": "5767169",
+      "c": "33260238274561",
+      "L": "524288",
+      "atL": [
+        "32728",
+        "-524288",
+        "-524288",
+        "-524281",
+        "453218"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 33,
+      "predecessorStates": 33
+    },
+    {
+      "q": "7340033",
+      "c": "53876084441089",
+      "L": "524288",
+      "atL": [
+        "28049",
+        "-524287",
+        "-524282",
+        "-524265",
+        "-523691",
+        "-513814"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 101,
+      "predecessorStates": 101
+    },
+    {
+      "q": "23068673",
+      "c": "532163673980929",
+      "L": "6291456",
+      "atL": [
+        "444110",
+        "-6291455",
+        "-6291359",
+        "-6291450",
+        "-6233624"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 51,
+      "predecessorStates": 51
+    },
+    {
+      "q": "104857601",
+      "c": "10995116487475201",
+      "L": "10485760",
+      "atL": [
+        "669429",
+        "-10485760",
+        "-10485756",
+        "-10485609",
+        "-10226984"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 111,
+      "predecessorStates": 111
+    },
+    {
+      "q": "167772161",
+      "c": "28147498006609921",
+      "L": "33554432",
+      "atL": [
+        "1376592",
+        "-33554431",
+        "-33554429",
+        "14913081"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 26,
+      "predecessorStates": 26
+    },
+    {
+      "q": "469762049",
+      "c": "220676382680678401",
+      "L": "167772160",
+      "atL": [
+        "10888919",
+        "-167772158",
+        "-167772157",
+        "-167772158",
+        "-122689917"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 131,
+      "predecessorStates": 131
+    },
+    {
+      "q": "2013265921",
+      "c": "4053239668659978241",
+      "L": "134217728",
+      "atL": [
+        "5422313",
+        "-134217727",
+        "-134217728",
+        "-134217523",
+        "116340653"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 47,
+      "predecessorStates": 47
+    },
+    {
+      "q": "3221225473",
+      "c": "10376293547904073729",
+      "L": "536870912",
+      "atL": [
+        "11984053",
+        "-536870911",
+        "-536870866",
+        "-348351027"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 91,
+      "predecessorStates": 91
+    },
+    {
+      "q": "75161927681",
+      "c": "5649315372723874037761",
+      "L": "6442450944",
+      "atL": [
+        "408314296",
+        "-6442450943",
+        "-6442450941",
+        "-6442450943",
+        "-6442449795",
+        "-6442441884",
+        "-6442446490"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 90,
+      "predecessorStates": 90
+    },
+    {
+      "q": "77309411329",
+      "c": "5976745080036513546241",
+      "L": "25769803776",
+      "atL": [
+        "1374789352",
+        "-25769803774",
+        "-25769803774",
+        "-25769803755",
+        "-25769803770",
+        "-25764645186"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 97,
+      "predecessorStates": 97
+    },
+    {
+      "q": "19",
+      "c": "361",
+      "L": "6",
+      "atL": [
+        "3",
+        "-4",
+        "-6"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 7,
+      "predecessorStates": 6
+    },
+    {
+      "q": "109",
+      "c": "11881",
+      "L": "54",
+      "atL": [
+        "47",
+        "-54",
+        "-53",
+        "-54"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 7,
+      "predecessorStates": 7
+    },
+    {
+      "q": "163",
+      "c": "26569",
+      "L": "54",
+      "atL": [
+        "47",
+        "-53",
+        "34"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 9,
+      "predecessorStates": 9
+    },
+    {
+      "q": "487",
+      "c": "237169",
+      "L": "648",
+      "atL": [
+        "544",
+        "-646",
+        "-529"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 4,
+      "predecessorStates": 4
+    },
+    {
+      "q": "1459",
+      "c": "2128681",
+      "L": "1458",
+      "atL": [
+        "1455",
+        "-936",
+        "-1456",
+        "-1263"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 9,
+      "predecessorStates": 9
+    },
+    {
+      "q": "17497",
+      "c": "306145009",
+      "L": "5832",
+      "atL": [
+        "5827",
+        "-4799",
+        "-5821",
+        "-5315"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 6,
+      "predecessorStates": 6
+    },
+    {
+      "q": "39367",
+      "c": "1549760689",
+      "L": "157464",
+      "atL": [
+        "157463",
+        "-93294",
+        "-157463",
+        "-157442",
+        "-157430"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 7,
+      "predecessorStates": 7
+    },
+    {
+      "q": "472393",
+      "c": "223155146449",
+      "L": "157464",
+      "atL": [
+        "157464",
+        "-90842",
+        "-157462",
+        "-149079"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 3,
+      "predecessorStates": 3
+    },
+    {
+      "q": "4960117",
+      "c": "24602760653689",
+      "L": "118098",
+      "atL": [
+        "118089",
+        "-43622",
+        "-118098",
+        "-118029",
+        "-110409"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 21,
+      "predecessorStates": 21
+    },
+    {
+      "q": "5314411",
+      "c": "28242964276921",
+      "L": "1062882",
+      "atL": [
+        "1062877",
+        "-345435",
+        "-1062879",
+        "930022"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 12,
+      "predecessorStates": 12
+    },
+    {
+      "q": "19131877",
+      "c": "366028717543129",
+      "L": "3188646",
+      "atL": [
+        "3188623",
+        "-1021085",
+        "-3188549",
+        "-3084103"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 15,
+      "predecessorStates": 15
+    },
+    {
+      "q": "57395629",
+      "c": "3294258228305641",
+      "L": "28697814",
+      "atL": [
+        "28697807",
+        "-7461429",
+        "-28697811",
+        "-13200995"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 15,
+      "predecessorStates": 15
+    },
+    {
+      "q": "86093443",
+      "c": "7412080927594249",
+      "L": "28697814",
+      "atL": [
+        "28697789",
+        "-8071253",
+        "-3587227"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 9,
+      "predecessorStates": 9
+    },
+    {
+      "q": "258280327",
+      "c": "66708727315226929",
+      "L": "344373768",
+      "atL": [
+        "344373753",
+        "-120696184",
+        "-344373723",
+        "-344373500",
+        "-344371740"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 8,
+      "predecessorStates": 8
+    },
+    {
+      "q": "3874204891",
+      "c": "15009463537448321881",
+      "L": "774840978",
+      "atL": [
+        "774840977",
+        "-167882212",
+        "-774840969",
+        "677985856"
+      ],
+      "blockTargetAtPredecessor": true,
+      "states": 4,
+      "predecessorStates": 4
+    }
+  ],
+  "largeMultiplicity": [
+    {
+      "A": [
+        "6",
+        "10",
+        "15"
+      ],
+      "C": [
+        "1000000000000000000000000000000",
+        "1000000000000000000000000000000",
+        "1000000000000000000000000000000"
+      ],
+      "T": "11000000000000000000000000000039",
+      "w": [
+        "999999999999999999999999999999",
+        "500000000000000000000000000003",
+        "1"
+      ],
+      "impossible": "31000000000000000000000000000001",
+      "states": 6
+    },
+    {
+      "A": [
+        "6",
+        "10",
+        "14"
+      ],
+      "C": [
+        "1000000000000000000000000000000",
+        "1000000000000000000000000000000",
+        "1000000000000000000000000000000"
+      ],
+      "T": "11000000000000000000000000000036",
+      "w": [
+        "999999999999999999999999999997",
+        "500000000000000000000000000004",
+        "1"
+      ],
+      "impossible": "11000000000000000000000000000037",
+      "states": 9
+    },
+    {
+      "A": [
+        "1",
+        "5",
+        "7"
+      ],
+      "C": [
+        "1000000000000000000000000000000",
+        "2",
+        "1000000000000000000000000000000"
+      ],
+      "T": "8000000000000000000000000000010",
+      "w": [
+        "1000000000000000000000000000000",
+        "2",
+        "1000000000000000000000000000000"
+      ],
+      "impossible": "8000000000000000000000000000011",
+      "states": 1
+    }
+  ]
+}
