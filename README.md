@@ -61,3 +61,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 16
 [Small-coefficient preregistration](research/round-16-preregistration.md) · [Fixed-W preregistration](research/round-16-fixed-w-preregistration.md) · [proofs P-048–050](research/round-16-polynomial-fixed-w.md). Exact deterministic polynomial-bit-complexity fixed-W norm on factored input. Reproduce `node experiments/exact_small_coefficients_round16.mjs` and `node experiments/exact_fixed_w_round16.mjs`. Global W minimization and universal exponent unresolved.
+
+## Round 17
+[Preregistration](research/round-17-preregistration.md) · [Global lattice proofs P-051–055](research/round-17-global-lattice.md) · [Exact hybrid results](results/global-lattice-round17.json) · [Independent certificate audit](results/global-lattice-certificate-audit.json). Global deterministic polynomial-time subpower approximation and randomized exact subexponential route on factored input via established integer programming; no general polynomial-time exact claim. Reproduce `node experiments/global_lattice_round17.mjs` and `node experiments/global_lattice_certificate_audit.mjs`.
