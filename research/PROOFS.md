@@ -17,3 +17,6 @@ See [Round 3](round-3-local-geometry.md) for complete elementary discriminant, m
 
 ## P-008/P-009
 [Round 4](round-4-candidate-generation.md) documents completeness of known radical-ordered generation and an elementary exact minimum-norm arithmetic derivative worked example. No novelty claim.
+
+## P-010 — bounded block-join equivalence
+See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility via disjoint supports, no novelty claimed.
