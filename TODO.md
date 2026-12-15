@@ -123,3 +123,11 @@
 - [x] Reconstruct all 35 large minima without large-box search; document nine lower-bound nonattainments and least-W counterexample.
 - [ ] Exploit normalized exponent equations for genuinely sharper asymptotic bounds; audit sparse powerful-modulus prime hypotheses before claiming stronger lower exponent.
 - [ ] Independent replay and formal/external proof review; no verified novelty yet.
+
+## Round 15
+- [x] Preregister and prove block-height existence, construct and verify all 1877 test entries.
+- [x] Establish unconditional smooth-family growth exponent law and conditional subpower corollary.
+- [x] Separately preregister fixed-W proximity extension; prove integer affine line, real optimum, additive error and Pareto count bound; execute 1128 target checks.
+- [x] Archive finite nonminimal witnesses and closed-bound comparison; preserve optimized prior solver.
+- [ ] Independently review and formalize P-024/P-027/P-043–047; audit full Laniewski–Müller manuscript for exact overlap.
+- [ ] For unrestricted large-prime families, sharpen the additive error or build stronger lower families; optimal exponent and unconditional global bound remain open.
