@@ -67,3 +67,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 18
 [Preregistration](research/round-18-preregistration.md) · [Projection preregistration](research/round-18-projection-preregistration.md) · [Proofs P-056–059](research/round-18-fixed-dimension-projection.md). Restricted-support radical bound and fixed-dimensional additive approximation to global minimum, given prime factors. Reproduce `node experiments/selective_support_round18.mjs`, `node experiments/small_prime_projection_round18.mjs`, `node experiments/round18_certificate_audit.mjs`. Universal exponent remains open.
+
+## Round 19 — Deep Research audit
+[Integrated report and proofs P-060–062](research/round-19-deep-research-audit.md). Published-input lower threshold 0.2368; preprint-supported improvement 0.2376 if Li Theorem 11 holds; conditional upper threshold 1/2 under classical abc. Round 11 and Round 18 arguments survive model-based re-audit, not independent specialist/formal review. Pasten's established converse identifies the remaining uniform arithmetic barrier; no new numerical experiment or universal proof.
