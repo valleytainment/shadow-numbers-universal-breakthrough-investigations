@@ -56,3 +56,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 15
 [Proof and source audit](round-15-smooth-growth-proximity.md): Pasten DOI 10.4153/S0008439521000990, Laniewski–Müller arXiv:2610.26490 and indexed MathAudit summary, exact W image/block gcd credited. Current literature search does not establish novelty of proximity/smooth characterization; full review remains outstanding. External abc status not freshly audited.
+
+## Round 16
+[Proof/source audit](round-16-polynomial-fixed-w.md): Polak/Rohwedder/Węgrzycki arXiv:2105.04035 / ICALP DOI 10.4230/LIPIcs.ICALP.2021.106 explicitly covers binary multiplicities, related arXiv:2307.12582 and DOI 10.1007/s10107-024-02084-1. Pasten and Laniewski–Müller arXiv:2610.26490 exact W image credited. Full novelty audit of fixed-W composition outstanding; external abc status not freshly audited.
