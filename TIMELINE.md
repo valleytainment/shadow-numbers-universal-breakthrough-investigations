@@ -92,3 +92,9 @@
 - P-056–057: selective prime support and truncated radical bounds. 29537 support candidates verified across 1877 entries.
 - P-058–059: aggregate all small primes to at most three scalar integer variables, additive error O(T log c), fixed-dimensional exponent reduction. At delta=1/8 at most 27 variables preserve beta.
 - 3196 projection comparisons, 34 strict relaxations; all 156 archived all-small minima solved for the relaxation, no caps; supplemental archive audit. Global exponent unchanged, no external novelty/formal review.
+
+## 2026-12-15 ET — Round 19
+- Completed Deep Research audit integrated into canonical repository; no new experimental run.
+- P-060: Pasten's established weak-abc consequence of a uniform power-saving derivative bound; distinguish compression from solving arithmetic growth.
+- P-061: Li arXiv:2308.04458v8 Thm. 11 supports lower threshold 0.2376 if its stated theorem holds; published baseline 0.2368 retained. Pinned HTML statement checked during integration.
+- P-062: conditional half-exponent and Round 18 projection survive model-based re-audit; independent human review, Lean, novelty and optimal beta remain open.
