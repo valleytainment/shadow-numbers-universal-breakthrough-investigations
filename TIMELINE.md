@@ -22,3 +22,8 @@
 - Executed three-way benchmark at four limits; exact sets agree, 121 hits at 10000, generator 151.7x local direct baseline.
 - P-008 completeness; known prior art. Partial filter speed hypothesis weakened.
 - Pasten arithmetic derivative framework and recent Wronskian preprint identified; P-009 minimum-norm worked example.
+
+## 2026-12-14 ET — Round 5
+- Preregistration 7e7ac0f; exact block join, 556 oracle comparisons, 61 certified minima among 121 triples, 60 above cap.
+- Pasten theorem scope corrected; no novelty claim.
+- Four Python regression tests passed; baseline reproduced and hashes archived.
