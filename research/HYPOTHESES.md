@@ -20,3 +20,5 @@ H-007 update: lossless filter correct, runtime improvement not established; pivo
 H-009 update: exact bounded solver validated against independent exhaustive oracle. Global transverse norm bound remains open. H-010: investigate useful restricted-family transverse bounds rather than merely finite minima.
 
 H-009 update: scalar divisibility and congruence relaxation certify 22 and 55 of 112 finite minima respectively; relaxed feasibility is not sufficient in general. H-011: characterize finite reachable-set holes through numerical semigroups, residue classes and lattice covering radii; open, novelty unknown. H-010 remains open (uniform transverse bound).
+
+H-009 update: 121/121 finite minima certified with constructive upper bound and exact Diophantine search. H-011 update: two-generator central saturation and permanent fringe proven; general prime-block structural utility open. H-012: norm and absolute W have potentially large Pareto gaps; one exact exploratory example verified; seek family-level bounds and matched controls. Uniform small-derivative bound remains open.
