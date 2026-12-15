@@ -56,3 +56,6 @@ See [Round 5](round-5-derivative-certificates.md). Elementary exact feasibility 
 
 ## P-051–P-055
 [Round 17](round-17-global-lattice.md): exact saturated kernel, LLL subpower global approximation and Gram certificate, established-IP randomized exact subexponential reduction, logarithmic dyadic CVP reduction and exact practical hybrid. General lattice/IP algorithms prior art; novelty unverified. Stronger deterministic IP preprint implication explicitly conditional.
+
+## P-056–059
+[Round 18](round-18-fixed-dimension-projection.md): restricted-support gcd and constructive bound, selective effective radical theorem, small-prime aggregate relaxation with explicit additive reconstruction, bounded-dimensional exponent equivalence. Lenstra fixed-dimensional IP is established prior art; novelty unverified.
