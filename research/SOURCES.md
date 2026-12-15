@@ -50,3 +50,6 @@ See [source-by-source audit and forum discussion](round-3-local-geometry.md#exte
 
 ## Round 13
 [Source audit](round-13-block-attainment.md): Banks–Shparlinski DOI 10.1007/s11854-019-0060-4, zbMATH review https://portal.mardi4nfdi.de/wiki/Item:Q2299475 ; Baier–Pujahari Acta Arith. 204 (2022) fixed-prime 0.4736 range, Selecta Math. DOI 10.1007/s00029-024-00934-6 corroborates Thm 3.6; arXiv:1605.07553 early rendering expressly does not improve Linnik. Shifted-prime squares arXiv:2505.23779 direct transfer weaker. Laniewski–Müller existing block gcd credited. Final analytic proof not independently reproduced; full novelty review pending.
+
+## Round 14
+[Source audit](round-14-normalized-blocks.md): Pasten 2106.16165; Laniewski–Müller 2610.26490 block gcd and exact W image; Borosh–Flahive–Treybig DOI 10.1016/0012-365X(86)90138-X small integer solutions; Baier–Pujahari fixed-prime range; Maynard/Stadlmann and arXiv:2611.29075 average distribution hypotheses not directly applicable. Banks–Shparlinski 2610.19597 products of primes, not single-prime estimate. Novelty review incomplete.
