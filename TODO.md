@@ -109,3 +109,10 @@
 - [ ] Full external novelty and expert mathematical review, formalize P-024/P-027/P-031/P-032; no Lean execution this round.
 - [ ] Investigate stronger unconditional progression-prime results and alternative lower families; close 5/24–1/2 gap or prove barriers.
 - [ ] Universal independent upper proof still requires arithmetic radical growth; do not imply it follows from finite checks.
+
+## Round 13
+- [x] Audit stronger fixed-prime least-prime literature, including early/final version discrepancy.
+- [x] Derive improved unconditional lower threshold 0.2368 and composite-root lower with explicit limitations.
+- [x] Implement block CRT attainment and complete 48 entries / 35 distinct exact minima; document duplicates and supplemental adjustment.
+- [ ] Independent Node replay, formalize P-024/P-027/P-035/P-037, full novelty and expert review.
+- [ ] Seek larger unconditional lower exponent without relying on stronger unproved prime-distribution assumptions, or improve conditional upper bound.
