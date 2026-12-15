@@ -25,3 +25,6 @@ From root run `node experiments/abc_crosscheck.mjs`, `python3 experiments/abc_sc
 
 ## Round 4
 [Benchmark and proof report](research/round-4-candidate-generation.md) · [results](results/benchmark-round4.json). Run `python experiments/benchmark_round4.py`. Radical-ordered generation is known prior art; local speed comparison only.
+
+## Round 5
+[Preregistration](research/round-5-preregistration.md) · [report](research/round-5-derivative-certificates.md) · [certificates](results/derivatives-round5.json) · [Python replay](results/python-regression-round5.md). Run `node experiments/derivative_certificates.mjs` and `python -m unittest discover -s tests -v` from root.
